@@ -1,0 +1,39 @@
+{
+  "asset": "563020",
+  "version": "finite-combination-optimization-v3",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/extension-v2-verified",
+  "inherits_proxy_and_factor_definitions": "research/contracts/assets/563020-extension-v2.json",
+  "proxy_maximum_months_including_warmup": 18,
+  "coarse": {
+    "dividend": ["dy_percentile_10y::high", "dy_absolute::high"],
+    "spread": ["spread_absolute::high", "spread_percentile_5y::high", "spread_percentile_10y::high", "spread_change_60d::high"],
+    "technical": ["ma250_deviation::low", "drawdown_250d::low", "momentum_120d::low"],
+    "coefficient_levels": [0.0, 0.5, 1.0, 1.5],
+    "expected_unique_candidates": 909
+  },
+  "fine": {
+    "seed_rule": "common economic ranking top 3 overall plus top 3 containing positive DY10y, a spread, and MA250 inverse; deduplicated, no native-period reranking",
+    "maximum_seeds": 6,
+    "coefficient_offsets": [-0.25, 0.0, 0.25],
+    "coefficient_bounds": [0.0, 1.75],
+    "maximum_new_candidates": 162
+  },
+  "additional_factor": {
+    "seed_rule": "top 3 from common economic ranking after fine stage",
+    "expressions": ["cn10y_change_20d::high", "term_spread_10y_1y::high", "dy_change_60d::high"],
+    "coefficients": [0.25, 0.5],
+    "maximum_new_candidates": 18
+  },
+  "maximum_unique_search_candidates": 1089,
+  "maximum_active_expressions": 4,
+  "fusion": "unchanged common additive score clip(5 + sum(c*(atom-5)),0,10); coefficients sorted by expression ID for deterministic summation",
+  "neighbor_universe": "all 54 v2 expressions, including unavailable MA250-deviation percentile; unknown remains in denominator; same 5% transfer and 80% threshold",
+  "cases": ["capped_proxy_39m", "native_returns_33m", "strict_native_21m"],
+  "search_selection": "common ranking on capped-proxy case only; all searched candidates evaluated on both native cases as disclosed sensitivity, not independent holdout",
+  "full_review": "top 3 overall, top 3 focused core, best simple <=2-expression candidate; plus three frozen v2 reference formulas F034/F067/F069; deduplicate; all required shared diagnostics for each reviewed formula in all cases",
+  "complete_reporting": ["CAGR and total return against fixed75", "daily max drawdown", "volatility and Sharpe", "annualized turnover and mean exposure", "expression count and coefficients", "24/36-month bottom-quarter excess and all drawdown windows", "registered stages", "every complete-year return and adjacent-year failures", "0.05% and 0.10% friction", "neighbor counts and lower/upper bounds", "smoothness all/full years", "all reentries", "factor deletions", "one-month delay", "zero cash", "monthly 3/30", "same average exposure", "score bins and saturation", "proxy/conversion/native inherited-account attribution", "historical PIT and independent-evidence states"],
+  "stopping_rule": "one bounded coarse/fine/additional run; preserve all failures and unknowns; no extra search after final review; if no economic seeds, skip dependent stages",
+  "formal_promotion": false,
+  "historical_pit": "unverified"
+}

@@ -1,0 +1,16 @@
+{
+  "contract_id": "learned-ordinal-research-v3",
+  "inherits": "learned-ordinal-research-v2",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "target": "frozen_ordinal_score",
+  "training_requirement": "explicit_mature_case_estimator",
+  "kernel": "learned_ordinal_cohorts.generate; optional supported_ordinal_estimate.estimate",
+  "availability": "Only labels exited by query close; support uses these same mature case entry years",
+  "similarity": "exp(-nearest squared standardized distance / (2 bandwidth squared)); not calibrated probability or density",
+  "support": "nearest_similarity or nearest_similarity_entry_year; explicit positive prior_years",
+  "risk_quantile": "null for mean or fixed empirical inverse CDF probability; shrinkage is not a mixture quantile or calibrated coverage",
+  "prediction_semantics": "predicted_drawdown remains mean; stress_drawdown separately identified",
+  "evaluation": "Unchanged shared v6 economics, support, phases, deletion and pairing",
+  "promotion": false
+}

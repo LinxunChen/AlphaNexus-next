@@ -1,0 +1,19 @@
+{
+  "version": "valuation-availability-v1-20261024",
+  "scope": "QQQ_QQQM_Lixinger_NDX_daily_valuation",
+  "prediction_timing": "T_session_close",
+  "lag_unit": "native_trading_sessions",
+  "observation_cutoff": "observation_session <= T_minus_lag",
+  "primary_clock": "valuation_lag1",
+  "clocks": {
+    "valuation_lag1": {"lag_sessions": 1, "role": "primary"},
+    "valuation_lag2": {"lag_sessions": 2, "role": "delay_control"},
+    "valuation_lag5": {"lag_sessions": 5, "role": "stress_only"}
+  },
+  "maximum_carry_sessions_after_effective_date": 5,
+  "alignment": "raw_observation_then_shift_once_then_bounded_carry",
+  "other_sources": "unchanged_source_specific_clocks",
+  "historical_pit": "unverified",
+  "legacy_results": "immutable_stress_evidence_not_current_primary_qualification",
+  "source_evidence": "data/local-artifacts/source-latency/QQQ/20261024/REPORT.md"
+}

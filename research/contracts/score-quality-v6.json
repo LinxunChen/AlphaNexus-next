@@ -1,0 +1,28 @@
+{
+  "standard_id": "asset-score-quality-v6",
+  "meaning_contract": "score-meaning-v5.json",
+  "distribution_contract": "score-distribution-v4.json",
+  "meaning_revision": "economic-meaning-first-v1",
+  "required": [
+    "complete_native_sessions",
+    "finite_0_10_values",
+    "causal_fixed_final_mapping",
+    "strict_daily_order_and_ties",
+    "same_origin_G_invariance",
+    "explicit_frozen_ordinary_reference",
+    "supported_ordinary_score_meaning",
+    "supported_region_order_and_risk",
+    "intended_use_support"
+  ],
+  "diagnostic": [
+    "median",
+    "bin_masses",
+    "uniform_cdf_distance",
+    "concentration",
+    "endpoint_occupancy",
+    "complete_calendar_years",
+    "annual_and_rolling_shape"
+  ],
+  "release": "active unified preflight recomputes meaning-audit-v5; old releases keep their own contracts and runtime",
+  "boundaries": "not standalone economic/source/PIT/engineering or independent investment certification"
+}

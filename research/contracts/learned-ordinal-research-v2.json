@@ -1,0 +1,18 @@
+{
+  "contract_id": "learned-ordinal-research-v2",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "target": "frozen_ordinal_score",
+  "training_requirement": "explicit_mature_case_estimator",
+  "kernel": "learned_ordinal_cohorts.generate; reuse learned_ordinal_research.estimate",
+  "training_identity": "Each cohort binds its own subject profile, ResearchInputs and features; never stitch execution prices",
+  "training_key": "cohort_id:signal_date; distinct from the ISO signal_date and unique per economic case",
+  "availability": "Only labels with exit_date <= query close, additionally bounded by a declared frozen cutoff when requested",
+  "initial_state": "Fewer than two eligible mature cases uses explicit analytic neutral5, not fabricated training",
+  "feature_policy": "Per-model declared columns, fixed centers/scales; no outcome-selected rows or fitted bandwidth",
+  "forecast_evidence": "training_signal_dates remains empty for this format; exact training_case_ids bound and recomputed",
+  "evaluation": "Unchanged shared v4 labels, v6 G/order/delta/risk/deletion/pairing; no numerical return interpretation or J",
+  "estimation_budget": "Daily conditional estimates and parameter optimization counted separately",
+  "independent_evidence": "Not certified by reconstruction, mixed subjects or repeated historical development",
+  "promotion": false
+}

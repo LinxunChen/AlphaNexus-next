@@ -1,0 +1,18 @@
+{
+  "experiment_id": "static-allocation-tiingo-bounded-cost-check-v1",
+  "hypothesis": "使用当前合规静态快照及 Tiingo 美股日线，在原 V16 固定权重下比较零倍和一倍成本压力，核对两种引擎的逐日结果。",
+  "source_version": "V16",
+  "candidate_styles": [
+    "formal_baseline",
+    "全局均衡型"
+  ],
+  "pressure_multipliers": [
+    0,
+    1
+  ],
+  "pressure_semantics": "每边5bp滑点及换汇10bp乘以压力倍数，沿用原引擎；与正式基准同场景比较。",
+  "maximum_replays_per_engine": 4,
+  "search": false,
+  "formal_promotion": false,
+  "market_inputs": "current_static_warehouse"
+}

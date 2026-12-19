@@ -1,0 +1,28 @@
+{
+  "receipts": {
+    "793408842d8c89c3ced1bd225e7e74bc5003732f79ce21bde8793141c8d5f280": {
+      "catalog": "2026-12-15.feature-timing",
+      "catalog_hash": "ce8cda3efca9410dccf7593df4d3b676e4f0fbdc49e733b3f0404396285f55b7",
+      "observed_at": "2026-12-15T10:09:07.593462+00:00",
+      "admission_id": "524ebe17c1adbec27f1207b4404afd97b4808da37df18101edfa7f7ae395ee5e",
+      "release": "cbd6492f7d7f4caef475bf26a3818223a65d4c4a8f18c32b35bf5d9dcf1adb8b",
+      "switch_started": "2026-12-15T10:13:31.652700+00:00"
+    },
+    "ecb66f54730ff0f37073335d8b5891bd3d03a819ff7eab4206ef9f3efb5d8ad3": {
+      "catalog": "2026-12-15.feature-timing",
+      "catalog_hash": "ce8cda3efca9410dccf7593df4d3b676e4f0fbdc49e733b3f0404396285f55b7",
+      "observed_at": "2026-12-15T10:09:29.391618+00:00",
+      "admission_id": "298a355602bfe9ff9223511dab5e68083158bd65742bcdfda222fb097e7bc496",
+      "release": "cbd6492f7d7f4caef475bf26a3818223a65d4c4a8f18c32b35bf5d9dcf1adb8b",
+      "switch_started": "2026-12-15T10:13:31.652700+00:00"
+    },
+    "32c822559d2012d82aeee5cc31dd0df440b6b739ec869e8b30ca98fa0c137192": {
+      "catalog": "2026-12-15.feature-timing",
+      "catalog_hash": "ce8cda3efca9410dccf7593df4d3b676e4f0fbdc49e733b3f0404396285f55b7",
+      "observed_at": "2026-12-15T10:09:48.733775+00:00",
+      "admission_id": "5391101ad915438e250647b118ee2c41120ea1291d8494c84f20b049aecf6117",
+      "release": "cbd6492f7d7f4caef475bf26a3818223a65d4c4a8f18c32b35bf5d9dcf1adb8b",
+      "switch_started": "2026-12-15T10:13:31.652700+00:00"
+    }
+  }
+}

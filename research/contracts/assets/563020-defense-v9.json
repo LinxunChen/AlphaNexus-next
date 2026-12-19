@@ -1,0 +1,717 @@
+{
+  "asset": "563020",
+  "version": "u0422-drawdown-defense-v9",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/structural-v7-inputs",
+  "proxy_maximum_months_including_warmup": 18,
+  "review_mode": "defense",
+  "joint_costs": [
+    0.0005,
+    0.001
+  ],
+  "candidate_prefix": "V",
+  "reference_prefix": "REF-",
+  "comparison_reference": "U0422",
+  "benchmarks": {
+    "anchor": "U0422",
+    "target": "REF-T0619"
+  },
+  "near_view_maximum_cagr_loss": 0.001,
+  "structural_templates": [
+    {
+      "name": "six_expression_risk_overlay",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5
+        ],
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "six_expression_macro_overlay",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_20d::high",
+          "cn10y_change_20d::low",
+          "cn10y_change_60d::high",
+          "cn10y_change_60d::low",
+          "term_spread_10y_1y::high",
+          "term_spread_10y_1y::low",
+          "cn1y_level::high",
+          "cn1y_level::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5
+        ],
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "technical_pair_replacement",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low",
+          "ma250_deviation::low",
+          "rsi42_sma::low",
+          "price_zscore_60d::low",
+          "ma20_deviation::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "momentum_60d::low",
+          "momentum_120d::low",
+          "momentum_20d::low",
+          "momentum_20d::high",
+          "ma60_slope_20d::high",
+          "rsi14_sma::low"
+        ],
+        [
+          "spread_absolute::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ],
+        [
+          2,
+          0.5,
+          0.75,
+          0.75,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dynamic_value_joint_0",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high",
+          "dy_change_120d::high",
+          "spread_change_60d::high",
+          "dy_change_20d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high",
+          "dy_cn10y_ratio::high",
+          "dy_minus_cn1y::high",
+          "dy_zscore_5y::high",
+          "spread_zscore_5y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "risk_replaces_drawdown_0",
+      "slots": [
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dynamic_value_joint_1",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high",
+          "dy_change_120d::high",
+          "spread_change_60d::high",
+          "dy_change_20d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_120d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high",
+          "dy_cn10y_ratio::high",
+          "dy_minus_cn1y::high",
+          "dy_zscore_5y::high",
+          "spread_zscore_5y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "risk_replaces_drawdown_1",
+      "slots": [
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_120d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dynamic_value_joint_2",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high",
+          "dy_change_120d::high",
+          "spread_change_60d::high",
+          "dy_change_20d::high"
+        ],
+        [
+          "rsi42_sma::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high",
+          "dy_cn10y_ratio::high",
+          "dy_minus_cn1y::high",
+          "dy_zscore_5y::high",
+          "spread_zscore_5y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "risk_replaces_drawdown_2",
+      "slots": [
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "rsi42_sma::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "risk_replaces_value_0",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high",
+          "dy_change_120d::high",
+          "spread_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_drawdown_horizons_0",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "risk_replaces_value_1",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high",
+          "dy_change_120d::high",
+          "spread_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_120d::low"
+        ],
+        [
+          "downside_volatility_60d::low",
+          "downside_volatility_60d::high",
+          "volatility_ratio_20_120::low",
+          "volatility_ratio_20_120::high",
+          "volatility_60d::low",
+          "volatility_60d::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_drawdown_horizons_1",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "drawdown_63d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_120d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          0.5,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_fundamental_horizons",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "dy_change_120d::high",
+          "spread_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.25,
+          0.25,
+          1,
+          1,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "value_consensus",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "dy_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high",
+          "dy_cn10y_ratio::high",
+          "dy_minus_cn1y::high",
+          "dy_zscore_5y::high",
+          "spread_zscore_5y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          0.75,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "trend_confirmation_overlay",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "momentum_20d::high",
+          "ma60_slope_20d::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5
+        ],
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          1
+        ]
+      ]
+    }
+  ],
+  "fixed_controls": [
+    {
+      "drawdown_250d::low": 2.75,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1,
+      "momentum_60d::low": 0.25,
+      "spread_absolute::high": 2.0625
+    },
+    {
+      "drawdown_250d::low": 2.5,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.875
+    },
+    {
+      "drawdown_250d::low": 2.25,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1,
+      "momentum_60d::low": 0.75,
+      "spread_absolute::high": 1.6875
+    }
+  ],
+  "references": [
+    {
+      "directory": "data/local-artifacts/score-research/563020/consensus-v8",
+      "id": "U0422"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/consensus-v8",
+      "id": "REF-T0619"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/consensus-v8",
+      "id": "REF-T0532"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/consensus-v8",
+      "id": "REF-REF-C0471"
+    }
+  ],
+  "maximum_unique_candidates": 700,
+  "maximum_active_expressions": 6,
+  "maximum_search_reviews": 11,
+  "maximum_total_reviews_including_references": 15,
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "independent_evidence": "unverified",
+  "full_review": "Original common economic top1; reach first2; preserve first2; execution first2; near first2; lowest worst-three-case-DD execution representative; lowest worst-three-case-DD qualified risk representative; deduplicate, all four references. Views maintain original common order; extrema diagnostic only.",
+  "diagnostic_views": {
+    "qualified": "Main six economic gates; three-case no known economic failure, full smoothness, delayed zero/.05%/.10% and original .10% double improvement. Native missing long windows remain unknown.",
+    "risk": "Qualified and original DD strictly shallower than U0422 in all three cases.",
+    "execution": "Risk; main CAGR>=U0422, strict original CAGR>=T0619, strict delayed zero/.05%/.10% CAGR each>=U0422.",
+    "preserve": "Execution; strict original CAGR>=U0422.",
+    "reach": "Preserve; DD no worse than T0619 in all three cases.",
+    "near": "Risk; main and each strict delayed CAGR no more than 0.1pp below U0422; strict original CAGR>=T0619. Explicit tradeoff diagnostic only.",
+    "role": "No common ranking/gate/promotion change; all losses and empty sets retained."
+  },
+  "stopping_rule": "One fixed pool, no adaptive additions after outputs; existing 78 expressions, at most six actual terms, same legal neighborhood and score clip. Pre-clipping fixed blend controls only. Preserve old evidence. No PIT/independent/promotion claim.",
+  "expected_unique_candidates": 466
+}

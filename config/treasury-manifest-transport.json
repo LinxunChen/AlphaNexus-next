@@ -1,0 +1,7 @@
+{
+  "version": "treasury-global-manifest-v2",
+  "binding": "dashboard/DFII10/treasury",
+  "previous_rule_sha256": "23e51f2ee19f3fa05a965c5faac8ecb50d30f1de0da694b345cbe6d7523e3c74",
+  "reviewed_rule_sha256": "421263c523dc2dd4854a78b6ecc06e805881074d9adcf327083f477f70665664",
+  "scope": "全站发布清单独立容量预算和采集凭证。超过清单预算的降级仅限已核实且与目标同日的 FRED 展示回执。所有原件内容、来源、时间、窗口和数值核验继续执行。"
+}

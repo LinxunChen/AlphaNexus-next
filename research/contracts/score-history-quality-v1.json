@@ -1,0 +1,19 @@
+{
+  "standard_id": "score-history-quality-v1",
+  "effective_on": "2026-11-24",
+  "economic_evidence": "score-meaning-v7.json",
+  "economic_ratings": ["序准", "值准"],
+  "rating_statuses": ["通过", "不通过", "样本不足", "待检查"],
+  "rating_cohort": "predeclared primary clock, month end, mature 12-month outcomes",
+  "score_bands": "score-meaning-v7.json#/neutral_bounds",
+  "distribution_denominator": "valid daily scores of the displayed asset and model",
+  "concentration": {
+    "policy": "score-distribution-v4.json",
+    "width_field": "sliding_interval_width",
+    "review_threshold_field": "maximum_sliding_interval_mass",
+    "comparison": "strictly_greater",
+    "economic_veto": false
+  },
+  "distribution_prerequisites": ["integrity", "distribution_investigation"],
+  "strategy": "separate functional acceptance"
+}

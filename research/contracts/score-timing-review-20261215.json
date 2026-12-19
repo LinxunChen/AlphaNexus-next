@@ -1,0 +1,13 @@
+{
+  "id": "score-timing-review-20261215",
+  "parent": "score-timing-promotion-v1",
+  "assets": ["563020","159209","QQQM","518850","BRK-B"],
+  "scope": "same_qualification_only",
+  "fees_bps": [0,5,10],
+  "max_decline": 0.0025,
+  "max_stress_decline": 0.005,
+  "max_risk_increase": 0,
+  "max_drawdown_increase": 0,
+  "selection_budget": 1,
+  "seen_before_registration": true
+}

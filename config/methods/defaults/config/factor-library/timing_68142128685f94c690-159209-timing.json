@@ -1,0 +1,42 @@
+{
+  "asset": "159209",
+  "use": "量化评分",
+  "source": "模型计算",
+  "source_version": "159209-PCDD-RESEARCH-OBS-v3",
+  "model": "159209-PCDD-RESEARCH-OBS-v3",
+  "definition_id": "b46cfff54fec8be369cadec651f50c89a6e05c528ecf560e44241f40d4903bd4",
+  "field": "ppi",
+  "prior_qualification": "9a5e3424be706412dc",
+  "receipt": {
+    "path": "local-evidence-sha256:1be3e32793579098358b28c69760951d47741eb2b36907917e3aeeb026246143",
+    "sha256": "0ac30727f076ea429f9f1a81f7978db6636ac654975ca2c975c7f0b6d7197b0b"
+  },
+  "policy": {
+    "version": "feature-timing-v1",
+    "effective_from": "2026-12-16T08:15:00+08:00",
+    "market": "CN",
+    "calendar": "XSHG",
+    "role": "required",
+    "source": "模型计算",
+    "source_version": "159209-PCDD-RESEARCH-OBS-v3",
+    "publication_basis": "market_close",
+    "period_rule": "当日全收益指数及完整峰值。PPI按已知发布日期，两项利率按最新共同可用日期，最多延用45和7个交易日，利率不再固定滞后。",
+    "timezone": "Asia/Shanghai",
+    "frequency": "session",
+    "period": "same_session",
+    "join_method": "same_session",
+    "available_by": "19:30",
+    "cutoff_local": null,
+    "lag_sessions": 0,
+    "age_unit": "sessions",
+    "max_staleness": 0,
+    "lag_basis": null,
+    "window": 1,
+    "dependencies": [
+      "lixinger:ppi"
+    ],
+    "revision": "latest_valid",
+    "missing": "wait_then_block",
+    "evidence": "verify_each_delivery"
+  }
+}

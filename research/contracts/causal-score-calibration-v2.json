@@ -1,0 +1,15 @@
+{
+  "contract_id": "causal-score-calibration-v2",
+  "scope": "research-only causal soft-forgetting and residual-dispersion calibration",
+  "initial": "registered matured cohort, uniform weights, same initial OLS/IQR distance as v1",
+  "forgetting": "alpha=2/(memory_n+1), decay per newly matured case, no hard deletion; initial weights remain uniform until updates",
+  "effective_n": "1/sum(normalized_weights^2), a weight-concentration statistic, not independent sample size",
+  "fit": "positive weighted intercept OLS, actual weights and all dates versioned; optionally retain initial slope as ablation",
+  "dispersion": "sqrt(weighted residual square mean divided by (1-2/effective_n)); empirical historical scale, not a calibrated confidence interval",
+  "scale_policies": ["initial D0", "hypot(D0, current empirical residual dispersion)"],
+  "score": "5+5*tanh(atanh(0.6)*(numeric_prediction-current_reference)/(normalization_distance*width_multiplier))",
+  "updates": "predeclared native month ends, only exited cases, never backfill an updated model",
+  "required_evidence": ["mature origin registry", "normalized weights", "effective_n", "residual scale", "actual normalization distance", "daily and monthly version association", "future perturbation and prefix invariance"],
+  "objective": "unchanged score-meaning-v2 objective function plus shared v6 evaluation on actual scores",
+  "publication": "research result only; no automatic release qualification"
+}

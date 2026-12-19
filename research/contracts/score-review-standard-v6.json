@@ -1,0 +1,351 @@
+{
+  "version": "score-review-standard-v6-20261025",
+  "status": "final_method_contract_for_new_research",
+  "scope": "single_asset_investment_opportunity_evaluation",
+  "method_document": "score-review-standard-v6.md",
+  "label_contract": "long-horizon-evaluation-v4.json",
+  "primary_horizon_months": 12,
+  "auxiliary_horizons_months": [
+    36
+  ],
+  "target": "conditional_mean_of_annualized_simple_total_return_minus_annualized_same_currency_cash_return",
+  "outcome": {
+    "field": "simple_excess",
+    "formula": "expm1(log_return) - expm1(log_return - log_excess)",
+    "source_log_fields": "annualized frozen v4 labels",
+    "one_year": "ordinary total holding return minus same-origin same-horizon cash return",
+    "three_year": "asset CAGR minus same-origin cash CAGR, calculated per origin then averaged",
+    "average_log_exponentiation_is_average_return": false,
+    "new_forecast_target": "annualized_simple_cash_excess_return",
+    "legacy_forecast_target": "annualized_log_cash_excess_return",
+    "legacy_required_prediction_use": "ranking_only",
+    "legacy_numerical_diagnostics": "not_available_target_mismatch",
+    "legacy_prediction_conversion_allowed": false
+  },
+  "evaluation": {
+    "cohort": "per_horizon_common_predeclared_monthly_origins_with_complete_outcomes",
+    "weighting": "equal_weight_per_origin",
+    "primary": "G",
+    "G": "mean(simple_excess_high) - mean(simple_excess_all)",
+    "unit": "annualized_simple_cash_excess_return_decimal",
+    "direction": "higher_G_among_qualified_stable_candidates",
+    "selection_horizon_months": 12,
+    "auxiliary_can_override_primary": false,
+    "primary_clock": "predeclared_selection.primary_clock",
+    "tie_policy": "predeclared_G_tolerance_then_simplicity_order",
+    "G_tolerance_required": true,
+    "baseline": "expanding_mean_of_all_eligible_simple_excess_outcomes_mature_at_prediction_time",
+    "J": "1 - sum((simple_excess - prediction)^2) / sum((simple_excess - baseline)^2)",
+    "RMSE": "sqrt(mean((simple_excess - prediction)^2))",
+    "baseline_RMSE": "sqrt(mean((simple_excess - baseline)^2))",
+    "J_and_RMSE_role": "diagnostic_only_not_selection_or_qualification",
+    "require_both_RMSEs_when_available": true,
+    "undefined_J": null,
+    "zero_baseline_SSE": "diagnostic_insufficient_does_not_change_G_qualification",
+    "legacy_J_or_RMSE_in_primary_table": false,
+    "historical_pass_is_independent_validation": false
+  },
+  "grouping": {
+    "input": "same_horizon_frozen_prediction_or_explicit_legacy_ranking_prediction_on_mature_cohort",
+    "groups": [
+      "low",
+      "middle",
+      "high"
+    ],
+    "rank_ties": "average",
+    "position": "(average_rank - 0.5) / N",
+    "boundaries": "low < 1/3; middle < 2/3; high otherwise",
+    "split_equal_predictions": false,
+    "constant_or_missing_group": "insufficient",
+    "real_time_trading_threshold": false,
+    "full_score_monotonicity_guaranteed": false,
+    "supports": "coarse_low_middle_high_historical_mean_order_only"
+  },
+  "required_checks": {
+    "G_strictly_greater_than": 0,
+    "high_mean_simple_excess_strictly_greater_than": 0,
+    "delta_definition": "mean(simple_excess_high) - mean(simple_excess_low)",
+    "delta_at_least": 0.02,
+    "delta_unit": "annualized_simple_cash_excess_return_decimal",
+    "delta_interpretation": "new_common_ordinary_return_materiality_rule_not_statistical_significance_or_old_log_threshold_equivalence",
+    "adjacent_gaps": {
+      "d_middle_minus_low": "mean(simple_excess_middle) - mean(simple_excess_low)",
+      "d_high_minus_middle": "mean(simple_excess_high) - mean(simple_excess_middle)"
+    },
+    "adjacent_gaps_strictly_greater_than": 0,
+    "risk": "all_three_high_group_metrics_not_worse_than_all_same_cohort_origins",
+    "all_support_required": true,
+    "J_is_gate": false,
+    "missing_or_constant_groups": "insufficient",
+    "observed_failure_status": "not_passed",
+    "missing_requirement_status": "insufficient"
+  },
+  "opportunity_review": {
+    "reference": "predeclared_selection.reference_candidate",
+    "horizon_months": 12,
+    "scope": "common",
+    "numeric_tolerance": 1e-12,
+    "risk_tolerances": {
+      "principal_loss_frequency": 0.0,
+      "mean_principal_shortfall": 0.0,
+      "mean_holding_drawdown": 0.0
+    },
+    "risk_definitions": {
+      "principal_loss_frequency": "fraction with cumulative total holding return < 0",
+      "mean_principal_shortfall": "mean(max(-cumulative_total_holding_return, 0)), gains contribute zero",
+      "mean_holding_drawdown": "mean of each origin positive maximum peak-to-trough drawdown during holding"
+    },
+    "risk_comparators": {
+      "qualification": "high_group_vs_all_same_cohort_origins",
+      "paired_upgrade": "candidate_high_group_vs_reference_high_group"
+    },
+    "deletions": {
+      "single_origin": "every_mature_origin",
+      "influential_fraction": 0.05,
+      "count": "max(1, floor(N * influential_fraction))",
+      "influence": "absolute_change_from_full_metric_after_leaving_one_origin_out",
+      "influence_metrics": [
+        "G",
+        "d_middle_minus_low",
+        "d_high_minus_middle"
+      ],
+      "paired_extra_influence_metric": "G_gain",
+      "tie_break": "signal_date_ascending",
+      "entry_year": "every_actual_entry_calendar_year",
+      "holding_year": "every_calendar_year_from_first_entry_to_last_exit; remove_all_intersecting_holding_intervals",
+      "predictions_baselines_groups": "frozen",
+      "refit": false,
+      "regroup": false,
+      "missing_influence": "insufficient_do_not_skip"
+    },
+    "individual_stability": "all_registered_deletions_supported_and_G_high_mean_both_adjacent_gaps_positive",
+    "paired_stability": "individual_stability_and_same_date_deletions_preserve_positive_G_gain",
+    "stress_risk_role": "disclosure_not_repeated_full_sample_gate",
+    "stability_statuses": [
+      "stable",
+      "dependent",
+      "insufficient"
+    ],
+    "dependent_interpretation": "case_or_regime_dependent_not_proof_of_factor_uselessness",
+    "eligible_ranking": "full_qualification_and_individual_stable_then_G_with_predeclared_tolerance_and_simplicity",
+    "overall_upgrade": "G_gain_above_G_tolerance_and_full_qualification_and_paired_risk_passed_and_individual_and_paired_stability",
+    "tiny_improvement": "not_an_upgrade_prefer_declared_simple_or_existing_reference",
+    "budget_key": "max_stress_comparisons",
+    "aggregate_weighted_score": false,
+    "not_statistical_significance_or_future_profit_guarantee": true,
+    "matched_full_high_group_count_required": true,
+    "unequal_high_group_coverage": "insufficient_never_split_ties_or_rerank"
+  },
+  "extra_transaction_costs_in_primary_label": false,
+  "predeclare_support": [
+    "minimum_mature_training_origins",
+    "minimum_common_evaluation_origins",
+    "minimum_origins_per_group",
+    "minimum_entry_year_coverage",
+    "minimum_remaining_support_after_each_deletion"
+  ],
+  "validation": {
+    "training_label_exit_no_later_than_prediction_time": true,
+    "preprocessing_calibration_and_selection_use_available_information_only": true,
+    "development_selection_separate_from_final_validation": true,
+    "no_untouched_period": "conditional_historical_evidence_only",
+    "overlapping_origins_are_independent": false,
+    "leave_buy_year_proves_cycle_independence": false,
+    "market_year_concentration": "systematic_individual_and_paired_holding_year_review",
+    "historical_pit": "assessed_separately",
+    "display_mapping": "fixed_strictly_increasing_per_version_on_final_prediction",
+    "raw_signal_rank": "legacy_prediction_order_preserved_only_when_explicitly_declared",
+    "cross_asset_score_comparability": "not_granted",
+    "daily_score_update": "fixed_model_inference_with_then_available_inputs",
+    "evaluation_sampling": "monthly_only_not_score_update_or_strategy_frequency",
+    "monthly_phase_robustness": "not_verified_without_separately_frozen_evidence",
+    "daily_path_quality": "not_verified_by_monthly_sampling"
+  },
+  "holding_presentation": {
+    "horizon_months": 12,
+    "rule": "buy_once_then_hold_without_score_driven_rebalancing",
+    "groups": [
+      "low",
+      "middle",
+      "high",
+      "all_origins_without_score_selection"
+    ],
+    "separate_origin_cases_not_continuous_account": true,
+    "same_principal_example": 100000,
+    "principal_currency": "asset_currency_unless_explicit_fx_conversion",
+    "terminal_amount": "compute_actual_total_return_per_origin_then_aggregate",
+    "cash_terminal_amount": "same_origin_same_principal_cash_factor",
+    "required": [
+      "mean_and_median_cumulative_total_return",
+      "mean_and_median_annualized_simple_cash_excess_return",
+      "terminal_amount_distribution_mean_and_median",
+      "principal_loss_frequency",
+      "cash_outperformance_frequency",
+      "terminal_losses_and_missing_conditionals",
+      "entry_loss_and_holding_drawdown",
+      "group_counts_dates_entry_years_and_missingness",
+      "fees_dividends_currency_and_cash_convention",
+      "score_prediction_and_return_charts_with_visual_review",
+      "mean_principal_shortfall",
+      "mean_holding_drawdown"
+    ],
+    "exponentiated_mean_log_return_is_mean_wealth": false,
+    "group_gap_is_strategy_increment": false,
+    "historical_frequency_is_future_probability": false,
+    "separate_horizons_months": [
+      12,
+      36
+    ]
+  },
+  "strategy": {
+    "role": "independent_investment_use_validation",
+    "required_for_score_selection": false,
+    "not_evaluated_status": "not_evaluated",
+    "required_before_claiming_extra_account_profit": true,
+    "requires_explicit_use_case_and_authorized_scope": true,
+    "default_score_to_weight": null,
+    "controls": [
+      "buy_and_hold",
+      "fixed_75_percent_plus_cash",
+      "named_old_strategy",
+      "ex_post_matched_mean_exposure"
+    ],
+    "separate_score_policy_and_mapping_effects": true
+  },
+  "preservation": {
+    "legacy_verdicts_and_recovery_versions": "unchanged",
+    "new_standard_qualification": "not_inherited_without_explicit_reassessment",
+    "cumulative_budget_and_counterexamples": "retained",
+    "skill": "update_existing_score-research",
+    "archive_requires_later_explicit_request": true,
+    "archive_changes_evidence_independence": false,
+    "automatic_research_or_reassessment": false,
+    "automatic_live_change": false
+  },
+  "development": {
+    "history_use": "all_available",
+    "permanent_holdout_required": false,
+    "prediction_mode": "rolling_origin",
+    "fit_preprocess_calibrate_using_only_available_mature_labels": true,
+    "retrospective_model_selection_is_development": true,
+    "search_limits": [
+      "max_trials",
+      "max_rounds",
+      "complexity_unit",
+      "max_complexity"
+    ],
+    "failed_and_insufficient_trials_count": true,
+    "reset_budget_by_new_campaign": false,
+    "perturbation_review": "predeclare_rule_record_all_results_no_new_total_score",
+    "missing_perturbation": "not_evaluated_not_passed_by_default",
+    "ledger_completeness": "requires_implementation_and_trial_history_review",
+    "independent_evidence": "never_auto_certified_by_CLI"
+  },
+  "valuation_availability_policy": "valuation-availability-v1.json",
+  "supersedes_new_research_selection": [
+    "long-horizon-research-method-v1.md",
+    "long-horizon-research-method-v2.md",
+    "score-selection-and-use-v1.json",
+    "score-review-standard-v1.json",
+    "score-review-standard-v2.json",
+    "score-review-standard-v3.json",
+    "score-review-standard-v4.json",
+    "score-review-standard-v5.json"
+  ],
+  "reporting": {
+    "version": "score-iteration-report-v7",
+    "template": "score-review-standard-v6.md#5-每轮实验报告",
+    "lead": "concise_upgrade_or_no_upgrade_with_evidence_strength",
+    "sections": [
+      "experiment_setup",
+      "one_year_G_order_risk_and_stability",
+      "same_annual_score_three_year_auxiliary",
+      "fixed_holding_by_horizon",
+      "brief_evidence_limits"
+    ],
+    "primary_table": [
+      "G",
+      "d_middle_minus_low",
+      "d_high_minus_middle",
+      "delta",
+      "risk_status",
+      "robustness_conclusion",
+      "overall_conclusion"
+    ],
+    "J_and_RMSE_placement": "diagnostic_note_only_same_target_or_explicit_not_available",
+    "module_verdicts": "explicit_better_equal_tradeoff_or_insufficient",
+    "sampling": "daily_product_inference_monthly_evaluation_origins",
+    "visual_review": {
+      "placement": "one_primary_eligible_stable_candidate_chart_in_body_other_diagnostics_in_appendix",
+      "alignment": "entry_date_with_subsequent_one_year_simple_cash_excess_return",
+      "ordinary_prediction": "prediction_actual_baseline_same_units",
+      "legacy_ranking_only": "actual_simple_return_colored_by_frozen_score_group_or_separate_labeled_panels_never_compare_raw_log_forecast_on_simple_return_axis",
+      "display_score": "only_frozen_mapping_never_invent",
+      "preserve_missing_and_pending": true,
+      "no_eligible_candidate": "no_winner_chart",
+      "monthly_smoothness_is_daily_quality": false
+    },
+    "holding_rows": [
+      "each_candidate_high_group",
+      "all_common_origins",
+      "same_origin_cash"
+    ],
+    "holding_columns": [
+      "n",
+      "mean_terminal_amount",
+      "median_terminal_amount",
+      "principal_loss_count",
+      "cash_outperformance_frequency"
+    ],
+    "narrative_counts_and_currency": "derive_from_actual_cohort_and_groups_never_hardcode_example",
+    "detail_placement": "diagnostics.md_and_report.json",
+    "legacy_reports": "preserve_frozen_output",
+    "diagnostics_file": "diagnostics.md",
+    "same_score_three_year": "separate_compact_auxiliary_table_no_primary_selection",
+    "development_review": "brief_body_full_appendix"
+  },
+  "same_score_three_year": {
+    "ranking_forecast_months": 12,
+    "outcome_months": 36,
+    "grouping": "reapply_fixed_tercile_rule_on_entire_mature_36m_cohort",
+    "missing_12m_predictions": "insufficient_do_not_drop_origins",
+    "use_36m_predictions": false,
+    "cross_horizon_J_or_RMSE": false,
+    "delta": "mean_36m_simple_annualized_cash_excess_high_minus_low",
+    "direction": "positive_non_positive_or_insufficient",
+    "qualification_gate": false,
+    "affects_primary_selection": false,
+    "G": "mean_36m_simple_annualized_cash_excess_high_minus_all",
+    "display": "separate_compact_auxiliary_table",
+    "uses_annual_forecast_for_numerical_diagnostics": false
+  },
+  "plan_binding": {
+    "research_method": {
+      "path": "research/contracts/score-review-standard-v6.md",
+      "version": "score-review-standard-v6-20261025"
+    },
+    "evaluation_standard": "research/contracts/score-review-standard-v6.json",
+    "existing_cli_label_evaluation_contract": "research/contracts/long-horizon-evaluation-v4.json",
+    "freeze_in_provenance": [
+      "method_document",
+      "evaluation_standard",
+      "selection_and_support_rules",
+      "prediction_implementation",
+      "availability_evidence",
+      "development_protocol",
+      "cumulative_search_ledger",
+      "perturbation_review_when_recorded",
+      "reference_candidate_and_stress_comparison_budget"
+    ]
+  },
+  "implementation": {
+    "existing_cli_scope": "v4_labels_with_versioned_forecast_evaluation",
+    "forecast_generation": "not_implemented_import_only",
+    "input_schema": "../../docs/score-forecast-cli.md",
+    "evaluation_module": "forecast_opportunity.py",
+    "asset_specific_duplicate_evaluator_allowed": false,
+    "development_protocol": "frozen_declarations_and_cumulative_ledger_not_independence_certification",
+    "legacy_recovery": "own_frozen_code_contract_and_verdict",
+    "same_score_three_year": "same_frozen_annual_prediction_order_only"
+  }
+}

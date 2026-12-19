@@ -1,0 +1,6185 @@
+{
+  "asset": "563020",
+  "version": "dual-information-v14",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/new-information-v13-inputs",
+  "proxy_maximum_months_including_warmup": 18,
+  "review_mode": "defense",
+  "joint_costs": [
+    0.0005,
+    0.001
+  ],
+  "candidate_prefix": "AA",
+  "reference_prefix": "REF-",
+  "comparison_reference": "REF-X0599",
+  "benchmarks": {
+    "anchor": "REF-REF-REF-REF-U0422",
+    "target": "REF-REF-REF-REF-REF-T0619"
+  },
+  "risk_anchor": "REF-X0599",
+  "risk_drawdown_strict": false,
+  "pressure_anchor": "Z0031",
+  "review_partial_frontier": true,
+  "near_view_maximum_cagr_loss": 0.001,
+  "structural_templates": [
+    {
+      "name": "dual_signal_role_removal_0_1_2_3_4",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_2_3_5",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_2_3_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_2_4_5",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_2_4_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_2_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_3_4_5",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_3_4_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_3_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_1_4_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_2_3_4_5",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_2_3_4_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_2_3_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_2_4_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_0_3_4_5_6",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_1_2_3_4_5",
+      "slots": [
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_1_2_3_4_6",
+      "slots": [
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_1_2_3_5_6",
+      "slots": [
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          0.5,
+          1,
+          1,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_1_2_4_5_6",
+      "slots": [
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_1_3_4_5_6",
+      "slots": [
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          0.5,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_signal_role_removal_2_3_4_5_6",
+      "slots": [
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low",
+          "implied_dividend_growth_120d::high"
+        ],
+        [
+          "dy_instability_120d::high",
+          "dy_instability_120d::low"
+        ]
+      ],
+      "weights": [
+        [
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5,
+          0.5,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "dual_new_with_one_macro",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low",
+          "downside_volatility_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low"
+        ],
+        [
+          "dy_instability_120d::high"
+        ],
+        [
+          "ma60_deviation::low",
+          "momentum_60d::low",
+          "ma250_deviation::low",
+          "rsi42_sma::low",
+          "ma60_slope_20d::high"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ],
+        [
+          "cn10y_change_60d::high",
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.0,
+          1.0,
+          1.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_new_with_both_macro",
+      "slots": [
+        [
+          "drawdown_250d::low",
+          "drawdown_63d::low",
+          "downside_volatility_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low"
+        ],
+        [
+          "dy_instability_120d::high"
+        ],
+        [
+          "ma60_deviation::low",
+          "momentum_60d::low",
+          "ma250_deviation::low",
+          "rsi42_sma::low",
+          "ma60_slope_20d::high"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.0,
+          1.0,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_value_instead_technical",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low"
+        ],
+        [
+          "dy_instability_120d::high"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high",
+          "dy_cn10y_ratio::high",
+          "dy_minus_cn1y::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.0,
+          0.75,
+          0.75,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "dual_information_technical_pair",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low"
+        ],
+        [
+          "dy_instability_120d::high"
+        ],
+        [
+          "ma60_deviation::low",
+          "rsi42_sma::low"
+        ],
+        [
+          "momentum_60d::low",
+          "momentum_120d::low"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ],
+        [
+          "cn10y_change_60d::high",
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.0,
+          0.5,
+          0.5,
+          1.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "simple_dual_information",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::low"
+        ],
+        [
+          "dy_instability_120d::high"
+        ],
+        [
+          "ma60_deviation::low",
+          "momentum_60d::low",
+          "ma250_deviation::low",
+          "rsi42_sma::low",
+          "ma60_slope_20d::high"
+        ],
+        [
+          "spread_absolute::high",
+          "dy_percentile_10y::high",
+          "spread_percentile_10y::high"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.0,
+          1.0,
+          1.5
+        ]
+      ]
+    }
+  ],
+  "fixed_controls": [
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_instability_120d::low": 1.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_63d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "downside_volatility_60d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.5,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 0.75,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 0.75,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "spread_absolute::high": 0.75,
+      "spread_percentile_10y::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "spread_absolute::high": 0.75,
+      "spread_percentile_10y::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "spread_absolute::high": 0.75,
+      "spread_percentile_10y::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_cn10y_ratio::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.5,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_cn10y_ratio::high": 0.75,
+      "dy_instability_120d::high": 1.0,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_cn10y_ratio::high": 0.75,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_minus_cn1y::high": 0.75,
+      "implied_dividend_growth_120d::low": 0.5,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_minus_cn1y::high": 0.75,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_minus_cn1y::high": 0.75,
+      "spread_absolute::high": 0.75,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_120d::low": 0.5,
+      "rsi42_sma::low": 0.5,
+      "spread_percentile_10y::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "momentum_60d::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma250_deviation::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma250_deviation::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "rsi42_sma::low": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "rsi42_sma::low": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_absolute::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_percentile_10y::high": 1.5,
+      "ma60_slope_20d::high": 1.0
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.5,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 1.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_slope_20d::high": 1.0,
+      "spread_percentile_10y::high": 1.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.125,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.125,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.125,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.375,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.75,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.125,
+      "ma60_deviation::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.75,
+      "ma60_deviation::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.25,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.5,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.25,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.5,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.375,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.375,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.375,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.125,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "dy_instability_120d::high": 0.25,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 0.75,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "implied_dividend_growth_120d::low": 0.375,
+      "ma60_deviation::low": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_instability_120d::high": 0.25,
+      "ma60_deviation::low": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 0.75,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    }
+  ],
+  "references": [
+    {
+      "directory": "data/local-artifacts/score-research/563020/new-information-v13",
+      "id": "REF-X0599"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/new-information-v13",
+      "id": "Z0072"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/new-information-v13",
+      "id": "Z0031"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/new-information-v13",
+      "id": "REF-REF-REF-REF-U0422"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/new-information-v13",
+      "id": "REF-REF-REF-REF-REF-T0619"
+    }
+  ],
+  "maximum_unique_candidates": 1200,
+  "maximum_active_expressions": 7,
+  "maximum_search_reviews": 14,
+  "maximum_total_reviews_including_references": 19,
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "independent_evidence": "unverified",
+  "full_review": "Unchanged defense selector: common top1; reach/preserve/execution/near first2 each; execution/risk lowest worst-DD representatives; original first risk; highest minimum strict delayed CAGR risk; original first main-recovered+all-strict-pressure-kept without parent-DD requirement. Deduplicate; always five references including both Z parents. All lists keep original common order; extrema diagnostic only.",
+  "diagnostic_views": {
+    "qualified": "Main all6 economic checks, all three known economic constraints, full smoothness, delayed zero/.05/.10 and original .10 return/DD double improvement. Unknown long windows retained.",
+    "risk": "All three original DD no worse than X0599.",
+    "execution": "All risk/known constraints/full smoothness/stress; main CAGR>=U0422, strict original>=T0619, strict delayed zero/.05/.10 each>=Z0031.",
+    "preserve": "Execution plus strict ordinary CAGR>=U0422.",
+    "reach": "Preserve; all original DD no worse than T0619.",
+    "near": "Same prior0.1pp allowance, main versusU0422 and strict delayed each versusZ0031; strict ordinary>=T0619; diagnostic only.",
+    "partial_representatives": "Original first risk; highest minimum strict-delayed CAGR within risk; original first qualified main-recovered+strict-pressure-kept candidate, possibly worse DD. Diagnostic, not ranking change.",
+    "role": "Common framework and ranking unchanged; retain failures/unknown and empty sets."
+  },
+  "stopping_rule": "One fixed structural pool under the same92-expression universe; no result-based additions or coefficient refinement. At most7 real additive leaves. All registered new-signal neutralization controls included before evaluation. Delayed pressure anchorZ0031, parent-DDX0599, recoveryU0422; stronger Z0072 main-return view descriptive only. No independent/PIT/formal-promotion claim.",
+  "expected_unique_candidates": 968,
+  "new_signal_bases": [
+    "dy_instability_120d",
+    "implied_dividend_growth_120d"
+  ],
+  "registered_structural_formulas_before_control_closure": 283,
+  "registered_control_signatures": 686,
+  "parent_combination_view": {
+    "main_return_parent": "Z0072",
+    "rule": "Within execution set, main ordinary CAGR>=Z0072; same common order, descriptive count only, not a new gate/ranking."
+  },
+  "matched_controls": {
+    "rule": "Every nonempty subset of the two new expressions removed without redistribution; all controls included before evaluation. Same three cases/five scenarios. For reviewed candidates report leave-one and joint deletion; conditional paired interaction diagnostic, not causal attribution.",
+    "no_post_result_models": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "asset": "159361",
+  "product_asset": "159361",
+  "aliases": [
+    "A500",
+    "000510"
+  ],
+  "market": "CN",
+  "currency": "CNY",
+  "cash": "Shibor3M percent; release-aware lag2/carry5; ACT/365 simple daily interest proxy",
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "source": "data/local-artifacts/score-research/159361/native-v6-v1/prepared",
+  "input_adapter": "portable",
+  "maximum_factors": 3,
+  "sample_policy": {
+    "native_subject": "159361",
+    "native_start": "2024-11-19",
+    "registered_cases": [
+      "native"
+    ],
+    "proxy": null
+  },
+  "historical_pit": "unverified",
+  "default_max_rounds": 2,
+  "model_adapter": null,
+  "factor_contracts": {
+    "pb": {
+      "subject": "000510 pb",
+      "unit": "research ordinal 0-10",
+      "definition": "10*(1-average_tie_percentile_of_PB_over_complete_3_calendar_months)",
+      "availability": "same close for trend; lag2/3 CN sessions and carry5 for valuation",
+      "daily_update": "source available; live model not admitted"
+    },
+    "pe": {
+      "subject": "000510 pe",
+      "unit": "research ordinal 0-10",
+      "definition": "10*(1-average_tie_percentile_of_PE_over_complete_3_calendar_months)",
+      "availability": "same close for trend; lag2/3 CN sessions and carry5 for valuation",
+      "daily_update": "source available; live model not admitted"
+    },
+    "trend": {
+      "subject": "159361 own adjusted price",
+      "unit": "research ordinal 0-10",
+      "definition": "5+5*tanh(log(P/P[-60])/0.10)",
+      "availability": "same close for trend; lag2/3 CN sessions and carry5 for valuation",
+      "daily_update": "source available; live model not admitted"
+    }
+  },
+  "source_dependencies": [
+    "research/a500-native-v6-v1/prepare.py"
+  ]
+}

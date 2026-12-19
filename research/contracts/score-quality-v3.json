@@ -1,0 +1,11 @@
+{
+  "standard_id": "asset-score-quality-v3",
+  "version": "20261025",
+  "scope": "new score interpretations and explicitly admitted observation versions; previous evidence keeps its frozen contract",
+  "meaning_contract": "score-meaning-v1.json",
+  "required": ["finite_0_10_values", "complete_native_sessions", "causal_inputs_and_calibration", "continuous_declared_mapping", "meaning_audit_completed", "claims_match_evidence", "risk_and_support_limits_disclosed"],
+  "shape_diagnostics": {"contract": "score-quality-v2.json", "role": "diagnostic_only", "uniform_distribution_required": false},
+  "meaning": "A score must define what levels mean, and compare predeclared score bands with subsequent holding returns, risks and support. Audit completion does not certify unsupported pointwise returns, risk neutrality, probabilities or independence.",
+  "legacy_policy": "Do not rewrite old v2 pass/fail judgments or automatically requalify other assets.",
+  "strategy_policy": "Score-to-position rules remain separate. Changing a display mapping requires a new strategy/account version; old performance is not inherited."
+}

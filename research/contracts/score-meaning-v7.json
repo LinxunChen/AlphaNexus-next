@@ -1,0 +1,54 @@
+{
+  "standard_id": "score-meaning-v7",
+  "quality_standard": "asset-score-quality-v8",
+  "revision": "basic-quality-v1",
+  "rank_support_standard_id": "score-rank-support-v1",
+  "semantic_contract": "ordinary-one-year-cash-excess-meaning",
+  "neutral_bounds": [
+    4,
+    6
+  ],
+  "support": {
+    "minimum_n": 12,
+    "minimum_years": 3,
+    "minimum_remaining_n": 6
+  },
+  "auxiliary_minimum_remaining_n": 5,
+  "semantic_rules": {
+    "neutral_tolerance": 0.03,
+    "neutral_stress_tolerance": 0.04,
+    "minimum_delta": 0.02
+  },
+  "primary_case": "predeclared primary clock and month_end; no result-dependent reselection",
+  "rank_core_deletions": [
+    "single",
+    "influential"
+  ],
+  "rank_deletion_positive": [
+    "G",
+    "high_cash_excess",
+    "delta"
+  ],
+  "diagnostic_only": [
+    "entry_year",
+    "holding_year",
+    "stress_adjacent_order",
+    "stress_risk",
+    "neutral_year_sensitivity",
+    "auxiliary_clock_or_phase"
+  ],
+  "numeric_order": {
+    "maximum_merge_ulps": 4,
+    "exact_ties": "never_split",
+    "inversions": "never_allowed",
+    "merged_group_span": "at most four binary64 ULP; no chaining",
+    "economic_memberships": "unchanged"
+  },
+  "rank_stress_budget": 10000,
+  "distribution_policy": "integrity and completed investigation required; no uniform shape veto",
+  "strategy": "separate functional acceptance; not a score quality dimension or return hurdle",
+  "status": "approved_2026-10-29",
+  "legacy": "old frozen verdicts unchanged; explicit reassessment required",
+  "boundaries": "project use thresholds; not statistical significance, historical PIT, independent validation or future profit certification",
+  "auxiliary_neutral_tolerance": 0.04
+}

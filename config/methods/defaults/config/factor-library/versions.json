@@ -1,0 +1,2763 @@
+{
+  "schema": 1,
+  "versions": [
+    {
+      "effective_from": "2026-12-05T23:59:59+08:00",
+      "files": {
+        "calculations": {
+          "path": "calculations-20261205.json",
+          "sha256": "2456734f0f462684689ec2e4bf580048beb33503c80209c232f673b60d2d4a06"
+        },
+        "catalog": {
+          "path": "catalog-20261205.json.gz",
+          "sha256": "484bfe3745bfff7f06eabb4b8b0399f3700d48227d6b3120aa97716bcf4fb480"
+        },
+        "origins": {
+          "path": "origins-20261205.json.gz",
+          "sha256": "6af5d0abd9e6d9629c068dbd98afc0e4710bf7b8310fdd20e74cb307555befc1"
+        },
+        "qualifications": {
+          "path": "qualifications-20261205.json",
+          "sha256": "cc01a8e0a1b294987f1dd6b588aaf1a9935868b31e74e4d921b1caee44c77729"
+        }
+      },
+      "id": "2026-12-05.1"
+    },
+    {
+      "effective_from": "2026-12-06T23:16:03+08:00",
+      "files": {
+        "calculations": {
+          "path": "calculations-20261205.json",
+          "sha256": "2456734f0f462684689ec2e4bf580048beb33503c80209c232f673b60d2d4a06"
+        },
+        "catalog": {
+          "path": "catalog-20261206-gold-real.json.gz",
+          "sha256": "5fbc5836089cda70e3eb5a8da0006d9a4988b4951b7a6bbdd1c711d8b5a9dea3"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-real.json.gz",
+          "sha256": "d1412354b8e05411730bad89b74b232d02f0f9ad96706bd06c1321dbdbc190ba"
+        },
+        "qualifications": {
+          "path": "qualifications-20261206-gold-real.json",
+          "sha256": "3bcf7306e5b6f11f79d0ef6b444c392797386cccb5c63852be9567e7d8f5387a"
+        }
+      },
+      "id": "2026-12-06.1"
+    },
+    {
+      "effective_from": "2026-12-06T23:20:31+08:00",
+      "files": {
+        "calculations": {
+          "path": "calculations-20261206-gold-real.json",
+          "sha256": "ec4c39e08720a4e6f503c319ec62db290a3ccfc06486e3d523ba5807ff36a9d6"
+        },
+        "catalog": {
+          "path": "catalog-20261206-gold-real.json.gz",
+          "sha256": "5fbc5836089cda70e3eb5a8da0006d9a4988b4951b7a6bbdd1c711d8b5a9dea3"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-real.json.gz",
+          "sha256": "d1412354b8e05411730bad89b74b232d02f0f9ad96706bd06c1321dbdbc190ba"
+        },
+        "qualifications": {
+          "path": "qualifications-20261206-gold-real.json",
+          "sha256": "3bcf7306e5b6f11f79d0ef6b444c392797386cccb5c63852be9567e7d8f5387a"
+        }
+      },
+      "id": "2026-12-06.2-gold-calculation"
+    },
+    {
+      "effective_from": "2026-12-06T23:21:43+08:00",
+      "files": {
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "calculations": {
+          "path": "calculations-20261206-brk-pair.json",
+          "sha256": "0fd466830473513543eb28a8ca17eea66849e3f8315956a6d52253b7d3fb538f"
+        },
+        "catalog": {
+          "path": "catalog-20261206-brk-pair.json.gz",
+          "sha256": "8693cc16b155430c4ca345c6d12b59f339ed3e9633cc45d3f16512ec29939220"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-real.json.gz",
+          "sha256": "d1412354b8e05411730bad89b74b232d02f0f9ad96706bd06c1321dbdbc190ba"
+        },
+        "qualifications": {
+          "path": "qualifications-20261206-brk-pair.json",
+          "sha256": "6f939b2f7c12fcb08a693e837a912ca273184c9b934623d776dd4f496b8e1c99"
+        }
+      },
+      "id": "2026-12-06.3"
+    },
+    {
+      "effective_from": "2026-12-06T23:38:10+08:00",
+      "files": {
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261206-brk-ten-year.json",
+          "sha256": "271020c30e98ba42e71b79344c1ce59e83dbd12bbc17d4247fea434a56d99724"
+        },
+        "catalog": {
+          "path": "catalog-20261206-brk-ten-year.json.gz",
+          "sha256": "ca822122e48d91ada968c884d2585e9f3159b7a446273150aa80a17ea854f0ac"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-real.json.gz",
+          "sha256": "d1412354b8e05411730bad89b74b232d02f0f9ad96706bd06c1321dbdbc190ba"
+        },
+        "qualifications": {
+          "path": "qualifications-20261206-brk-ten-year.json",
+          "sha256": "fa06ce8a89ae76d4b0c6c04c3d5e7aa4339f76769d5ed3515bdbbd1a81fa3876"
+        }
+      },
+      "id": "2026-12-06.4"
+    },
+    {
+      "effective_from": "2026-12-06T23:50:43+08:00",
+      "files": {
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261206-gold-dollar-ecb.json",
+          "sha256": "454a9c4463478fd05960287b73751e04c19a2974c3001bbd9b966bf7ce0176fd"
+        },
+        "catalog": {
+          "path": "catalog-20261206-gold-dollar-ecb.json.gz",
+          "sha256": "e12ecc17706ad3da9ce0265bde5a8841a97f9cd9150a335d4ea565caf89e76b3"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-dollar-ecb.json.gz",
+          "sha256": "e717018886288f8c59a953c5d598ad91053c55b7f0136fae66ab29237bd766ee"
+        },
+        "qualifications": {
+          "path": "qualifications-20261206-gold-dollar-ecb.json",
+          "sha256": "ed1dfe9a8aa3deb7fe59764758dc0d52adf1b1a27ff6bd9db83e6dda2536ed4a"
+        }
+      },
+      "id": "2026-12-06.gold-dollar-ecb"
+    },
+    {
+      "effective_from": "2026-12-08T13:25:00+08:00",
+      "files": {
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261206-gold-dollar-ecb.json",
+          "sha256": "454a9c4463478fd05960287b73751e04c19a2974c3001bbd9b966bf7ce0176fd"
+        },
+        "catalog": {
+          "path": "catalog-20261208-gold-ai-ecb.json.gz",
+          "sha256": "b131564043c27e4162860927bd417ec839f00410dbfe49c73fd65220a846d859"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "origins": {
+          "path": "origins-20261206-gold-dollar-ecb.json.gz",
+          "sha256": "e717018886288f8c59a953c5d598ad91053c55b7f0136fae66ab29237bd766ee"
+        },
+        "qualifications": {
+          "path": "qualifications-20261208-gold-ai-ecb.json",
+          "sha256": "7fa414ef8265a58b8760c46c0cd92b41b715c635cb2ce3b525f56220bee694e1"
+        }
+      },
+      "id": "2026-12-08.gold-ai-ecb"
+    },
+    {
+      "effective_from": "2026-12-08T14:12:00+08:00",
+      "files": {
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261206-gold-dollar-ecb.json",
+          "sha256": "454a9c4463478fd05960287b73751e04c19a2974c3001bbd9b966bf7ce0176fd"
+        },
+        "catalog": {
+          "path": "catalog-20261208-gold-ice-ai-retired.json.gz",
+          "sha256": "cd28aac8d22041b0915f4e9858167e1f464808e2c8cd0e6fcb287b25f8cc11a6"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261208-gold-ice-ai-retired.json.gz",
+          "sha256": "edb2fd0c5c511e24f959ba8fd1a692912c24cf0e119a0ea7a1d849acf9c5539f"
+        },
+        "qualifications": {
+          "path": "qualifications-20261208-gold-ice-ai-retired.json",
+          "sha256": "3266bb9b143dd1ff3ef7b5bfaee7665105fc1c18b6312550206db3424018fe73"
+        }
+      },
+      "id": "2026-12-08.gold-ice-ai-retired"
+    },
+    {
+      "effective_from": "2026-12-10T05:00:00+08:00",
+      "files": {
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261209-brk-close.json",
+          "sha256": "0cf82a9387068585553196f69cf129900370165c01f785f99512f456a2aba21b"
+        },
+        "catalog": {
+          "path": "catalog-20261209-brk-close.json.gz",
+          "sha256": "39257675a375afb788c5f86df3970fe874c7e250c53ba443f1b3fd8a027b2a39"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261208-gold-ice-ai-retired.json.gz",
+          "sha256": "edb2fd0c5c511e24f959ba8fd1a692912c24cf0e119a0ea7a1d849acf9c5539f"
+        },
+        "qualifications": {
+          "path": "qualifications-20261209-brk-close.json",
+          "sha256": "62ae0976a7dcf525337c6958bfb04465efdddfb10f28f4a63c7ec6137a4ae5aa"
+        }
+      },
+      "id": "2026-12-09.brk-close"
+    },
+    {
+      "effective_from": "2026-12-10T11:53:38+08:00",
+      "files": {
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261210-brk-precision.json",
+          "sha256": "9336dd879b86d3163ce095d516649d1b9a484130f24b82a99ba8281a0224df63"
+        },
+        "catalog": {
+          "path": "catalog-20261210-brk-precision.json.gz",
+          "sha256": "ddf85210252f49c1062b710a8f16b2f60e35ab96626ccd5c5e30441f97048db5"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261208-gold-ice-ai-retired.json.gz",
+          "sha256": "edb2fd0c5c511e24f959ba8fd1a692912c24cf0e119a0ea7a1d849acf9c5539f"
+        },
+        "qualifications": {
+          "path": "qualifications-20261210-brk-precision.json",
+          "sha256": "5fb6567bd46b747324690bb4ff046d9e0c65db6339d06335eb6f1678245a9353"
+        }
+      },
+      "id": "2026-12-10.brk-pb-precision"
+    },
+    {
+      "effective_from": "2026-12-10T12:30:19.983915+00:00",
+      "files": {
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261210-brk-precision.json",
+          "sha256": "9336dd879b86d3163ce095d516649d1b9a484130f24b82a99ba8281a0224df63"
+        },
+        "catalog": {
+          "path": "catalog-20261210-brk-precision.json.gz",
+          "sha256": "ddf85210252f49c1062b710a8f16b2f60e35ab96626ccd5c5e30441f97048db5"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261210-source-revision.json.gz",
+          "sha256": "c27675c655347a64f6376cd955d55077535a066201973aa80c6c718bde37fc2f"
+        },
+        "qualifications": {
+          "path": "qualifications-20261210-brk-precision.json",
+          "sha256": "5fb6567bd46b747324690bb4ff046d9e0c65db6339d06335eb6f1678245a9353"
+        },
+        "source_replay_compatibility": {
+          "path": "source-replay-compatibility-20261210.json",
+          "sha256": "70fe5626dc52ba23774de707a40523e1dd26e9ed77a7f388579b4e29e8c62cc3"
+        }
+      },
+      "id": "2026-12-10.source-revision"
+    },
+    {
+      "effective_from": "2026-12-11T00:00:00+08:00",
+      "files": {
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261211-gold-ai-regular.json",
+          "sha256": "abf3491a38b5b47dd3663c4bff6ad80b441ae3aded8b25ab33eacb1e1b6003e5"
+        },
+        "catalog": {
+          "path": "catalog-20261211-gold-ai-regular.json.gz",
+          "sha256": "dcbd479e6745697e9f1e665c72f57d9a3281459e065fa5f2a90a8c287d524ddc"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261210-source-revision.json.gz",
+          "sha256": "c27675c655347a64f6376cd955d55077535a066201973aa80c6c718bde37fc2f"
+        },
+        "qualifications": {
+          "path": "qualifications-20261211-gold-ai-regular.json",
+          "sha256": "dbc8e380964eb991bfcc0abd91232b3450f5acc5c3d130a37cbee061e0efd62c"
+        },
+        "source_replay_compatibility": {
+          "path": "source-replay-compatibility-20261210.json",
+          "sha256": "70fe5626dc52ba23774de707a40523e1dd26e9ed77a7f388579b4e29e8c62cc3"
+        }
+      },
+      "id": "2026-12-11.gold-ai-regular"
+    },
+    {
+      "effective_from": "2026-12-12T10:00:00+08:00",
+      "files": {
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261211-gold-ai-regular.json",
+          "sha256": "abf3491a38b5b47dd3663c4bff6ad80b441ae3aded8b25ab33eacb1e1b6003e5"
+        },
+        "catalog": {
+          "path": "catalog-20261212-source-revisions.json.gz",
+          "sha256": "b065fd92b480c06ee19ae0ca632c7971397a4974c8d629c9802972fcb3e26a72"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261212-revisions.json.gz",
+          "sha256": "ca6eac96a03076f153aaf39c0516170c6fbb9564a1dba5fe1d490efcbae3665c"
+        },
+        "qualifications": {
+          "path": "qualifications-20261211-gold-ai-regular.json",
+          "sha256": "dbc8e380964eb991bfcc0abd91232b3450f5acc5c3d130a37cbee061e0efd62c"
+        },
+        "source_replay_compatibility": {
+          "path": "source-replay-compatibility-20261212.json",
+          "sha256": "2899d995bcb6e7c14bbf50fdfa1cf0fc7dfb1391700a01731a0dda6182a15f41"
+        }
+      },
+      "id": "2026-12-12.source-revisions"
+    },
+    {
+      "effective_from": "2026-12-12T13:36:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261211-gold-ai-regular.json",
+          "sha256": "abf3491a38b5b47dd3663c4bff6ad80b441ae3aded8b25ab33eacb1e1b6003e5"
+        },
+        "catalog": {
+          "path": "catalog-20261212-a500-daily.json.gz",
+          "sha256": "aae40bc6c23378a11f2efd948d125d87a9ab8f5b50f63a60ad807794ecd3d60d"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261212-revisions.json.gz",
+          "sha256": "ca6eac96a03076f153aaf39c0516170c6fbb9564a1dba5fe1d490efcbae3665c"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-a500-daily.json",
+          "sha256": "3a2756a81b35cd93843eaee150cc12a61116d2ce91bfd688999ff744f14bea91"
+        },
+        "source_replay_compatibility": {
+          "path": "source-replay-compatibility-20261212.json",
+          "sha256": "2899d995bcb6e7c14bbf50fdfa1cf0fc7dfb1391700a01731a0dda6182a15f41"
+        }
+      },
+      "id": "2026-12-12.a500-daily"
+    },
+    {
+      "effective_from": "2026-12-12T15:25:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261212-input-rules.json",
+          "sha256": "a0aefdfe051d64bc640f2a68c1f7a2338301d3f080147bbfaf3e146b31b6d34a"
+        },
+        "catalog": {
+          "path": "catalog-20261212-input-rules.json.gz",
+          "sha256": "28e3de87922402d8dc90e71a82b45861c62fe9d51a5cba5ef65525927cea4f87"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261212-input-rules.json.gz",
+          "sha256": "0561cb2e05cd33bdca83087bfb9894564f04fca2725dab7abe98939a0d25c1d2"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261212-input-rules.json",
+          "sha256": "07861acf15590d5532868b381763c0324306078c921bb754cfee1980428a351a"
+        }
+      },
+      "id": "2026-12-12.input-rules"
+    },
+    {
+      "effective_from": "2026-12-12T17:58:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculations": {
+          "path": "calculations-20261212-recovery.json",
+          "sha256": "a0aefdfe051d64bc640f2a68c1f7a2338301d3f080147bbfaf3e146b31b6d34a"
+        },
+        "catalog": {
+          "path": "catalog-20261212-input-rules.json.gz",
+          "sha256": "28e3de87922402d8dc90e71a82b45861c62fe9d51a5cba5ef65525927cea4f87"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261212-recovery.json.gz",
+          "sha256": "88f0a0f15d94680ede64aff7fc96283dca61b0b91a76305b2afc4750aac2f4e6"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261212-recovery.json",
+          "sha256": "1903322d8f47bb3fe17b0584381bbac0a70d683a519bcbd78a3d718a84dc984e"
+        }
+      },
+      "id": "2026-12-12.automatic-recovery"
+    },
+    {
+      "effective_from": "2026-12-12T23:37:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261212-reviewed.json",
+          "sha256": "600340e9edb64dd77d6e08943ff8dda59596278d544278ef3563038036a7a16b"
+        },
+        "calculations": {
+          "path": "calculations-20261212-reviewed.json",
+          "sha256": "13a767fd06da5602889db4de441c3676ee6a075f1290d90c02ceae6760002754"
+        },
+        "catalog": {
+          "path": "catalog-20261212-input-rules.json.gz",
+          "sha256": "28e3de87922402d8dc90e71a82b45861c62fe9d51a5cba5ef65525927cea4f87"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261212-reviewed.json.gz",
+          "sha256": "6bc6b735764f1897f59f588aeb8134acec347291cc53fda157311cdb93b43923"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261212-reviewed.json",
+          "sha256": "f54b6c8109873a7d8d566aae3918105f076f0b69ac9353c2f8ab2815a0e11224"
+        }
+      },
+      "id": "2026-12-12.implementation-review"
+    },
+    {
+      "effective_from": "2026-12-13T16:17:19+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261212-reviewed.json",
+          "sha256": "600340e9edb64dd77d6e08943ff8dda59596278d544278ef3563038036a7a16b"
+        },
+        "calculations": {
+          "path": "calculations-20261212-reviewed.json",
+          "sha256": "13a767fd06da5602889db4de441c3676ee6a075f1290d90c02ceae6760002754"
+        },
+        "candidates": {
+          "path": "candidates-20261213.json",
+          "sha256": "3b9b009383d345f6d1889f546f3d5086d52b438737c9fab1422ed0a926a0657a"
+        },
+        "catalog": {
+          "path": "catalog-20261213-candidates.json.gz",
+          "sha256": "b889cc5c315d7cd3f1a5a433c4f36e2cabc094857375cbe2a66ec0e1a237ff8f"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261213-candidates-v2.json.gz",
+          "sha256": "1e5955ba2f4d4de860dbf5ea70b48d2f74097a01acebb47af193e0c7914ed0f8"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261212-reviewed.json",
+          "sha256": "f54b6c8109873a7d8d566aae3918105f076f0b69ac9353c2f8ab2815a0e11224"
+        }
+      },
+      "id": "2026-12-13.l1-forward-review.v2"
+    },
+    {
+      "effective_from": "2026-12-13T21:48:30+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261212-reviewed.json",
+          "sha256": "600340e9edb64dd77d6e08943ff8dda59596278d544278ef3563038036a7a16b"
+        },
+        "calculations": {
+          "path": "calculations-20261212-reviewed.json",
+          "sha256": "13a767fd06da5602889db4de441c3676ee6a075f1290d90c02ceae6760002754"
+        },
+        "candidates": {
+          "path": "candidates-20261213.json",
+          "sha256": "3b9b009383d345f6d1889f546f3d5086d52b438737c9fab1422ed0a926a0657a"
+        },
+        "catalog": {
+          "path": "catalog-20261213-candidates.json.gz",
+          "sha256": "b889cc5c315d7cd3f1a5a433c4f36e2cabc094857375cbe2a66ec0e1a237ff8f"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261213-research.json.gz",
+          "sha256": "9055edcc776dd561b0f061d141650c6dd9b57b2ce1c1c8844e4c2b2b3e4628c6"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261212-reviewed.json",
+          "sha256": "f54b6c8109873a7d8d566aae3918105f076f0b69ac9353c2f8ab2815a0e11224"
+        }
+      },
+      "id": "2026-12-13.l1-forward-review.v3"
+    },
+    {
+      "effective_from": "2026-12-14T19:31:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261212-reviewed.json",
+          "sha256": "600340e9edb64dd77d6e08943ff8dda59596278d544278ef3563038036a7a16b"
+        },
+        "calculations": {
+          "path": "calculations-20261214-readiness.json",
+          "sha256": "f5deb4537e785d254da912a3529eeb1a706d79c19578c283fdf6ab5d26180e81"
+        },
+        "candidates": {
+          "path": "candidates-20261213.json",
+          "sha256": "3b9b009383d345f6d1889f546f3d5086d52b438737c9fab1422ed0a926a0657a"
+        },
+        "catalog": {
+          "path": "catalog-20261213-candidates.json.gz",
+          "sha256": "b889cc5c315d7cd3f1a5a433c4f36e2cabc094857375cbe2a66ec0e1a237ff8f"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261214-readiness.json.gz",
+          "sha256": "8d233aa6df94c7dcf10e3acda729e3fdfbcdf84779cff0dd0ba4951360933f59"
+        },
+        "qualifications": {
+          "path": "qualifications-20261212-input-rules.json",
+          "sha256": "4c15c0fa9b6271be045b0264bbe3973838627104b32d2a16e7cba7cd06ee98c3"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261214-readiness.json",
+          "sha256": "434e44fa6c9f76057a0a8076f90c8f4e10ad4a9ce0a654b0776a77bae7a79795"
+        }
+      },
+      "id": "2026-12-14.score-readiness"
+    },
+    {
+      "effective_from": "2026-12-15T00:00:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "calculations-20261215-timing.json",
+          "sha256": "34b8e7d9ca0fcb8347ac0c061a5ddebd764aa957092cb44f3cc669cf4b1b7ee8"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261215-timing.json.gz",
+          "sha256": "f7edfb7a1932700dae08a2669cb1f15cc463f7f47b636d8266ec5ae282172a8c"
+        },
+        "feature_timing": {
+          "path": "timing-20261215.json",
+          "sha256": "d450e5a34a957ca16d50d674fac0c21ce9ef4c565b8a8d1a90febd4ed70ae29d"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261215-timing.json.gz",
+          "sha256": "30436169ff01a306c3ba7ccf3be5d1ef07f1d5c75870cea14ee9537b9631fce1"
+        },
+        "qualifications": {
+          "path": "qualifications-20261215-timing.json",
+          "sha256": "4796626b7fe18c24aeaeea4f599369913608d0e312a041426c2e50b7f152d7d5"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-timing.json",
+          "sha256": "4e79afdfff02505f753843fa29ce67dc5c167b61b9881036fea7ef1968a8e80f"
+        }
+      },
+      "id": "2026-12-15.feature-timing"
+    },
+    {
+      "effective_from": "2026-12-15T18:01:12+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500-daily-market800_pb-20261212.json",
+          "sha256": "4263fbbf672f49dc2b6f28412ddb18cdf6de3b98871b75a8819d3fedb0e027fd"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500-daily-pb_cycle-20261212.json",
+          "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "calculations-20261215-timing.json",
+          "sha256": "34b8e7d9ca0fcb8347ac0c061a5ddebd764aa957092cb44f3cc669cf4b1b7ee8"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261215-timing.json.gz",
+          "sha256": "f7edfb7a1932700dae08a2669cb1f15cc463f7f47b636d8266ec5ae282172a8c"
+        },
+        "feature_timing": {
+          "path": "timing-20261215.json",
+          "sha256": "d450e5a34a957ca16d50d674fac0c21ce9ef4c565b8a8d1a90febd4ed70ae29d"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261215-pb-adapter.json.gz",
+          "sha256": "9f9959132c982a9abe10033174c4015f3799635fc5159a948289b6b199bfbbbe"
+        },
+        "qualifications": {
+          "path": "qualifications-20261215-timing.json",
+          "sha256": "4796626b7fe18c24aeaeea4f599369913608d0e312a041426c2e50b7f152d7d5"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        }
+      },
+      "id": "2026-12-15.pb-adapter"
+    },
+    {
+      "effective_from": "2026-12-15T18:01:13+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "calculations-20261215-timing.json",
+          "sha256": "34b8e7d9ca0fcb8347ac0c061a5ddebd764aa957092cb44f3cc669cf4b1b7ee8"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-a500-t0.json.gz",
+          "sha256": "3088e0245b9f69cb0cc0a1f3110d6b6acf2626e9145caa494736b404f71a823b"
+        },
+        "feature_timing": {
+          "path": "feature_timing-a500-t0.json",
+          "sha256": "7ac3e16c84a71b6235b4c0306a265b03f85e1abc00fc649eed18ec679b4121f0"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261215-pb-adapter.json.gz",
+          "sha256": "9f9959132c982a9abe10033174c4015f3799635fc5159a948289b6b199bfbbbe"
+        },
+        "qualifications": {
+          "path": "qualifications-a500-t0.json",
+          "sha256": "7518c161d569625d64ccf74f5f4bb6ee6267199e432000752ef0d30571e55f01"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        }
+      },
+      "id": "2026-12-15.a500-same-session"
+    },
+    {
+      "effective_from": "2026-12-15T19:05:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "calculations-20261215-timing.json",
+          "sha256": "34b8e7d9ca0fcb8347ac0c061a5ddebd764aa957092cb44f3cc669cf4b1b7ee8"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-563020-timing.json.gz",
+          "sha256": "61d280cea8fdc69c1513a8fa7c137fcd4256ed55e7fcb69d1705b7fd9b86e3e9"
+        },
+        "feature_timing": {
+          "path": "feature_timing-563020-timing.json",
+          "sha256": "fd5ee02b800016dfcc5b42b21bcbb47586e18600f29d9b4d86940370c20bde38"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261215-pb-adapter.json.gz",
+          "sha256": "9f9959132c982a9abe10033174c4015f3799635fc5159a948289b6b199bfbbbe"
+        },
+        "qualifications": {
+          "path": "qualifications-563020-timing.json",
+          "sha256": "6ae187986dbbe7616fe95123db51e5ee927523bb9faa6c6e113a03b2efe16570"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-15.563020-timing"
+    },
+    {
+      "effective_from": "2026-12-15T23:37:44.827068+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "2026-12-15.gold-treasury-l2-calculations.json.gz",
+          "sha256": "858dfeb64c4dcf2ad58a02b2bb826422787e305933a0cdcb85e4954098d0de95"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "2026-12-15.gold-treasury-l2-catalog.json.gz",
+          "sha256": "66169fa97e22f4c7567ed18d4aeeaf55da69ddf87e4aa8d05acc3bf680fb8d72"
+        },
+        "feature_timing": {
+          "path": "2026-12-15.gold-treasury-l2-feature_timing.json.gz",
+          "sha256": "fd4903997aec53c3f6984e60d8ed74909751e5f5dd75166df0133dd0b8324831"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "2026-12-15.gold-treasury-l2-origins.json.gz",
+          "sha256": "75946fb2e9b87401055a5f4a336750c84ab5cfa506856b7c815081642933a9c3"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qualifications": {
+          "path": "2026-12-15.gold-treasury-l2-qualifications.json.gz",
+          "sha256": "2dcdd1cb8e2c3071ccb03bc550440d2498cb8c3ab8659f729eecdb00ecf0f3c5"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-15.gold-treasury-l2"
+    },
+    {
+      "effective_from": "2026-12-16T08:16:40+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "2026-12-15.gold-treasury-l2-calculations.json.gz",
+          "sha256": "858dfeb64c4dcf2ad58a02b2bb826422787e305933a0cdcb85e4954098d0de95"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "2026-12-16.QQQM-after-563020-catalog.json.gz",
+          "sha256": "d3f50fab8ddeadc87de3c0afa977b309620b0e5fa17ed48d6bc9f66f19c3d65c"
+        },
+        "feature_timing": {
+          "path": "2026-12-16.QQQM-after-563020-feature_timing.json.gz",
+          "sha256": "ed2bc9a18957dee615a6d55924b7c281e6a30e9da05bfad84e1b5231881cc480"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "2026-12-15.gold-treasury-l2-origins.json.gz",
+          "sha256": "75946fb2e9b87401055a5f4a336750c84ab5cfa506856b7c815081642933a9c3"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qualifications": {
+          "path": "2026-12-16.QQQM-after-563020-qualifications.json.gz",
+          "sha256": "fcf17d3bc590191a815b5073b25ccdd45ce5fd5369c76d08541e54961237b023"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.QQQM-after-563020"
+    },
+    {
+      "effective_from": "2026-12-16T09:07:50+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "2026-12-15.gold-treasury-l2-calculations.json.gz",
+          "sha256": "858dfeb64c4dcf2ad58a02b2bb826422787e305933a0cdcb85e4954098d0de95"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261216-BRK-B.json.gz",
+          "sha256": "33a990db1a3f5f6247b72038926977a948078575d89a480973d0a350f3010432"
+        },
+        "feature_timing": {
+          "path": "feature_timing-20261216-BRK-B.json",
+          "sha256": "bfc9dfb401fa2d0064b32890fef77b8ecebcc1f111d2b1569d4dd1f7a22b82a4"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "2026-12-15.gold-treasury-l2-origins.json.gz",
+          "sha256": "75946fb2e9b87401055a5f4a336750c84ab5cfa506856b7c815081642933a9c3"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qualifications": {
+          "path": "qualifications-20261216-BRK-B.json",
+          "sha256": "c236e435aa9b2bb46bdc374675a168bdc13a9375f6303c9439e340dadf60fa7e"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.BRK-B-timing"
+    },
+    {
+      "effective_from": "2026-12-16T13:48:58+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "qqqm-ai-rate-20261216-calculations.json.gz",
+          "sha256": "ad8dbde8a2b25a2bfbb46965e2d6170b46e53a30b5446a62dafb094255660a62"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "qqqm-ai-rate-20261216-catalog.json.gz",
+          "sha256": "5cedd32389f71146da4011782ae208569d29319e7aa8c2b904eca4f4b7e3603c"
+        },
+        "feature_timing": {
+          "path": "qqqm-ai-rate-20261216-feature_timing.json.gz",
+          "sha256": "1445bf9c3b027df0f8ff9cb19fe1addcd978b496e85d0f48fd77047d37e40a97"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "qqqm-ai-rate-20261216-origins.json.gz",
+          "sha256": "b8350f6fd1da1e58c066109eca913437d7da4361ac2444c03fab693fd16fd794"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "qqqm-ai-rate-20261216-qualifications.json.gz",
+          "sha256": "5f2d395c86f4f7bfcf9c04cc4eaa9a1de9eb6a0ec7de3f97b4b2a62789804951"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.qqqm-ai-rate"
+    },
+    {
+      "effective_from": "2026-12-16T13:58:23+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "qqqm-ai-rate-20261216-calculations.json.gz",
+          "sha256": "ad8dbde8a2b25a2bfbb46965e2d6170b46e53a30b5446a62dafb094255660a62"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "ai-evidence-v7-20261216-catalog.json.gz",
+          "sha256": "1952bc7659280cbdd84fe7ad21b0ed62ebfd5a66a9007c5e5a419e9337434e88"
+        },
+        "feature_timing": {
+          "path": "ai-evidence-v7-20261216-feature_timing.json.gz",
+          "sha256": "d6e29468b3c92dca56f6c3129ca3c8323020b918c491e2ab05d4593eec73ac78"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "qqqm-ai-rate-20261216-origins.json.gz",
+          "sha256": "b8350f6fd1da1e58c066109eca913437d7da4361ac2444c03fab693fd16fd794"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "ai-evidence-v7-20261216-qualifications.json.gz",
+          "sha256": "1bbab0566836cfd158f4c680af70b69ee312abe5aabf2a7f4ed6c3618a6009f5"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.ai-evidence-v7"
+    },
+    {
+      "effective_from": "2026-12-16T17:04:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "qqqm-ai-rate-20261216-calculations.json.gz",
+          "sha256": "ad8dbde8a2b25a2bfbb46965e2d6170b46e53a30b5446a62dafb094255660a62"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261216-159209.json.gz",
+          "sha256": "9780259cfdbe7c19b530ed754e8337520568bd08a9c6f7cfe4699250443c902d"
+        },
+        "feature_timing": {
+          "path": "feature_timing-20261216-159209.json",
+          "sha256": "c3f02812ffc89b107bfbfc8d491ce9f0601b5a4386553e8cb4ad8a18b4e05684"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "qqqm-ai-rate-20261216-origins.json.gz",
+          "sha256": "b8350f6fd1da1e58c066109eca913437d7da4361ac2444c03fab693fd16fd794"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "qualifications-20261216-159209.json",
+          "sha256": "11459f5746eff8ac495acf5e6390aac39507993c8f94899de7445268c0b75370"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_1306bb34f327617549": {
+          "path": "timing_1306bb34f327617549-159209-timing.json",
+          "sha256": "575e22b623469f2cd54e7fcbb4088a7f2f34a1a02d51c39c440fa6948b2fcffa"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_2a4915707eddc2b1a3": {
+          "path": "timing_2a4915707eddc2b1a3-159209-timing.json",
+          "sha256": "5abd5637a5bb91a5ab8c89e747f3f1d85904a7745ad8afa9da366f802441ba6e"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_3d96f442e5b608f428": {
+          "path": "timing_3d96f442e5b608f428-159209-timing.json",
+          "sha256": "1510fe1b31c0cf3c9bf18679474482e0982ea1f6592ad2432a6fcc21fc29fcff"
+        },
+        "timing_58f4776357c0fb9b67": {
+          "path": "timing_58f4776357c0fb9b67-159209-timing.json",
+          "sha256": "ecc1fbcca8b71330fc850707f43fc7dabc01aba6c23a63794e41b28b05d995b1"
+        },
+        "timing_68142128685f94c690": {
+          "path": "timing_68142128685f94c690-159209-timing.json",
+          "sha256": "8492f94f148a09a7a139d993c570d9228415f80d9755af99d2c1840aa798e223"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9cc66e9b339a6f46d7": {
+          "path": "timing_9cc66e9b339a6f46d7-159209-timing.json",
+          "sha256": "f0edd86d85daf921101ba05d94fd8779d680e476d4ac8cb1494916c469abd500"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_d2f87d823cdf429d8e": {
+          "path": "timing_d2f87d823cdf429d8e-159209-timing.json",
+          "sha256": "d23bfad61f1ae2e4762f08d5e42d54ab1fd44b1080bdc0a31c7f0e67425c40b9"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.159209-timing"
+    },
+    {
+      "effective_from": "2026-12-16T23:35:54+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "qqqm-ai-rate-20261216-calculations.json.gz",
+          "sha256": "ad8dbde8a2b25a2bfbb46965e2d6170b46e53a30b5446a62dafb094255660a62"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261216-159209.json.gz",
+          "sha256": "9780259cfdbe7c19b530ed754e8337520568bd08a9c6f7cfe4699250443c902d"
+        },
+        "feature_timing": {
+          "path": "feature_timing-20261216-159209.json",
+          "sha256": "c3f02812ffc89b107bfbfc8d491ce9f0601b5a4386553e8cb4ad8a18b4e05684"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261216-source-review.json.gz",
+          "sha256": "3048e3cff97deb37c7533e3b940bbbba12a3786f5a5f1e49552dc48d2a2dea65"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "qualifications-20261216-159209.json",
+          "sha256": "11459f5746eff8ac495acf5e6390aac39507993c8f94899de7445268c0b75370"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_1306bb34f327617549": {
+          "path": "timing_1306bb34f327617549-159209-timing.json",
+          "sha256": "575e22b623469f2cd54e7fcbb4088a7f2f34a1a02d51c39c440fa6948b2fcffa"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_2a4915707eddc2b1a3": {
+          "path": "timing_2a4915707eddc2b1a3-159209-timing.json",
+          "sha256": "5abd5637a5bb91a5ab8c89e747f3f1d85904a7745ad8afa9da366f802441ba6e"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_3d96f442e5b608f428": {
+          "path": "timing_3d96f442e5b608f428-159209-timing.json",
+          "sha256": "1510fe1b31c0cf3c9bf18679474482e0982ea1f6592ad2432a6fcc21fc29fcff"
+        },
+        "timing_58f4776357c0fb9b67": {
+          "path": "timing_58f4776357c0fb9b67-159209-timing.json",
+          "sha256": "ecc1fbcca8b71330fc850707f43fc7dabc01aba6c23a63794e41b28b05d995b1"
+        },
+        "timing_68142128685f94c690": {
+          "path": "timing_68142128685f94c690-159209-timing.json",
+          "sha256": "8492f94f148a09a7a139d993c570d9228415f80d9755af99d2c1840aa798e223"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9cc66e9b339a6f46d7": {
+          "path": "timing_9cc66e9b339a6f46d7-159209-timing.json",
+          "sha256": "f0edd86d85daf921101ba05d94fd8779d680e476d4ac8cb1494916c469abd500"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_d2f87d823cdf429d8e": {
+          "path": "timing_d2f87d823cdf429d8e-159209-timing.json",
+          "sha256": "d23bfad61f1ae2e4762f08d5e42d54ab1fd44b1080bdc0a31c7f0e67425c40b9"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-16.source-review"
+    },
+    {
+      "effective_from": "2026-12-17T22:47:08+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "calculation-compatibility-20261215-timing.json",
+          "sha256": "4655d128965074bf2c1f613fa1cdb34194b6b3b5bbbe4788ffc19a6eeb5f51ad"
+        },
+        "calculations": {
+          "path": "qqqm-ai-rate-20261216-calculations.json.gz",
+          "sha256": "ad8dbde8a2b25a2bfbb46965e2d6170b46e53a30b5446a62dafb094255660a62"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261216-159209.json.gz",
+          "sha256": "9780259cfdbe7c19b530ed754e8337520568bd08a9c6f7cfe4699250443c902d"
+        },
+        "feature_timing": {
+          "path": "feature_timing-20261216-159209.json",
+          "sha256": "c3f02812ffc89b107bfbfc8d491ce9f0601b5a4386553e8cb4ad8a18b4e05684"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "origins-20261217-operations.json.gz",
+          "sha256": "e8cb4a74ad1d5176b9121f52fd42bc398ea0f0928fd2f31996aa275274f2afbe"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "qualifications-20261216-159209.json",
+          "sha256": "11459f5746eff8ac495acf5e6390aac39507993c8f94899de7445268c0b75370"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "source-compatibility-20261215-pb-adapter.json",
+          "sha256": "51ed691a00ac9cc51a241afe36f2cb1aed3f350aada9d57bc799e0f47bf8f1b1"
+        },
+        "timing_1306bb34f327617549": {
+          "path": "timing_1306bb34f327617549-159209-timing.json",
+          "sha256": "575e22b623469f2cd54e7fcbb4088a7f2f34a1a02d51c39c440fa6948b2fcffa"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_2a4915707eddc2b1a3": {
+          "path": "timing_2a4915707eddc2b1a3-159209-timing.json",
+          "sha256": "5abd5637a5bb91a5ab8c89e747f3f1d85904a7745ad8afa9da366f802441ba6e"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_3d96f442e5b608f428": {
+          "path": "timing_3d96f442e5b608f428-159209-timing.json",
+          "sha256": "1510fe1b31c0cf3c9bf18679474482e0982ea1f6592ad2432a6fcc21fc29fcff"
+        },
+        "timing_58f4776357c0fb9b67": {
+          "path": "timing_58f4776357c0fb9b67-159209-timing.json",
+          "sha256": "ecc1fbcca8b71330fc850707f43fc7dabc01aba6c23a63794e41b28b05d995b1"
+        },
+        "timing_68142128685f94c690": {
+          "path": "timing_68142128685f94c690-159209-timing.json",
+          "sha256": "8492f94f148a09a7a139d993c570d9228415f80d9755af99d2c1840aa798e223"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9cc66e9b339a6f46d7": {
+          "path": "timing_9cc66e9b339a6f46d7-159209-timing.json",
+          "sha256": "f0edd86d85daf921101ba05d94fd8779d680e476d4ac8cb1494916c469abd500"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_d2f87d823cdf429d8e": {
+          "path": "timing_d2f87d823cdf429d8e-159209-timing.json",
+          "sha256": "d23bfad61f1ae2e4762f08d5e42d54ab1fd44b1080bdc0a31c7f0e67425c40b9"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-17.operations"
+    },
+    {
+      "effective_from": "2026-12-19T14:19:00+08:00",
+      "files": {
+        "a500_daily_market800_pb": {
+          "path": "a500_daily_market800_pb-a500-t0.json",
+          "sha256": "d9e0ee0bab51acdb68b9a3beeae6310217be4dbac900f5a2a20bc54bbb4288b6"
+        },
+        "a500_daily_pb_cycle": {
+          "path": "a500_daily_pb_cycle-a500-t0.json",
+          "sha256": "ead72e21e4bacb12b37a5e2d2bab6599042ff7b353ba825a7be3729a2ee7f7aa"
+        },
+        "a500_revision_policy": {
+          "path": "a500-pb-latest-v2.json",
+          "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+        },
+        "a500_same_session_policy": {
+          "path": "a500_same_session_policy-a500-t0.json",
+          "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+        },
+        "brk_close_evidence": {
+          "path": "brk-close-evidence-20261209.json",
+          "sha256": "9f05f7880565900f7277c67a53a885c61bdcf4274cab3914a1b3e8eb5603286c"
+        },
+        "brk_close_precision": {
+          "path": "brk-close-precision-evidence-20261210.json",
+          "sha256": "9ad96197f27289583a0e0d3ae759a19e759889c1946b75c1f653e2e8efe94bf2"
+        },
+        "brk_pair_evidence": {
+          "path": "brk-pb-pair-evidence-20261206.json",
+          "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+        },
+        "brk_ten_year_evidence": {
+          "path": "brk-ten-year-evidence-20261206.json",
+          "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+        },
+        "calculation_replay_compatibility": {
+          "path": "personal-20261219-calculation_replay_compatibility.json.gz",
+          "sha256": "8ac9a25a1e72c0560f3e35e262a9518feaf8d0c60c9065e010b31a58c35f3826"
+        },
+        "calculations": {
+          "path": "personal-20261219-calculations.json.gz",
+          "sha256": "fcd683d3a13aa301a757a1c42deadefda98b1bc3decbe3d9dea2d954b9a489bc"
+        },
+        "candidates": {
+          "path": "candidates-20261215-timing.json",
+          "sha256": "a9f5afcd3e17129faaba6ff11b0d1c15d2db20bc05159bd47c5eedbf07011bd9"
+        },
+        "catalog": {
+          "path": "catalog-20261216-159209.json.gz",
+          "sha256": "9780259cfdbe7c19b530ed754e8337520568bd08a9c6f7cfe4699250443c902d"
+        },
+        "feature_timing": {
+          "path": "feature_timing-20261216-159209.json",
+          "sha256": "c3f02812ffc89b107bfbfc8d491ce9f0601b5a4386553e8cb4ad8a18b4e05684"
+        },
+        "gold_ai_ecb_evidence": {
+          "path": "gold-ai-ecb-evidence-20261208.json",
+          "sha256": "9cec61fd952b0fc0f59e3a4b5d5315db497e921a11ae075ef5a1cf4b3d1dd39c"
+        },
+        "gold_ai_treasury_calendar": {
+          "path": "gold-ai-treasury-calendar-20261212.json",
+          "sha256": "4a5dd70e82603bda72cd5735b6966f4f77f81d69465aec4b2460d325fe09424d"
+        },
+        "gold_ai_treasury_regular": {
+          "path": "gold-ai-treasury-regular-evidence-20261211.json",
+          "sha256": "7ee25b0467931f2fb3bd1497c0b732e1454efd0f418d0ff8b3f8e49aace6c3a2"
+        },
+        "gold_ice_ai_retirement": {
+          "path": "gold-ice-ai-retirement-20261208.json",
+          "sha256": "52cae4de7d202465bf699694601ce1abdaf83bd17138a0f3da06cca6e300335d"
+        },
+        "origins": {
+          "path": "personal-20261219-origins.json.gz",
+          "sha256": "032ecc2cad7d3eec27f539802b227b6ee479cd0d49c93115bb5cac131a06371d"
+        },
+        "proof-ae827399c72f354fdc": {
+          "path": "2026-12-15.gold-treasury-l2-proof-ae827399c72f354fdc.json.gz",
+          "sha256": "054182c698f53af5cf78578acca752d89fefa5dceba21075cbaedde7e2153a32"
+        },
+        "proof-df7e878396e90fbceb": {
+          "path": "2026-12-15.gold-treasury-l2-proof-df7e878396e90fbceb.json.gz",
+          "sha256": "f1d42a8a89beb62db267139184a3c6db7b83b86c205d3c3cc4e95d5b10dd3c8a"
+        },
+        "qqqm_ai_treasury": {
+          "path": "qqqm-ai-rate-20261216-qqqm_ai_treasury.json",
+          "sha256": "40a7bdaf65be05e5be055475495c9ae0008ed6e0cddcfa6bac80fb4e7cbb706b"
+        },
+        "qualifications": {
+          "path": "qualifications-20261216-159209.json",
+          "sha256": "11459f5746eff8ac495acf5e6390aac39507993c8f94899de7445268c0b75370"
+        },
+        "quant_replay": {
+          "path": "qqqm-ai-rate-20261216-quant_replay.json",
+          "sha256": "80ddadf532d77ea1339d5402ede6e9ee8a568ec3f214f4abcc0d654dc4347a98"
+        },
+        "source_replay_compatibility": {
+          "path": "personal-20261219-source_replay_compatibility.json.gz",
+          "sha256": "8b4b18018920854afb5de7a6d47fc7d12b8f9a251e02758722efb386f62102dd"
+        },
+        "timing_1306bb34f327617549": {
+          "path": "timing_1306bb34f327617549-159209-timing.json",
+          "sha256": "575e22b623469f2cd54e7fcbb4088a7f2f34a1a02d51c39c440fa6948b2fcffa"
+        },
+        "timing_26ade92d1daa9af1d9": {
+          "path": "timing_26ade92d1daa9af1d9-563020-timing.json",
+          "sha256": "d3a111d23101850bd281aeb10c1b8d12214ac37ede48bc69aa8be26a53d5af29"
+        },
+        "timing_2a4915707eddc2b1a3": {
+          "path": "timing_2a4915707eddc2b1a3-159209-timing.json",
+          "sha256": "5abd5637a5bb91a5ab8c89e747f3f1d85904a7745ad8afa9da366f802441ba6e"
+        },
+        "timing_360c70c7551db3e959": {
+          "path": "timing_360c70c7551db3e959-BRK-B-timing.json",
+          "sha256": "58a579c68ea3ddec6cd2e2a86f34b41fc744484e44f4723038a818e53f894e8a"
+        },
+        "timing_3d96f442e5b608f428": {
+          "path": "timing_3d96f442e5b608f428-159209-timing.json",
+          "sha256": "1510fe1b31c0cf3c9bf18679474482e0982ea1f6592ad2432a6fcc21fc29fcff"
+        },
+        "timing_58f4776357c0fb9b67": {
+          "path": "timing_58f4776357c0fb9b67-159209-timing.json",
+          "sha256": "ecc1fbcca8b71330fc850707f43fc7dabc01aba6c23a63794e41b28b05d995b1"
+        },
+        "timing_68142128685f94c690": {
+          "path": "timing_68142128685f94c690-159209-timing.json",
+          "sha256": "8492f94f148a09a7a139d993c570d9228415f80d9755af99d2c1840aa798e223"
+        },
+        "timing_741e4bd094d39ce0eb": {
+          "path": "timing_741e4bd094d39ce0eb-BRK-B-timing.json",
+          "sha256": "251b79082ebe09bf31856895cf021c9c7615b00080dc658dab717feb5f9ec8a9"
+        },
+        "timing_75801743b83acf9950": {
+          "path": "timing_75801743b83acf9950-563020-timing.json",
+          "sha256": "4507339db16937beedcf5aa2e33dd8fd322a12cb0a10e03f5455ec04d4f57bd0"
+        },
+        "timing_7ceb1087c59dc62864": {
+          "path": "timing_7ceb1087c59dc62864-QQQM-timing.json",
+          "sha256": "0b9884dd93b9095ee21044faea452aaef508b9a1099fe7dbeecec2fe419d6c0b"
+        },
+        "timing_995ddc1d8e6ab0f725": {
+          "path": "timing_995ddc1d8e6ab0f725-BRK-B-timing.json",
+          "sha256": "1345be4a50391e9d8623460633dec5e08b8ed1618314c7084e3db5f4634d1942"
+        },
+        "timing_9cc66e9b339a6f46d7": {
+          "path": "timing_9cc66e9b339a6f46d7-159209-timing.json",
+          "sha256": "f0edd86d85daf921101ba05d94fd8779d680e476d4ac8cb1494916c469abd500"
+        },
+        "timing_9d81b190df8da48829": {
+          "path": "timing_9d81b190df8da48829-BRK-B-timing.json",
+          "sha256": "b095f3b7eef8d6c0dbc1f091405370283d9dcb4ad269d2d4c9e751222398c237"
+        },
+        "timing_b01799030ee0d366ad": {
+          "path": "timing_b01799030ee0d366ad-QQQM-timing.json",
+          "sha256": "ff75765fd8825e02843c43ae7f9a6bfa33e0701abfd48686267a528c89a41699"
+        },
+        "timing_b71107925776907cfc": {
+          "path": "timing_b71107925776907cfc-BRK-B-timing.json",
+          "sha256": "03ec467edc95f20a28de126485a33d537057127181205857eaa3d32380768fdb"
+        },
+        "timing_bf985938c1d63aa4b8": {
+          "path": "timing_bf985938c1d63aa4b8-563020-timing.json",
+          "sha256": "834b50d124e788d29d8c789cbb9e6f8f70d035a962e0ac4c108044216137765e"
+        },
+        "timing_d2f87d823cdf429d8e": {
+          "path": "timing_d2f87d823cdf429d8e-159209-timing.json",
+          "sha256": "d23bfad61f1ae2e4762f08d5e42d54ab1fd44b1080bdc0a31c7f0e67425c40b9"
+        },
+        "timing_db24f9e4a999f4901e": {
+          "path": "timing_db24f9e4a999f4901e-QQQM-timing.json",
+          "sha256": "592666966be2c0cc79b2769a3fdad224ccbefe51e15debb4957c3b5df9459a12"
+        },
+        "timing_e32138685e3313f897": {
+          "path": "timing_e32138685e3313f897-QQQM-timing.json",
+          "sha256": "71a73a28863c94a868a92a69fd3aa9a43a9c4b07d5a8a8356c7af7cd2d0e61a3"
+        },
+        "timing_e8d6933c8c632d1e91": {
+          "path": "timing_e8d6933c8c632d1e91-563020-timing.json",
+          "sha256": "ce30b8078b2b56be4ae46a815b23543ea6fa5f80999eac1af7716f0b33ca16fd"
+        }
+      },
+      "id": "2026-12-19.unified"
+    }
+  ]
+}

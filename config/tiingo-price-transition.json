@@ -1,0 +1,23 @@
+{
+  "QQQM": {
+    "through": "2026-11-24",
+    "previous_revision": "baba6db91ee90844309d04538e8f0855e69fdfeb295ca7cfbf52817a24773b2e",
+    "old_price_hash": "06ea947da3731b7ee0e11608d1668374f4b7efa9deb7de843c9f65dca9d565ed",
+    "new_price_hash": "8284cd7cfd902e484fa4a7e3173de797e75f3cbc869002de45ec12e42ca6f47d",
+    "tiingo_sha256": "fe7e06b8c3d347afcc27bb9a3dcc56f2867327b9a844f768953b904bc956d36b",
+    "yahoo_evidence": [
+      "data/provider-cache/chart-evidence/004fcb7f7fc933fcf3b1f9629a1ba86696616d6be8823ea7b207e4cd3a9d221d.json",
+      "data/provider-cache/chart-evidence/31d4776c3a02f0357e7700d89f6acf77d9589258116971ed7503f4044bedd5f5.json"
+    ]
+  },
+  "BRK-B": {
+    "through": "2026-11-24",
+    "previous_revision": "f07fc43762bce6f6b6e6f1a220df807560f5b387da00010e34381625b186b39f",
+    "old_price_hash": "e74782560fc659e221aaa301dea02aef00a36dd6f3160c5608966b2cbddc9c64",
+    "new_price_hash": "bb5379b50ceb7c21b09dd82b974ff706ddaee75dde21487b21d4b510ebe9dbf4",
+    "tiingo_sha256": "811d68f2b45ea81efa777f3773b0f7709fb6f9a56c0b56f82ee2e88875535511",
+    "yahoo_evidence": [
+      "data/BRK-B-X-v1-inputs/prices/yahoo-evidence/4d82fddb3eec9e521540532cf5dd187d7bd0c1fa987f10c425e1d10318b27cd7.json"
+    ]
+  }
+}

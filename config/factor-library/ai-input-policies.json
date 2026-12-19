@@ -1,0 +1,44 @@
+[
+  {
+    "effective_from": "2026-12-05T23:59:59+08:00",
+    "version": "factor-ai-inputs-v1",
+    "file": "factor-ai-inputs-v1.json",
+    "sha256": "3afd612d6e850873d8a88914c0e338af5812b9d0de6d05e61afe5e07cce85ece"
+  },
+  {
+    "effective_from": "2026-12-06T23:21:43+08:00",
+    "version": "factor-ai-inputs-v2-brk-pair",
+    "file": "factor-ai-inputs-v2-brk-pair.json",
+    "sha256": "0e8fe0f0291a6fddfc9ea2c3d30ea95f7e24da76bb05cda67bddce5c92ea0dad"
+  },
+  {
+    "effective_from": "2026-12-06T23:38:10+08:00",
+    "version": "factor-ai-inputs-v3-brk-ten-year",
+    "file": "factor-ai-inputs-v3-brk-ten-year.json",
+    "sha256": "a03c224feed98a1353cd8f11379ea2e4306c588190d5be9d62171f10d5f77e18"
+  },
+  {
+    "effective_from": "2026-12-08T13:25:00+08:00",
+    "version": "factor-ai-inputs-v4-gold-ecb",
+    "file": "factor-ai-inputs-v4-gold-ecb.json",
+    "sha256": "075093a23040434d2d82e35accc70a31f4f26c02d8db2d8f911e364cf28e9b83"
+  },
+  {
+    "effective_from": "2026-12-10T05:00:00+08:00",
+    "version": "factor-ai-inputs-v5-brk-close",
+    "file": "factor-ai-inputs-v5-brk-close.json",
+    "sha256": "1e136a6639ec92c5bfe1775c93c6b361a021ad5896c2fdd301c29a51c0ceeea4"
+  },
+  {
+    "effective_from": "2026-12-11T00:00:00+08:00",
+    "version": "factor-ai-inputs-v6-gold-rate",
+    "file": "factor-ai-inputs-v6-gold-rate.json",
+    "sha256": "e68679090d4f5d720614f9b2c9f2daa54b408b94872e46e73af322464cf3cc1e"
+  },
+  {
+    "effective_from": "2026-12-16T13:58:23+08:00",
+    "version": "factor-ai-inputs-v7-evidence",
+    "file": "factor-ai-inputs-v7-evidence.json",
+    "sha256": "a564817f9e3bef6c27d487a4dbb50ec377d7933b489394b8e29de229654259f3"
+  }
+]

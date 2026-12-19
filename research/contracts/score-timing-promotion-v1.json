@@ -1,0 +1,12 @@
+{
+  "id": "score-timing-promotion-v1",
+  "parent": "score-promotion-v4",
+  "scope": "same_qualification_only",
+  "strategy_scope": "score_only",
+  "fees_bps": [0, 5, 10],
+  "timing_delta": ["version", "lag_sessions"],
+  "risk_limits": ["loss_frequency", "loss_burden", "holding_drawdown", "tail_drawdown"],
+  "minimum_gain": 0,
+  "minimum_spread_change": 0,
+  "minimum_stress_gain": 0
+}

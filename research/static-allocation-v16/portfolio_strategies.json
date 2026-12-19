@@ -1,0 +1,195 @@
+{
+  "schema_version": "v2.0b",
+  "portfolio_currency": "CNY",
+  "portfolio_layer": {
+    "core_weight": 0.8,
+    "satellite_weight": 0.2,
+    "note": "核心仓位和三个卫星仓位分别回测，不合成为一条卫星仓位净值。"
+  },
+  "data_inputs": {
+    "usd_cny_spot": {
+      "market": "US",
+      "series_key": "usd_cny_spot",
+      "source": "FRED DEXCHUS",
+      "quote": "CNY_per_USD",
+      "maximum_staleness_source_sessions": 5,
+      "portfolio_only": true
+    },
+    "usd_cash_rate": {
+      "market": "US",
+      "series_key": "us_sofr",
+      "source": "FRED SOFR",
+      "annual_rate_unit": "percent",
+      "maximum_staleness_source_sessions": 5,
+      "portfolio_only": true
+    },
+    "cny_cash_rate": {
+      "market": "CN",
+      "series_key": "cn_shibor_3m",
+      "source": "Tushare Shibor 3M",
+      "annual_rate_unit": "percent",
+      "maximum_staleness_source_sessions": 5,
+      "portfolio_only": true
+    }
+  },
+  "cost_model": {
+    "CN": {
+      "commission_rate": 0.00012,
+      "minimum_commission": 5.0,
+      "currency": "CNY"
+    },
+    "US": {
+      "commission_rate": 0.0,
+      "minimum_commission": 0.0,
+      "currency": "USD"
+    },
+    "fx_conversion_cost": 0.0,
+    "omissions": ["slippage", "stamp_duty", "lot_size_constraint"]
+  },
+  "strategies": {
+    "core_cny_multi_asset": {
+      "display_name": "核心仓位（人民币统一净值）",
+      "kind": "core",
+      "reporting_currency": "CNY",
+      "rebalance": {"frequency": "monthly", "decision": "last_complete_score_day", "execution": "next_local_open"},
+      "static_rebalance": {
+        "policy_id": "monthly_drift_3pp_or_30pct",
+        "drift_check_frequency": "monthly",
+        "trigger_mode": "drift",
+        "absolute_tolerance": 0.03,
+        "relative_tolerance": 0.3,
+        "decision": "last_complete_score_day",
+        "execution": "next_local_open",
+        "drift_basis": "whole_investable_assets",
+        "drift_scaling": "fixed_core_weight"
+      },
+      "cash_weights": {"CNY": 0.376, "USD": 0.094},
+      "components": [
+        {"symbol": "VOO", "market": "US", "currency": "USD", "template_id": "us_broad_index_etf", "strategic_weight": 0.1032},
+        {"symbol": "QQQ", "market": "US", "currency": "USD", "template_id": "us_broad_index_etf", "strategic_weight": 0.0903},
+        {"symbol": "BRK-B", "market": "US", "currency": "USD", "template_id": "us_value_stock", "strategic_weight": 0.0645},
+        {
+          "symbol": "563020",
+          "market": "CN",
+          "currency": "CNY",
+          "template_id": "cn_dividend_quality_etf",
+          "strategic_weight": 0.07224,
+          "historical_proxy": {
+            "symbol": "515180",
+            "market": "CN",
+            "currency": "CNY",
+            "template_id": "cn_dividend_quality_etf",
+            "effective_through": "2023-12-13",
+            "reason": "真实 ETF 与正式温度计分数出现前，使用当时可交易的中证红利 ETF 作为同类代理。"
+          }
+        },
+        {
+          "symbol": "159209",
+          "market": "CN",
+          "currency": "CNY",
+          "template_id": "cn_dividend_quality_etf",
+          "strategic_weight": 0.03096,
+          "historical_proxy": {
+            "symbol": "515180",
+            "market": "CN",
+            "currency": "CNY",
+            "template_id": "cn_dividend_quality_etf",
+            "effective_through": "2025-03-24",
+            "reason": "真实 ETF 与正式温度计分数出现前，使用当时可交易的中证红利 ETF 作为同类代理。"
+          }
+        },
+        {
+          "symbol": "159361",
+          "market": "CN",
+          "currency": "CNY",
+          "template_id": "cn_broad_index_etf",
+          "strategic_weight": 0.0688,
+          "historical_proxy": {
+            "symbol": "510300",
+            "market": "CN",
+            "currency": "CNY",
+            "template_id": "cn_broad_index_etf",
+            "effective_through": "2024-11-18",
+            "reason": "A500 ETF 与其正式温度计分数出现前，使用沪深 300 ETF 作为宽基历史代理。"
+          }
+        },
+        {"symbol": "518880", "market": "CN", "currency": "CNY", "template_id": "gold_etf", "strategic_weight": 0.1}
+      ],
+      "candidates": {
+        "static": {"label": "完整静态分散组合", "rule": "strategic_weight"},
+        "conservative_bands": {"label": "保守分段", "rule": "score_bands", "bands": [[null, 4.0, 0.85], [4.0, 6.0, 0.95], [6.0, 8.0, 1.0], [8.0, null, 1.1]]},
+        "legacy_bands": {"label": "旧分段", "rule": "score_bands", "bands": [[null, 4.0, 0.6], [4.0, 6.0, 0.85], [6.0, 8.0, 1.0], [8.0, null, 1.2]]},
+        "linear_bounded": {"label": "有上下限的线性映射", "rule": "linear", "center": 6.0, "slope": 0.05, "minimum": 0.8, "maximum": 1.2}
+      },
+      "comparisons": {
+        "my_diversified_benchmark": {"label": "我的多元分散化配置基准", "candidate_id": "static"},
+        "voo_a500_cash": {"label": "VOO 33.33% · A500 33.33% · 人民币/美元短债 26.67%/6.67%", "weights": {"VOO": 0.3333333333, "159361": 0.3333333333}, "cash_weight": 0.3333333334, "cash_currency_ratio": {"CNY": 0.8, "USD": 0.2}},
+        "voo_only": {"label": "VOO 100%", "weights": {"VOO": 1.0}, "cash_weight": 0.0},
+        "a500_only": {"label": "A500 100%", "weights": {"159361": 1.0}, "cash_weight": 0.0},
+        "dividend_low_vol_only": {"label": "563020（红利低波ETF）100%", "weights": {"563020": 1.0}, "cash_weight": 0.0},
+        "simple_voo_a500_gold": {"label": "VOO 25.80% · A500 17.20% · 黄金 10.00% · 人民币/美元短债 37.60%/9.40%", "weights": {"VOO": 0.258, "159361": 0.172, "518880": 0.1}, "cash_weight": 0.47, "cash_currency_ratio": {"CNY": 0.8, "USD": 0.2}},
+        "simple_voo_dividend_gold": {"label": "VOO 25.80% · 563020（红利低波ETF）17.20% · 黄金 10.00% · 人民币/美元短债 37.60%/9.40%", "weights": {"VOO": 0.258, "563020": 0.172, "518880": 0.1}, "cash_weight": 0.47, "cash_currency_ratio": {"CNY": 0.8, "USD": 0.2}}
+      },
+      "holdout": {"analysis_fraction": 0.6, "minimum_rebalances": 12}
+    },
+    "us_core_tech_satellite": {
+      "display_name": "美股卫星仓位",
+      "kind": "satellite",
+      "reporting_currency": "USD",
+      "cash_currency": "USD",
+      "rebalance": {"frequency": "weekly", "decision": "last_complete_score_day", "execution": "next_local_open"},
+      "components": [
+        {"symbol": "AAPL", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "AMZN", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "AVGO", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "GOOG", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "META", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "MSFT", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "MU", "market": "US", "currency": "USD", "template_id": "us_core_tech"},
+        {"symbol": "NVDA", "market": "US", "currency": "USD", "template_id": "us_core_tech"}
+      ],
+      "candidates": {
+        "buy_and_hold": {"label": "买入持有", "rule": "equal_weight"},
+        "direct_bands": {"label": "直接分段目标仓位", "rule": "score_bands", "bands": [[null, 4.0, 0.0], [4.0, 6.0, 0.0], [6.0, 8.0, 0.5], [8.0, null, 1.0]]},
+        "hold_no_add": {"label": "持有但不加仓缓冲", "rule": "hysteresis", "buy_at": 8.0, "reduce_at": 7.0, "exit_at": 4.0, "reduced_weight": 0.5}
+      },
+      "holdout": {"analysis_fraction": 0.6, "minimum_rebalances": 26}
+    },
+    "global_ex_us_satellite": {
+      "display_name": "全球其他市场卫星仓位",
+      "kind": "satellite",
+      "reporting_currency": "USD",
+      "cash_currency": "USD",
+      "rebalance": {"frequency": "weekly", "decision": "last_complete_score_day", "execution": "next_local_open"},
+      "components": [
+        {"symbol": "EMXC", "market": "US", "currency": "USD", "template_id": "us_global_equity_etf"},
+        {"symbol": "IEFA", "market": "US", "currency": "USD", "template_id": "us_global_equity_etf"}
+      ],
+      "candidates": {"buy_and_hold": {"label": "买入持有", "rule": "equal_weight"}, "direct_bands": {"label": "直接分段目标仓位", "rule": "score_bands", "bands": [[null, 4.0, 0.0], [4.0, 6.0, 0.0], [6.0, 8.0, 0.5], [8.0, null, 1.0]]}, "hold_no_add": {"label": "持有但不加仓缓冲", "rule": "hysteresis", "buy_at": 8.0, "reduce_at": 7.0, "exit_at": 4.0, "reduced_weight": 0.5}},
+      "holdout": {"analysis_fraction": 0.6, "minimum_rebalances": 26}
+    },
+    "cn_theme_satellite": {
+      "display_name": "中国主题卫星仓位",
+      "kind": "satellite",
+      "reporting_currency": "CNY",
+      "cash_currency": "CNY",
+      "rebalance": {"frequency": "weekly", "decision": "last_complete_score_day", "execution": "next_local_open"},
+      "components": [
+        {"symbol": "159915", "market": "CN", "currency": "CNY", "template_id": "cn_sector_etf"},
+        {"symbol": "510150", "market": "CN", "currency": "CNY", "template_id": "cn_sector_etf"},
+        {"symbol": "512010", "market": "CN", "currency": "CNY", "template_id": "cn_sector_etf"},
+        {"symbol": "562590", "market": "CN", "currency": "CNY", "template_id": "cn_sector_etf"}
+      ],
+      "candidates": {"buy_and_hold": {"label": "买入持有", "rule": "equal_weight"}, "direct_bands": {"label": "直接分段目标仓位", "rule": "score_bands", "bands": [[null, 4.0, 0.0], [4.0, 6.0, 0.0], [6.0, 8.0, 0.5], [8.0, null, 1.0]]}, "hold_no_add": {"label": "持有但不加仓缓冲", "rule": "hysteresis", "buy_at": 8.0, "reduce_at": 7.0, "exit_at": 4.0, "reduced_weight": 0.5}},
+      "holdout": {"analysis_fraction": 0.6, "minimum_rebalances": 26}
+    }
+  },
+  "scenario_override_policy": {
+    "allowed_strategy_ids": ["core_cny_multi_asset"],
+    "allowed_fields": ["component_weights", "cash_currency_ratio"],
+    "minimum_weight": 0.0,
+    "maximum_weight": 1.0,
+    "require_total_weight": 1.0,
+    "persistence": "memory_only"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "contract_id": "learned-ordinal-research-v4",
+  "inherits": "learned-ordinal-research-v3",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "target": "frozen_ordinal_score",
+  "training_requirement": "explicit_mature_case_estimator",
+  "kernel": "linear_ordinal_estimate.fit/predict via learned_ordinal_cohorts.generate",
+  "objective": "sum(w*(Y-intercept-X*beta)^2)+fixed_regularization*sum(beta^2); intercept unpenalized; signed coefficients",
+  "weighting": ["case_equal", "entry_year_equal"],
+  "availability": "Only labels exited by query close; fit reused only for identical model and training membership",
+  "risk": "Predict ordinary positive drawdown mean linearly and clip to0-1; retain raw prediction and clipping flags",
+  "output": "Relative-to-own-mature-reference return or return-minus-fixed-penalty-risk; fixed tanh is ordinal only",
+  "evaluation": "Unchanged shared v6 economics/support/phases/deletions/pairing",
+  "promotion": false
+}

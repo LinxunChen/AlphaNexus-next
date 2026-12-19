@@ -1,0 +1,13 @@
+{
+  "contract_id": "causal-score-calibration-v3",
+  "scope": "research-only weighted OLS with asymmetric empirical residual scales",
+  "base_fit": "causal-score-calibration-v2, unchanged weighted fitting and timing",
+  "negative_scale": "sqrt(2*sum(w*min(residual,0)^2)/(1-2/effective_n))",
+  "positive_scale": "sqrt(2*sum(w*max(residual,0)^2)/(1-2/effective_n))",
+  "identity": "negative_scale^2 + positive_scale^2 = 2*residual_scale^2",
+  "distance": "hypot(initial_distance, negative_scale) when p-r<0; otherwise hypot(initial_distance, positive_scale)",
+  "score": "5+5*tanh(atanh(0.6)*(p-r)/(distance*width_multiplier))",
+  "limitations": "empirical residual scales and weight concentration, not confidence intervals or independent sample size",
+  "objective": "unchanged score-meaning-v2, actual-score v6 evaluation",
+  "publication": "research_only=true, release_eligible=false"
+}

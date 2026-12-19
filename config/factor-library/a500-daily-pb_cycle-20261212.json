@@ -1,0 +1,23 @@
+{
+  "asset": "159361",
+  "use": "量化评分",
+  "field": "pb_cycle",
+  "source": "模型计算",
+  "source_version": "A500-PB-CYCLE-OBS-v1",
+  "model": "A500-PB-CYCLE-OBS-v1",
+  "definition_id": "fa4f4e240ceff550d185f838e605cb33fece942fdef910eb0677991bac92522b",
+  "raw_subject": "000906",
+  "unit": "score",
+  "window_sessions": 1260,
+  "lag_sessions": 2,
+  "carry_sessions": 0,
+  "valid_from": "2026-12-12T13:36:00+08:00",
+  "revision_policy": {
+    "path": "a500-pb-latest-v2.json",
+    "sha256": "d25905fa14f7ac9b8fc57f565189444da1a8c99676e1dd8baae3a86e879dd634"
+  },
+  "clock": "采用滞后两个交易日的连续 1,260 期市净率，取当日收盘后、18:00 前实收的最新合格版本。",
+  "boundary": "限 A500 现有研究用量化评分。每次收件核对原件并复算；12 月 14—18 日另做后台观察。",
+  "receipt_policy": "a500-daily-v1",
+  "observation_blocks_scoring": false
+}

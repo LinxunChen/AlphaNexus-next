@@ -1,0 +1,61 @@
+{
+  "assets": [
+    {
+      "current": "research/assets/QQQ/current.json",
+      "product_asset": "QQQM",
+      "profile": "research/assets/QQQ/profile.json",
+      "research_asset": "QQQ",
+      "summary": "research/assets/QQQ/CURRENT.md"
+    },
+    {
+      "current": "research/assets/563020/current.json",
+      "product_asset": "563020",
+      "profile": "research/assets/563020/profile.json",
+      "research_asset": "563020",
+      "summary": "research/assets/563020/CURRENT.md"
+    },
+    {
+      "current": "research/assets/159209/current.json",
+      "product_asset": "159209",
+      "profile": "research/assets/159209/profile.json",
+      "research_asset": "159209",
+      "summary": "research/assets/159209/CURRENT.md"
+    },
+    {
+      "current": "research/assets/518850/current.json",
+      "product_asset": "518850",
+      "profile": "research/assets/518850/profile.json",
+      "research_asset": "518850",
+      "summary": "research/assets/518850/CURRENT.md"
+    },
+    {
+      "current": "research/assets/BRK-B/current.json",
+      "product_asset": "BRK-B",
+      "profile": "research/assets/BRK-B/profile.json",
+      "research_asset": "BRK-B",
+      "summary": "research/assets/BRK-B/CURRENT.md"
+    },
+    {
+      "current": "research/assets/159361/current.json",
+      "product_asset": "159361",
+      "profile": "research/assets/159361/profile.json",
+      "research_asset": "159361",
+      "summary": "research/assets/159361/CURRENT.md"
+    }
+  ],
+  "authority": "current research navigation; immutable historical qualification remains bound to its experiment",
+  "auxiliary": [
+    {
+      "current": "research/assets/000510CNY010/current.json",
+      "product_asset": "159361",
+      "profile": "research/assets/000510CNY010/profile.json",
+      "research_asset": "000510CNY010",
+      "role": "index"
+    }
+  ],
+  "schema_version": 1,
+  "shared_contracts": [
+    "research/contracts/score-evaluation-v1.json",
+    "research/contracts/score-quality-v2.json"
+  ]
+}

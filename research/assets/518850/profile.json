@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "asset": "518850",
+  "aliases": [],
+  "product_asset": "518850",
+  "market": "CN",
+  "currency": "CNY",
+  "cash": "Shibor3M percent; lag2/carry5 CN sessions; ACT/365 simple interest proxy, not directly investable cash total return",
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "source": "data/local-artifacts/score-research/518850/inputs-v1",
+  "input_adapter": "portable",
+  "factor_contracts": {
+    "trend60::high": {
+      "subject": "518850 own adjusted price",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh(log(P/P.shift(60))/0.10)",
+      "availability": "own close known at signal close",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "trend60::low": {
+      "subject": "518850 own adjusted price",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5+5*tanh(log(P/P.shift(60))/0.10)); direction falsification control",
+      "availability": "own close known at signal close",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "trend120::high": {
+      "subject": "518850 own adjusted price",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh(log(P/P.shift(120))/0.15)",
+      "availability": "own close known at signal close",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "trend120::low": {
+      "subject": "518850 own adjusted price",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5+5*tanh(log(P/P.shift(120))/0.15)); direction falsification control",
+      "availability": "own close known at signal close",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "real_level::high": {
+      "subject": "DFII10 10-year TIPS yield, percent",
+      "unit": "mapped score 0-10",
+      "definition": "5-5*tanh(real_percent/1.5)",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "real_level::low": {
+      "subject": "DFII10 10-year TIPS yield, percent",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5-5*tanh(real_percent/1.5)); direction falsification control",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "real_change::high": {
+      "subject": "DFII10 10-year TIPS yield change, percentage points",
+      "unit": "mapped score 0-10",
+      "definition": "5-5*tanh((real_percent-real_percent.shift(60))/0.5)",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "real_change::low": {
+      "subject": "DFII10 10-year TIPS yield change, percentage points",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5-5*tanh((real_percent-real_percent.shift(60))/0.5)); direction falsification control",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "dollar::high": {
+      "subject": "ICE DXY DX-Y.NYB index points via Yahoo, not DTWEXBGS",
+      "unit": "mapped score 0-10",
+      "definition": "5-5*tanh(log(dxy/dxy.shift(60))/0.05)",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "dollar::low": {
+      "subject": "ICE DXY DX-Y.NYB index points via Yahoo, not DTWEXBGS",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5-5*tanh(log(dxy/dxy.shift(60))/0.05)); direction falsification control",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "fx::high": {
+      "subject": "DEXCHUS CNY per USD",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh(log(fx/fx.shift(60))/0.03)",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    },
+    "fx::low": {
+      "subject": "DEXCHUS CNY per USD",
+      "unit": "mapped score 0-10",
+      "definition": "10-(5+5*tanh(log(fx/fx.shift(60))/0.03)); direction falsification control",
+      "availability": "current-vintage only; see inputs-v1/audit.json conservative delay and carry; historical PIT unverified",
+      "daily_update": "source snapshot obtained through existing providers; repeated current freshness/live admission unverified"
+    }
+  },
+  "maximum_factors": 4,
+  "sample_policy": {
+    "native_subject": "518850",
+    "native_start": "2020-06-05",
+    "registered_cases": [
+      "native"
+    ],
+    "proxy": null
+  },
+  "historical_pit": "unverified",
+  "default_max_rounds": 3,
+  "model_adapter": null,
+  "source_dependencies": [
+    "research/assets/518850/prepare_inputs.py",
+    "research/assets/518850/capture_sources.py"
+  ],
+  "startup_rationale": "Four independent mechanisms: own-price trend, real-yield opportunity cost, dollar, CNY currency translation; fixed alternative tenors/level versus change, no grid fit"
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "families": {
+    "series": [
+      [
+        "531d88240909db9689485d4b3c6a964c07e3c1ea26740eab725b9f323dae8f53",
+        "86a8cd0484476e0c05cb02acd94b0cbb2dad82d1b167785bf2360dd082a832e2"
+      ]
+    ],
+    "brk_pb_pair": [
+      [
+        "647969b18cbd2decc96d41f096d292ed43d0aba2eba53e729bbc57758a3094cd",
+        "3bc0ca78fa8458b873ceaf298f1ec64941d7236bf3b4f63a04ccd034e4b23ac6"
+      ]
+    ],
+    "gold_dollar_ecb_v1": [
+      [
+        "15ccca6b0b138edfc49847de44e5c819a2299067e8762715c06fc98ed17d5d87",
+        "cac557d7ca6d2c4a6dfafb2d2add84718a96997b734abaf44377906153d41050"
+      ]
+    ],
+    "brk_pb_pair_close_v3": [
+      [
+        "2b60f21fe6b2dd8309e8ea2b6ac391c5263d7d99788ffcf60b1eca3d67e1f8dc",
+        "8a60128f8d8e987caaba984cc2db5d084030e5184847df7dd4b038dd560565b6"
+      ],
+      [
+        "2b60f21fe6b2dd8309e8ea2b6ac391c5263d7d99788ffcf60b1eca3d67e1f8dc",
+        "ff647ae6d9b849d1b422b440c0c9d6d6e500025da363d5171ba7364ee32d78bd"
+      ],
+      [
+        "8a60128f8d8e987caaba984cc2db5d084030e5184847df7dd4b038dd560565b6",
+        "ff647ae6d9b849d1b422b440c0c9d6d6e500025da363d5171ba7364ee32d78bd"
+      ]
+    ],
+    "brk_pb_ten_year_close_v3": [
+      [
+        "32f60fabb520d7de818e0732e00dd6e33b02d5d6049edf6c47a2e25cd0e1c04c",
+        "ad43894820f640f1148101c9da747b0194eb8a81029633b07d27706b621ef9b6"
+      ],
+      [
+        "32f60fabb520d7de818e0732e00dd6e33b02d5d6049edf6c47a2e25cd0e1c04c",
+        "aafe29e573de5413e464cff49c63e063865f80b8b159029e10a7230e0532b3e4"
+      ],
+      [
+        "ad43894820f640f1148101c9da747b0194eb8a81029633b07d27706b621ef9b6",
+        "aafe29e573de5413e464cff49c63e063865f80b8b159029e10a7230e0532b3e4"
+      ]
+    ],
+    "gold_ai_treasury_regular_v1": [
+      [
+        "1185a7d9acefcf5d8beeed62f1bba0999c29201749af76e3f4981c957b616f9f",
+        "2365c9b50bc10755b0710b853e4fb46014ed2fffb3f0f7630fed352f5ace60fb"
+      ]
+    ],
+    "gold_ai_treasury_calendar_v2": [
+      [
+        "a9bbb7b67555a8cf683ea56af610d85636019b99fdc0c50bce892a5eec7ace7c",
+        "b460ed2d4df2268071ee3652ec5194527a70b72fc50f532588c5b4a14d2c53eb"
+      ]
+    ],
+    "brk_pb_pair_close_v2": [
+      [
+        "02ac2352c6dbba0213314aae9fad591f4259e4772034b61c147cf7d54602ae7f",
+        "d9664696799eb6c0242fac4386e90af0ecca5a33e5c9ef1dbbad74da5223bc79"
+      ]
+    ],
+    "brk_pb_ten_year_close_v2": [
+      [
+        "bbc222877fea5e3c35b2ea6b7aa7835634e05250ff6951c12841a68462b56aba",
+        "70309752c6e25b33adcdb8c0d22a96f7eef9bd95a741745a9c0d6136a3095058"
+      ]
+    ]
+  }
+}

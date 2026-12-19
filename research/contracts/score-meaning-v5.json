@@ -1,0 +1,50 @@
+{
+  "standard_id": "score-meaning-v5",
+  "quality_standard": "asset-score-quality-v6",
+  "distribution_contract": "score-distribution-v4.json",
+  "semantic_contract": "ordinary-one-year-cash-excess-meaning",
+  "neutral_bounds": [
+    4,
+    6
+  ],
+  "support": {
+    "minimum_n": 12,
+    "minimum_years": 3,
+    "minimum_remaining_n": 6
+  },
+  "semantic_rules": {
+    "neutral_tolerance": 0.03,
+    "neutral_stress_tolerance": 0.04,
+    "minimum_delta": 0.02
+  },
+  "pure_distribution_mapping": "one frozen strictly increasing final function, exact full-period daily order and tie partitions versus the predeclared G-research reference",
+  "G_invariance_tolerance": 1e-12,
+  "reference": "actual frozen final score/ranking signal used in the original G study; same asset, clock, dates, origins and outcomes; never reconstruct from the candidate",
+  "changed_order": "new model research; no inherited G or risk qualification, full v6 paired upgrade required",
+  "unsupported_dynamic_mapping": "not eligible as a pure distribution change even if finite-path ranks happen to match",
+  "publication": "Explicit score meaning, causal fixed map, exact rank/G and supported economic checks; distribution shape is diagnostic; intended-use support and eight release gates remain required",
+  "revision": "economic-meaning-first-v1",
+  "auxiliary_neutral_tolerance": 0.04,
+  "year_sensitivity": "diagnostic; retain signs, remaining support and every deletion; no automatic veto",
+  "display_parameter_neighborhood": "diagnostic for pure final mappings with unchanged exact G; never silently relabel old campaign",
+  "auxiliary_minimum_remaining_n": 5,
+  "numeric_order": {
+    "maximum_merge_ulps": 4,
+    "exact_ties": "never_split",
+    "inversions": "never_allowed",
+    "merged_group_span": "at most four binary64 ULP of the largest-magnitude source endpoint; no chaining",
+    "economic_memberships": "identical whole cohort and entry/holding-year deletions; exact per-origin outcomes retained"
+  },
+  "supersedes": "score-meaning-v4",
+  "regional_support": "middle support and remaining-year support required for ordinary-5 claim; supported adjacent bands must be ordered; high-low gap tested only when both supported; unsupported regions retain results and cannot claim verified opportunity or feed unvalidated automatic decisions",
+  "ordinary_reference": "explicit frozen calibration center, or the preserved original score midpoint; no ex-post recentering on evaluation data",
+  "mapping_change_reasons": [
+    "review_existing_mapping",
+    "semantic_reference_repair",
+    "numeric_integrity_repair",
+    "execution_purpose_change"
+  ],
+  "shape_only_optimization": "not an admissible optimization reason; concentration/drift triggers diagnosis, not automatic refit",
+  "economic_rules": "v6 economic G, risk and deletion rules unchanged; current revision only changes shape and fixed-band support scope",
+  "new_information": "No new statistical significance certification. Primary/auxiliary numeric tolerances and economic support unchanged."
+}

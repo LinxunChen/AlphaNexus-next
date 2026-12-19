@@ -1,0 +1,19 @@
+{
+  "version": "frozen-signal-reassessment-v1",
+  "purpose": "standard_reassessment",
+  "source_mode": "frozen_algorithm_reassessment",
+  "meaning": "Compare original frozen algorithms with their original clocks; no reconstruction, calibration, fitting or relabeling of historical availability.",
+  "sources": ["forecast_json", "score_csv"],
+  "ordinal_target": "frozen_ordinal_score",
+  "ordinal_prediction_use": "ranking_only",
+  "ordinal_training_requirement": "not_applicable_fixed_formula",
+  "ordinal_numerical_prediction_diagnostics": "not_applicable_ordinal_score",
+  "learned_prediction_training_requirements_unchanged": true,
+  "all_imported_values_must_equal_declared_frozen_source": true,
+  "all_sources_and_version_evidence_must_be_bound": true,
+  "new_fits": 0,
+  "new_expressions": 0,
+  "new_portfolio_replays": 0,
+  "missing_values_shrink_cohort": false,
+  "independent_evidence": "not_granted"
+}

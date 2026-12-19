@@ -1,0 +1,221 @@
+{
+  "key": "e36e1443e933587cc9",
+  "asset": "QQQM",
+  "field": "DFII10.value",
+  "source": "us-treasury",
+  "source_version": "daily-par-real-yield-10y-v1",
+  "use": "AI评分",
+  "unit": "%",
+  "clock": "美股实际冻结时刻，最晚次日北京时间 09:30",
+  "boundary": "仅采用美股目标交易日、冻结前已发布并收到的当期美国财政部十年期实际利率。休市、无法确认当期、缺失或迟到时跳过，不取上期值。",
+  "verified_at": "2026-12-16T13:48:58+08:00",
+  "scope": "仅前向评分。按自然冻结时点隔离回放，不修改原有资格和分数。",
+  "calendar": {
+    "source": "https://www.sifma.org/resources/general/holiday-schedule",
+    "html_sha256": "b82b239bca2ae1a06cf845736af03d785198b1bfd667a70d0180b2ea7f789fbc",
+    "first": "2026-01-01",
+    "last": "2027-12-31",
+    "closed": [
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-18",
+      "2027-02-15",
+      "2027-03-26",
+      "2027-05-31",
+      "2027-06-18",
+      "2027-07-05",
+      "2027-09-06",
+      "2027-10-11",
+      "2027-11-11",
+      "2027-11-25",
+      "2027-12-24"
+    ],
+    "early": [
+      "2026-04-03",
+      "2026-05-22",
+      "2026-07-02",
+      "2026-11-27",
+      "2026-12-24",
+      "2026-12-31",
+      "2027-03-25",
+      "2027-05-28",
+      "2027-07-02",
+      "2027-11-26",
+      "2027-12-23",
+      "2027-12-31"
+    ]
+  },
+  "samples": [
+    {
+      "day": "2026-12-15",
+      "freeze": "2026-12-16T06:30:07+08:00",
+      "target": {
+        "date": "2026-12-15",
+        "rate": 2.77,
+        "issued": "2026-12-16T04:46:03+08:00",
+        "received": "2026-12-16T05:00:39+08:00",
+        "archived": "2026-12-16T05:00:39+08:00",
+        "current_sha256": "0412fb049da4d892140d07db6361dbfa17f0e3982f092a881d5a016809a12480",
+        "revision": "d48010285c6e57409028b3e512e2224fdc17ef4b362aaf4f560a7bc1ba912d20",
+        "publication": 2554,
+        "crosscheck_until": "2026-12-11"
+      },
+      "available": {
+        "date": "2026-12-15",
+        "rate": 2.77,
+        "issued": "2026-12-16T04:46:03+08:00",
+        "received": "2026-12-16T05:00:39+08:00",
+        "archived": "2026-12-16T05:00:39+08:00",
+        "current_sha256": "0412fb049da4d892140d07db6361dbfa17f0e3982f092a881d5a016809a12480",
+        "revision": "d48010285c6e57409028b3e512e2224fdc17ef4b362aaf4f560a7bc1ba912d20",
+        "publication": 2554,
+        "crosscheck_until": "2026-12-11"
+      },
+      "selected": 2.77
+    },
+    {
+      "day": "2026-12-14",
+      "freeze": "2026-12-15T06:30:07+08:00",
+      "target": {
+        "date": "2026-12-14",
+        "rate": 2.78,
+        "issued": "2026-12-15T04:53:04+08:00",
+        "received": "2026-12-15T05:00:47+08:00",
+        "archived": "2026-12-15T05:00:47+08:00",
+        "current_sha256": "a8bf326ad61ac1cc04f543976ebedaec292767dd24e38bfcad2c2f6da847dd75",
+        "revision": "4e3ccc63a5bc1223005a4c3057950dfa1e574dae889ffb6b2406aa174dbf59e5",
+        "publication": 2491,
+        "crosscheck_until": "2026-12-10"
+      },
+      "available": {
+        "date": "2026-12-14",
+        "rate": 2.78,
+        "issued": "2026-12-15T04:53:04+08:00",
+        "received": "2026-12-15T05:00:47+08:00",
+        "archived": "2026-12-15T05:00:47+08:00",
+        "current_sha256": "a8bf326ad61ac1cc04f543976ebedaec292767dd24e38bfcad2c2f6da847dd75",
+        "revision": "4e3ccc63a5bc1223005a4c3057950dfa1e574dae889ffb6b2406aa174dbf59e5",
+        "publication": 2491,
+        "crosscheck_until": "2026-12-10"
+      },
+      "selected": 2.78
+    },
+    {
+      "day": "2026-12-11",
+      "freeze": "2026-12-12T06:30:10+08:00",
+      "target": {
+        "date": "2026-12-11",
+        "rate": 2.79,
+        "issued": "2026-12-12T04:46:39+08:00",
+        "received": "2026-12-12T05:00:44+08:00",
+        "archived": "2026-12-12T05:00:44+08:00",
+        "current_sha256": "5bb3a14e5f8ff110448d14627848ae6825d9e7b365da97863e34b7b393b0fe1c",
+        "revision": "c50249a020f77d56e2d4f1bd9b1ca1a6b318bf5b59710ca7d71c4ae1f116db4f",
+        "publication": 2433,
+        "crosscheck_until": "2026-12-09"
+      },
+      "available": {
+        "date": "2026-12-11",
+        "rate": 2.79,
+        "issued": "2026-12-12T04:46:39+08:00",
+        "received": "2026-12-12T05:00:44+08:00",
+        "archived": "2026-12-12T05:00:44+08:00",
+        "current_sha256": "5bb3a14e5f8ff110448d14627848ae6825d9e7b365da97863e34b7b393b0fe1c",
+        "revision": "c50249a020f77d56e2d4f1bd9b1ca1a6b318bf5b59710ca7d71c4ae1f116db4f",
+        "publication": 2433,
+        "crosscheck_until": "2026-12-09"
+      },
+      "selected": 2.79
+    },
+    {
+      "day": "2026-12-10",
+      "freeze": "2026-12-11T06:30:11+08:00",
+      "target": {
+        "date": "2026-12-10",
+        "rate": 2.8,
+        "issued": "2026-12-11T04:48:49+08:00",
+        "received": "2026-12-11T06:01:51+08:00",
+        "archived": "2026-12-11T06:01:51+08:00",
+        "current_sha256": "11e3944f4739a105061bb891359248336f55f68335ff4ae6351fcdf3efb03ab4",
+        "revision": "145cdb6013a7a18a6a68c112d83a2555e040505667c55d53938f467fbda303ec",
+        "publication": 2382,
+        "crosscheck_until": "2026-12-09"
+      },
+      "available": {
+        "date": "2026-12-10",
+        "rate": 2.8,
+        "issued": "2026-12-11T04:48:49+08:00",
+        "received": "2026-12-11T06:01:51+08:00",
+        "archived": "2026-12-11T06:01:51+08:00",
+        "current_sha256": "11e3944f4739a105061bb891359248336f55f68335ff4ae6351fcdf3efb03ab4",
+        "revision": "145cdb6013a7a18a6a68c112d83a2555e040505667c55d53938f467fbda303ec",
+        "publication": 2382,
+        "crosscheck_until": "2026-12-09"
+      },
+      "selected": 2.8
+    },
+    {
+      "day": "2026-12-09",
+      "freeze": "2026-12-10T06:30:05+08:00",
+      "target": {
+        "date": "2026-12-09",
+        "rate": 2.81,
+        "issued": "2026-12-10T04:51:43+08:00",
+        "received": "2026-12-10T09:48:51+08:00",
+        "archived": "2026-12-10T09:48:51+08:00",
+        "current_sha256": "87878dd3394bca0d28787931e668bf856b37eb0e165ba6db0fee7d6693124c81",
+        "revision": "8ce04b07efe4fe2b44c7e0cc898bb37e41443fc10e97d1102f9b144265648dc0",
+        "publication": 2348,
+        "crosscheck_until": "2026-12-08"
+      },
+      "available": {
+        "date": "2026-12-08",
+        "rate": 2.88,
+        "issued": "2026-12-09T04:48:16+08:00",
+        "received": "2026-12-09T05:02:00+08:00",
+        "archived": "2026-12-09T05:02:00+08:00",
+        "current_sha256": "d64f1f5bd82b68dc0203be7527aee2f88df25265055370886bfe614d44c4cbcf",
+        "revision": "3f7b4e832fd8fdf59b9fe942537aa9fe31473ef26b10035f7ad6441320243503",
+        "publication": 2272,
+        "crosscheck_until": "2026-12-04"
+      },
+      "selected": null
+    }
+  ],
+  "controls": {
+    "value": [
+      "passed",
+      null
+    ],
+    "date": [
+      "passed",
+      null
+    ],
+    "revision": [
+      "passed",
+      null
+    ],
+    "source_version": [
+      "passed",
+      null
+    ],
+    "bad_close": [
+      "blocked",
+      null
+    ]
+  },
+  "implementation": {
+    "src/investment_assistant/ai_observation_model.py": "2493bd539b263b02dc94de9b1d44de75bf1f270f3c33105a2c1ce8749fd0e7d8",
+    "src/investment_assistant/dashboard_metrics.py": "85762b6c664cc0efe286ad82bc627f99d2bf4d9306ba252e1e9fd35e6d3a9456"
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "version": "factor-audit-consumers-v1",
+  "applicable_from": "2026-12-05T23:59:59+08:00",
+  "ai": {
+    "159209": [
+      "932315_dy.display_p10",
+      "932315_dy.display_p5",
+      "932315_dy.value",
+      "932315_pb.display_p10",
+      "932315_pb.display_p5",
+      "932315_pb.value",
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "ma250.value",
+      "ma60.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ],
+    "159361": [
+      "a500_pb.display_p10",
+      "a500_pb.display_p5",
+      "a500_pb.value",
+      "a500_pe.display_p10",
+      "a500_pe.display_p5",
+      "a500_pe.value",
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "ma250.value",
+      "ma60.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ],
+    "518850": [
+      "DEXCHUS.change1",
+      "DEXCHUS.change20",
+      "DEXCHUS.change5",
+      "DEXCHUS.trend60",
+      "DEXCHUS.value",
+      "DFII10.change1",
+      "DFII10.change20",
+      "DFII10.change5",
+      "DFII10.trend60",
+      "DFII10.value",
+      "DX-Y.NYB.change1",
+      "DX-Y.NYB.change20",
+      "DX-Y.NYB.change5",
+      "DX-Y.NYB.trend60",
+      "DX-Y.NYB.value",
+      "TIINGO_USDCNY_DAILY.change1",
+      "TIINGO_USDCNY_DAILY.change20",
+      "TIINGO_USDCNY_DAILY.change5",
+      "TIINGO_USDCNY_DAILY.trend60",
+      "TIINGO_USDCNY_DAILY.value",
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "ma250.value",
+      "ma60.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ],
+    "563020": [
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "h30269_dy.display_p10",
+      "h30269_dy.display_p5",
+      "h30269_dy.value",
+      "h30269_pb.display_p10",
+      "h30269_pb.display_p5",
+      "h30269_pb.value",
+      "ma250.value",
+      "ma60.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ],
+    "BRK-B": [
+      "brkb_pb.book:book_value_per_b_share_usd",
+      "brkb_pb.book:equivalent_b_shares",
+      "brkb_pb.display_p10",
+      "brkb_pb.display_p5",
+      "brkb_pb.value",
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "ma250.value",
+      "ma60.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ],
+    "QQQM": [
+      "BAMLH0A0HYM2.change1",
+      "BAMLH0A0HYM2.change20",
+      "BAMLH0A0HYM2.change5",
+      "BAMLH0A0HYM2.trend60",
+      "BAMLH0A0HYM2.value",
+      "DFII10.change1",
+      "DFII10.change20",
+      "DFII10.change5",
+      "DFII10.trend60",
+      "DFII10.value",
+      "T10YIE.change1",
+      "T10YIE.change20",
+      "T10YIE.change5",
+      "T10YIE.trend60",
+      "T10YIE.value",
+      "VXNCLS.change1",
+      "VXNCLS.display_p10",
+      "VXNCLS.display_p5",
+      "VXNCLS.value",
+      "drawdown_history.value",
+      "drawdown_previous.value",
+      "ma250.value",
+      "ma60.value",
+      "ndx_pb.display_p10",
+      "ndx_pb.display_p5",
+      "ndx_pb.value",
+      "ndx_pe.display_p10",
+      "ndx_pe.display_p5",
+      "ndx_pe.value",
+      "quote.change1",
+      "quote.close",
+      "rsi14.value"
+    ]
+  },
+  "quant": {
+    "QQQM-RD-CAL-v2": {
+      "asset": "QQQM",
+      "fields": [
+        {
+          "field": "drawdown252",
+          "kind": "computed"
+        },
+        {
+          "field": "two_year_yield_change63",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS2",
+          "kind": "raw"
+        }
+      ]
+    },
+    "BRK-B-X-CAL-v2": {
+      "asset": "BRK-B",
+      "fields": [
+        {
+          "field": "operating_ex_insurance_investment::high",
+          "kind": "computed"
+        },
+        {
+          "field": "own_close",
+          "kind": "raw"
+        },
+        {
+          "field": "equivalent_b_shares",
+          "kind": "raw"
+        },
+        {
+          "field": "investment_income_aftertax_ytd_million",
+          "kind": "raw"
+        },
+        {
+          "field": "reported_operating_ytd_million",
+          "kind": "raw"
+        }
+      ]
+    },
+    "563020-SG041-CENTER45-OBS-v1": {
+      "asset": "563020",
+      "fields": [
+        {
+          "field": "ma250_deviation::low",
+          "kind": "computed"
+        },
+        {
+          "field": "dy_absolute::high",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "dy",
+          "kind": "raw"
+        }
+      ]
+    },
+    "159209-PCDD-RESEARCH-OBS-v1": {
+      "asset": "159209",
+      "fields": [
+        {
+          "field": "funding",
+          "kind": "computed"
+        },
+        {
+          "field": "ppi",
+          "kind": "computed"
+        },
+        {
+          "field": "drawdown",
+          "kind": "computed"
+        },
+        {
+          "field": "ppi",
+          "kind": "raw"
+        },
+        {
+          "field": "cd1y",
+          "kind": "raw"
+        },
+        {
+          "field": "cn1y",
+          "kind": "raw"
+        },
+        {
+          "field": "index_total",
+          "kind": "raw"
+        }
+      ]
+    },
+    "A500-MARKET800-MIX-OBS-v1": {
+      "asset": "159361",
+      "fields": [
+        {
+          "field": "ma_low",
+          "kind": "computed"
+        },
+        {
+          "field": "market800",
+          "kind": "computed"
+        },
+        {
+          "field": "income",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "market800_pe",
+          "kind": "raw"
+        },
+        {
+          "field": "a500_price",
+          "kind": "raw"
+        },
+        {
+          "field": "a500_total",
+          "kind": "raw"
+        }
+      ]
+    },
+    "518850-DOWN-ATAN-MEM3-v1": {
+      "asset": "518850",
+      "fields": [
+        {
+          "field": "downrisk20::high",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        }
+      ]
+    },
+    "518850-V18-ECB-J4-POSTCLOSE-v1": {
+      "asset": "518850",
+      "fields": [
+        {"field": "adj_close", "kind": "raw"},
+        {"field": "DFII10", "kind": "raw"},
+        {"field": "DFII10_chg60", "kind": "raw"},
+        {"field": "ECB_FIXED6_CHANGE", "kind": "raw"}
+      ]
+    },
+    "QQQM-RD-SIMPLE-NEUTRAL-v1": {
+      "asset": "QQQM",
+      "fields": [
+        {
+          "field": "drawdown252",
+          "kind": "computed"
+        },
+        {
+          "field": "two_year_yield_change63",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS2",
+          "kind": "raw"
+        }
+      ]
+    },
+    "QQQM-EWPRICE-MACRO4-v1": {
+      "asset": "QQQM",
+      "fields": [
+        {
+          "field": "ewrisk_21_020_010::low",
+          "kind": "computed"
+        },
+        {
+          "field": "macro_state20::high",
+          "kind": "computed"
+        },
+        {
+          "field": "slow_ma_200_020::high",
+          "kind": "computed"
+        },
+        {
+          "field": "slow_momentum_252_030::high",
+          "kind": "computed"
+        },
+        {
+          "field": "macro_DGS1MO_change20_q1260_floor010::low",
+          "kind": "computed"
+        },
+        {
+          "field": "macro_DGS2_rank252::low",
+          "kind": "computed"
+        },
+        {
+          "field": "macro_SLOPE_change20_q1260_floor010::high",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "macro_T10YIE_change20_rank1260::high",
+          "kind": "computed"
+        },
+        {
+          "field": "T10YIE",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS1MO",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS2",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS5",
+          "kind": "raw"
+        }
+      ]
+    },
+    "QQQM-R006-v1": {
+      "asset": "QQQM",
+      "fields": [
+        {
+          "field": "macd_histogram_pct_12_26_9::low",
+          "kind": "computed"
+        },
+        {
+          "field": "pchip_drawdown_v1::high",
+          "kind": "computed"
+        },
+        {
+          "field": "pe_absolute_25_60::high",
+          "kind": "computed"
+        },
+        {
+          "field": "quantile_linear_rates_5y_2y_change20::high",
+          "kind": "computed"
+        },
+        {
+          "field": "quantile_tanh_rates_DGS1MO_change20::low",
+          "kind": "computed"
+        },
+        {
+          "field": "us_inflation_expectation_change_20d::high",
+          "kind": "computed"
+        },
+        {
+          "field": "v4_0_percentile_5y::high",
+          "kind": "computed"
+        },
+        {
+          "field": "v4_1_absolute_3_12::high",
+          "kind": "computed"
+        },
+        {
+          "field": "v4_6_high_curve::low",
+          "kind": "computed"
+        },
+        {
+          "field": "pb_ratio",
+          "kind": "raw"
+        },
+        {
+          "field": "pe_percentile_5y",
+          "kind": "raw"
+        },
+        {
+          "field": "pe_ratio",
+          "kind": "raw"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "T10YIE",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS1MO",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS2",
+          "kind": "raw"
+        },
+        {
+          "field": "DGS5",
+          "kind": "raw"
+        }
+      ]
+    },
+    "BRK-B-X-v1": {
+      "asset": "BRK-B",
+      "fields": [
+        {
+          "field": "operating_ex_insurance_investment::high",
+          "kind": "computed"
+        },
+        {
+          "field": "own_close",
+          "kind": "raw"
+        },
+        {
+          "field": "equivalent_b_shares",
+          "kind": "raw"
+        },
+        {
+          "field": "investment_income_aftertax_ytd_million",
+          "kind": "raw"
+        },
+        {
+          "field": "reported_operating_ytd_million",
+          "kind": "raw"
+        }
+      ]
+    },
+    "563020-X0599-v1": {
+      "asset": "563020",
+      "fields": [
+        {
+          "field": "cn10y_change_60d::high",
+          "kind": "computed"
+        },
+        {
+          "field": "drawdown_250d::low",
+          "kind": "computed"
+        },
+        {
+          "field": "dy_change_60d::high",
+          "kind": "computed"
+        },
+        {
+          "field": "ma60_deviation::low",
+          "kind": "computed"
+        },
+        {
+          "field": "momentum_60d::low",
+          "kind": "computed"
+        },
+        {
+          "field": "spread_absolute::high",
+          "kind": "computed"
+        },
+        {
+          "field": "term_spread_change_60d::low",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "cn10y",
+          "kind": "raw"
+        },
+        {
+          "field": "cn1y",
+          "kind": "raw"
+        },
+        {
+          "field": "dy",
+          "kind": "raw"
+        }
+      ]
+    },
+    "563020-SG041-v1": {
+      "asset": "563020",
+      "fields": [
+        {
+          "field": "ma250_deviation::low",
+          "kind": "computed"
+        },
+        {
+          "field": "dy_absolute::high",
+          "kind": "computed"
+        },
+        {
+          "field": "adj_close",
+          "kind": "raw"
+        },
+        {
+          "field": "dy",
+          "kind": "raw"
+        }
+      ]
+    },
+    "A500-PB-CYCLE-OBS-v1": {
+      "asset": "159361",
+      "fields": [
+        {
+          "field": "pb_cycle",
+          "kind": "computed"
+        },
+        {
+          "field": "market800_pb",
+          "kind": "raw"
+        }
+      ]
+    }
+  }
+}

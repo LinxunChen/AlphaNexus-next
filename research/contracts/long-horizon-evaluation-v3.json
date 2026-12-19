@@ -1,0 +1,80 @@
+{
+  "contract_id": "long-horizon-evaluation-v3-20261022",
+  "evaluation_kind": "long_horizon",
+  "scope": "Common research-only ordinal return evaluation; not deployment or certification",
+  "outcome": {
+    "primary_months": 60,
+    "auxiliary_months": [
+      36,
+      12
+    ],
+    "target": "annualized_log_total_return_minus_log_reinvested_same_currency_cash",
+    "annualization": "12 / holding_months",
+    "entry": "next native session adjusted open after month-end decision",
+    "exit": "horizon-th complete holding month adjusted close",
+    "cash": "compound entry+1 through exit inclusive",
+    "missing": "retain original calendar and immature rows; never interpolate"
+  },
+  "objective": {
+    "primary": "spearman",
+    "rank_ties": "average",
+    "minimum_pairs_for_computation": 5,
+    "groups": 3,
+    "group_position": "(average_rank - 0.5) / n; low <1/3, middle <2/3, high otherwise; equal values never split",
+    "secondary": "mean_high_log_excess_minus_mean_low_log_excess",
+    "ranking": "common signal dates, descending primary rho; exact ties by stable ID for display only; not upgrade selection",
+    "formal_significance": "not computed; no conventional iid p values"
+  },
+  "diagnostics": {
+    "fixed_eras": true,
+    "leave_origin_year_out": true,
+    "all_modulo_horizon_phases": true,
+    "phase_minimum_pairs_for_computation": 5,
+    "year_centered": "diagnostic only, not a separate eligibility gate",
+    "all_periods_positive_required": false,
+    "effective_independent_count": "not estimated from overlapping window count"
+  },
+  "holding_risk": {
+    "metrics": [
+      "entry_loss",
+      "drawdown",
+      "entry_loss_ge20",
+      "recovery20_sessions",
+      "censored20_sessions",
+      "unrecovered_at_exit"
+    ],
+    "close_only": true,
+    "probability_output": "forbidden without calibration",
+    "recovery": "first close back to entry after first20% loss; censor at exit; null is not zero"
+  },
+  "evidence": {
+    "calculation": "verified separately",
+    "historical_description": [
+      "positive_historical_clue",
+      "not_supported_in_sample",
+      "conflicting_or_insufficient"
+    ],
+    "interpretation": "rho>0 and high-minus-low>0 are descriptive clues only; conflicting signs or absent bins retain uncertainty",
+    "reliability": "unverified unless separately authorized and validated",
+    "historical_pit": "per source, never upgraded by lag sensitivity",
+    "independent_evidence": "unverified for reused history",
+    "formal_promotion": false
+  },
+  "interfaces": {
+    "inputs": "portable positive adjusted OHLC/cash NPZ with complete monthly calendar; monthly expression CSV by clock and candidate",
+    "arbitrary_continuous_values": true,
+    "automatic_zero_to_ten": false,
+    "score_to_weight": false
+  },
+  "removed_long_horizon_gates": [
+    "strategy_CAGR",
+    "return_drawdown_dual_improvement",
+    "all_eras_positive",
+    "all_phases_minimum_support",
+    "score_range",
+    "endpoint_occupancy",
+    "daily_smoothness",
+    "prediction_RMSE_5pct"
+  ],
+  "compatibility": "Existing execution v1 and score-quality v2 unchanged. Existing plans default to execution. Other assets not_evaluated under v3; no inherited invalidation or qualification."
+}

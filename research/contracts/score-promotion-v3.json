@@ -1,0 +1,9 @@
+{
+  "standard_id": "score-promotion-v3",
+  "effective_on": "2026-12-06",
+  "support": {"min_days": 12, "min_months": 6, "remaining_months": 3},
+  "economics": {"spread": 0.02, "middle_error": 0.03, "improvement": 0.005},
+  "distribution": {"low": 4, "high": 6, "width": 2, "investigate_above": 0.35, "sparse_months": 1},
+  "strategy": {"fee": 0.0005, "min_independent_months": 12},
+  "release": {"report_required": true, "user_approval_of_report_required": true, "engineering_acceptance": "docs/score-observation-release.md"}
+}

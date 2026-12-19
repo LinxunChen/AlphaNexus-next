@@ -1,0 +1,29 @@
+name: Source and installation checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/check_share.py
+      - if: github.event_name == 'push'
+        run: python scripts/check_publish.py
+      - run: python -m pip install -r requirements.lock
+      - run: python scripts/setup_local.py init --accept-methods
+      - run: python scripts/setup_local.py upgrade
+      - run: python scripts/setup_local.py doctor
+      - run: python scripts/release_research_cycle.py test
+      - run: python scripts/run_research_cycle.py status
+      - run: python scripts/weekly_data_review.py status
+      - run: python scripts/check_runtime_bindings.py --db data/runtime.sqlite --all-source-methods
+      - run: python -m pytest -q
+      - run: test -z "$(git status --porcelain)"

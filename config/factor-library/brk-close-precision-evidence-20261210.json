@@ -1,0 +1,208 @@
+{
+  "asset": "BRK-B",
+  "use": "AI评分",
+  "source": "futu",
+  "source_version": "quote-valuation-pb-year10-v1",
+  "fields": [
+    "brkb_pb.value",
+    "brkb_pb.display_p5",
+    "brkb_pb.display_p10"
+  ],
+  "status": "controlled_replay",
+  "sessions": {
+    "2026-11-27": {
+      "publication_id": 1847,
+      "published_at": "2026-11-28T03:11:34.426719+00:00",
+      "quote_ny": "2026-11-27 13:00:00",
+      "original_sha256": "370a89ae28d103ba83e830ac49a0ac62ac504fd92d26038143a74769ebbb6e2c",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "580.79",
+      "book": "358.372",
+      "reported": "1.62",
+      "implied": "1.620634424564419095241815767",
+      "truncates": true,
+      "previous_rule": false
+    },
+    "2026-11-30": {
+      "publication_id": 1921,
+      "published_at": "2026-12-01T02:08:12.700418+00:00",
+      "quote_ny": "2026-11-30 16:00:00",
+      "original_sha256": "2e305b6bdddf81d6d486196dc1bcc231a96535e96b97451e7c3fc3512a50995c",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "574.12",
+      "book": "358.372",
+      "reported": "1.602",
+      "implied": "1.602022479434777270545689953",
+      "truncates": true,
+      "previous_rule": true
+    },
+    "2026-12-01": {
+      "publication_id": 1971,
+      "published_at": "2026-12-02T00:17:06.212198+00:00",
+      "quote_ny": "2026-12-01 16:00:00",
+      "original_sha256": "0a64489d8e585b948599feee26dfd49f79ed4c4445ec9c48c1dbf735c9155121",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "573.72",
+      "book": "358.372",
+      "reported": "1.6",
+      "implied": "1.600906320806312993202593953",
+      "truncates": true,
+      "previous_rule": false
+    },
+    "2026-12-02": {
+      "publication_id": 2030,
+      "published_at": "2026-12-03T00:15:30.814025+00:00",
+      "quote_ny": "2026-12-02 16:00:00",
+      "original_sha256": "cccd01799431b706e03ee5e4fe229adc4bb2d3651ae94b2544beb93e3991b54f",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "575.96",
+      "book": "358.372",
+      "reported": "1.607",
+      "implied": "1.607156809125712946323931557",
+      "truncates": true,
+      "previous_rule": true
+    },
+    "2026-12-03": {
+      "publication_id": 2086,
+      "published_at": "2026-12-04T00:15:18.225832+00:00",
+      "quote_ny": "2026-12-03 16:00:00",
+      "original_sha256": "a7d87e4429d89a391d7ab91b716fed073ca0e723196a6ed81590891551682667",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "574.46",
+      "book": "358.372",
+      "reported": "1.602",
+      "implied": "1.602971214268971906287321554",
+      "truncates": true,
+      "previous_rule": false
+    },
+    "2026-12-04": {
+      "publication_id": 2144,
+      "published_at": "2026-12-05T00:16:36.007947+00:00",
+      "quote_ny": "2026-12-04 16:00:00",
+      "original_sha256": "13f5ec6365d9db368192bcfdc8052d7344f0adbc2e5138eae7d8289b9f9010b3",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "581.95",
+      "book": "358.372",
+      "reported": "1.623",
+      "implied": "1.623871284586965499536794169",
+      "truncates": true,
+      "previous_rule": false
+    },
+    "2026-12-07": {
+      "publication_id": 2230,
+      "published_at": "2026-12-08T00:15:12.758940+00:00",
+      "quote_ny": "2026-12-07 16:00:00",
+      "original_sha256": "82fae89ea77e3b6353979d40c37fa6b379f028d7601cdf511df70250127e41f1",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "576.28",
+      "book": "358.372",
+      "reported": "1.608",
+      "implied": "1.608049736028484368198408358",
+      "truncates": true,
+      "previous_rule": true
+    },
+    "2026-12-08": {
+      "publication_id": 2283,
+      "published_at": "2026-12-09T00:17:37.937246+00:00",
+      "quote_ny": "2026-12-08 15:59:59",
+      "original_sha256": "36991ffaecfd9ce8fe09a5ea823e42e2d28774d92af7ee646dc8ad2bd2d15c19",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "577.37",
+      "book": "358.372",
+      "reported": "1.611",
+      "implied": "1.611091268291049523958344960",
+      "truncates": true,
+      "previous_rule": true
+    },
+    "2026-12-09": {
+      "publication_id": 2337,
+      "published_at": "2026-12-10T00:16:48.277396+00:00",
+      "quote_ny": "2026-12-09 16:00:00",
+      "original_sha256": "6803eceab841cac161eddec8c097961c8bafad361629621fba0712ef402713a0",
+      "sdk_returns": {
+        "identity": 0,
+        "snapshot": 0,
+        "valuation": 0
+      },
+      "closing_price": "571.49",
+      "book": "358.372",
+      "reported": "1.594",
+      "implied": "1.594683736452624647014833748",
+      "truncates": true,
+      "previous_rule": false
+    }
+  },
+  "close": {
+    "method": "brk-close-v3",
+    "price": {
+      "source": "tiingo",
+      "revision": "2af1c86fda5439945f4565ac5ced6d1707781d79405adcf290dc142d7f22a4ae",
+      "session": "2026-12-09",
+      "close": 571.49,
+      "published_at": "2026-12-09T22:31:23.238402+00:00",
+      "received_at": "2026-12-09T22:30:03.375216+00:00",
+      "raw_sha256": "c2c8dfb7fdb6caa03103ee9289a6b7ee9c94d118459354d057f127d279868b19",
+      "identity_sha256": "ec37036c2797cfbd8ae6b5bee22307cdae40f9ba86c3a5879a934d98c81e3e86"
+    },
+    "futu_snapshot_ny": "2026-12-09 16:00:00",
+    "futu_valuation_updated_at": "2026-12-10T00:16:48+00:00",
+    "futu_received_at": "2026-12-10T00:16:48.277396+00:00",
+    "futu_valuation_sha256": "5f09b4a48e7b819d5a5cc1f08d3b46b39a32791661b046e8cba0f3499cf113dd",
+    "pb_precision": {
+      "implied": "1.594683736452624647014833748",
+      "reported": "1.594",
+      "book": "358.372",
+      "rule": "truncate_positive_to_0.001"
+    },
+    "five_year": {
+      "value": 78.48605577689243,
+      "samples": 1255,
+      "start": "2021-12-09",
+      "end": "2026-12-09"
+    },
+    "ten_year": {
+      "value": 87.7786624,
+      "samples": 2512,
+      "start": "2016-12-12",
+      "end": "2026-12-09"
+    }
+  },
+  "original_ids": {
+    "futu": 2337,
+    "tiingo": 2328
+  },
+  "docs": "https://www.futuhk.com/cn/manual/topic11_78",
+  "limit": "富途公开说明 PB 是股价除以每股净资产，未承诺舍入方式。此精度按九个正式 OpenD 收盘日的同口径原件验证。"
+}

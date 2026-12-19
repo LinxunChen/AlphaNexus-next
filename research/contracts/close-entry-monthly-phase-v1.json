@@ -1,0 +1,17 @@
+{
+  "version": "close-entry-monthly-phase-v1-20261026",
+  "scope": "optional_close_entry_information_sampling",
+  "evaluation_standard": "score-review-standard-v6.json",
+  "signal": "selected_native_session_close",
+  "entry": "next_native_session_close",
+  "price_field": "closes_only_never_impute_opens",
+  "exit": "same_native_session_ordinal_in_signal_month_plus_horizon_months_close",
+  "training_calendar": "original_frozen_close_entry_month_end_labels_unchanged",
+  "requires": "explicit_information_research",
+  "annualization_cash_risk_support_and_v6_thresholds": "unchanged",
+  "missing_future_exit": "pending_never_shorten",
+  "missing_ordinal": "reject_never_move_or_drop_case",
+  "phase_selection": "forbidden_for_diagnostic",
+  "default_open_sampling_changed": false,
+  "next_open_strategy_or_independent_qualification": "not_granted"
+}

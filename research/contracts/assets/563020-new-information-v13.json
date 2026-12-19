@@ -1,0 +1,772 @@
+{
+  "asset": "563020",
+  "version": "new-information-v13",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/new-information-v13-inputs",
+  "proxy_maximum_months_including_warmup": 18,
+  "review_mode": "defense",
+  "joint_costs": [
+    0.0005,
+    0.001
+  ],
+  "candidate_prefix": "Z",
+  "reference_prefix": "REF-",
+  "comparison_reference": "X0599",
+  "benchmarks": {
+    "anchor": "REF-REF-REF-U0422",
+    "target": "REF-REF-REF-REF-T0619"
+  },
+  "risk_anchor": "X0599",
+  "risk_drawdown_strict": false,
+  "pressure_anchor": "X0599",
+  "review_partial_frontier": true,
+  "near_view_maximum_cagr_loss": 0.001,
+  "structural_templates": [
+    {
+      "name": "new_information_replaces_drawdown_250d::low",
+      "slots": [
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_dy_change_60d::high",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_ma60_deviation::low",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_momentum_60d::low",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_spread_absolute::high",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_cn10y_change_60d::high",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_term_spread_change_60d::low",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_risk_and_information",
+      "slots": [
+        [
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_fundamental_and_path",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low"
+        ],
+        [
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_with_one_macro_cn10y_change_60d::high",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_with_one_macro_term_spread_change_60d::low",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "ma60_deviation::low"
+        ],
+        [
+          "momentum_60d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_information_replaces_two_technical",
+      "slots": [
+        [
+          "drawdown_250d::low"
+        ],
+        [
+          "dy_change_60d::high"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          0.5,
+          1.5,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    },
+    {
+      "name": "new_risk_and_fundamental_simplified",
+      "slots": [
+        [
+          "ulcer_120d::high",
+          "ulcer_120d::low",
+          "downside_energy_balance_60d::high",
+          "downside_energy_balance_60d::low",
+          "range_volatility_20d::high",
+          "range_volatility_20d::low"
+        ],
+        [
+          "implied_dividend_growth_120d::high",
+          "implied_dividend_growth_120d::low",
+          "dy_instability_120d::high",
+          "dy_instability_120d::low",
+          "path_efficiency_60d::high",
+          "path_efficiency_60d::low",
+          "close_location_volume_20d::high",
+          "close_location_volume_20d::low"
+        ],
+        [
+          "spread_absolute::high"
+        ],
+        [
+          "cn10y_change_60d::high"
+        ],
+        [
+          "term_spread_change_60d::low"
+        ]
+      ],
+      "weights": [
+        [
+          2,
+          1,
+          1.5,
+          0.5,
+          0.5
+        ]
+      ]
+    }
+  ],
+  "fixed_controls": [
+    {
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "spread_absolute::high": 1.5,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "term_spread_change_60d::low": 0.5
+    },
+    {
+      "cn10y_change_60d::high": 0.5,
+      "drawdown_250d::low": 2.0,
+      "dy_change_60d::high": 0.5,
+      "ma60_deviation::low": 1.0,
+      "momentum_60d::low": 1.0,
+      "spread_absolute::high": 1.5
+    }
+  ],
+  "references": [
+    {
+      "directory": "data/local-artifacts/score-research/563020/dual-macro-v11",
+      "id": "X0599"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/dual-macro-v11",
+      "id": "REF-W0406"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/dual-macro-v11",
+      "id": "REF-W0409"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/dual-macro-v11",
+      "id": "REF-REF-REF-U0422"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/dual-macro-v11",
+      "id": "REF-REF-REF-REF-T0619"
+    }
+  ],
+  "maximum_unique_candidates": 850,
+  "maximum_active_expressions": 7,
+  "maximum_search_reviews": 14,
+  "maximum_total_reviews_including_references": 19,
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "independent_evidence": "unverified",
+  "full_review": "Unchanged defense selector: common top1; reach/preserve/execution/near first2 each; execution/risk lowest worst-DD representatives; original first risk; highest minimum strict delayed CAGR risk; original first main-recovered+all-strict-pressure-kept without parent-DD requirement. Deduplicate; always five references. All lists keep original common order; extrema diagnostic only.",
+  "diagnostic_views": {
+    "qualified": "Main all6 economic checks, all three known economic constraints, full smoothness, delayed zero/.05/.10 and original .10 return/DD double improvement. Unknown long windows retained.",
+    "risk": "Qualified; all three original DD no worse than X0599. Descriptive parent comparison, shared baseline DD remains strict.",
+    "execution": "Risk; main CAGR>=U0422, strict original CAGR>=T0619, strict delayed zero/.05/.10 CAGR each>=X0599.",
+    "preserve": "Execution; strict original CAGR>=U0422 (ordinary strict changes vsX0599 still shown separately).",
+    "reach": "Preserve; all original DD no worse than T0619.",
+    "near": "Risk; main CAGR at most0.1pp below U0422, strict delayed each at most0.1pp below X0599; strict original>=T0619. Explicit tradeoff only.",
+    "partial_representatives": "Original first risk; highest minimum strict-delayed CAGR within risk; original first qualified main-recovered+strict-pressure-kept candidate, possibly worse DD. Diagnostic, not ranking change.",
+    "role": "Common framework and ranking unchanged; retain failures/unknown and empty sets."
+  },
+  "stopping_rule": "One preregistered pool; new information definitions and scales frozen before derivation. No result-based extension. Up to7 real additive leaves, same shared evaluator. OHLC/volume proxy data only inside18-month price cap; strict native reset. Historical PIT and independent evidence unverified.",
+  "expected_unique_candidates": 260,
+  "feature_source": "data/local-artifacts/score-research/563020/structural-v7-inputs",
+  "own_capture": "data/local-artifacts/score-research/563020/capture-v3",
+  "proxy_capture": "data/local-artifacts/score-research/563020/supplement-capture-v1",
+  "rates_capture": "data/local-artifacts/score-research/563020/extension-macro-capture-v1",
+  "new_features": {
+    "expected_new_expressions": 14,
+    "mapping": "high=f(raw), low=10-f(raw); T(x;c,s)=5+5*tanh((x-c)/s). Fixed scales, no data-fitted percentiles.",
+    "definitions": {
+      "implied_dividend_growth_120d": "log[(dyr.mcw*same-index cp)_t/(dyr.mcw*same-index cp)_(t-120)], T(0,.15); index-divisor/reconstitution affected proxy, not actual announced dividend growth; own and proxy index histories separate; lag2 carry5",
+      "dy_instability_120d": "sample std of 120 daily log-DY differences *sqrt252, T(.15,.15); independent index histories; lag2 carry5",
+      "path_efficiency_60d": "(P_t-P_(t-60))/sum(last60 abs daily price changes), valid flat=0, direct5+5*x",
+      "downside_energy_balance_60d": "(sum negative returns squared - sum positive returns squared)/sum squared returns, last60; flat0; direct5+5*x",
+      "ulcer_120d": "sqrt(mean((p/cummax(p)-1)^2)) inside EACH trailing120 prices; T(.04,.04)",
+      "close_location_volume_20d": "sum(V*(2C-H-L)/(H-L))/sum(V), last20 observations; zero range CLV=0, zero volume all window neutral0; direct5+5*x; buying pressure proxy, NOT actual fund flow",
+      "range_volatility_20d": "sqrt(252*mean(log(H/L)^2)/(4*log2)), last20 observations; T(.15,.10); raw H/L dimensionless; no cash/dividend adjustment"
+    }
+  }
+}

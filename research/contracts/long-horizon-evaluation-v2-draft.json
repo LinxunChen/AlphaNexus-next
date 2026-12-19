@@ -1,0 +1,26 @@
+{
+  "contract_id": "long-horizon-evaluation-v2-draft-20261021",
+  "status": "draft_bounded_research_only",
+  "scope": "Common definitions for long-horizon attractiveness research; QQQ is the first acceptance case. Not an active contract migration or online scoring rule.",
+  "axes": {
+    "return_attractiveness": {"primary_months": 60, "auxiliary_months": 36, "diagnostic_months": 12, "long_validation_months": 120, "primary_outcome": "annualized_log_total_return_minus_reinvested_same_currency_cash", "also_report": "annualized_log_total_return"},
+    "holding_risk": {"predictors_this_campaign": 0, "outcomes": ["entry_loss", "drawdown", "entry_loss_ge20", "recovery20_sessions", "censored20_sessions", "unrecovered_at_exit"], "probability_output": "forbidden_without_calibration"},
+    "monthly_execution": {"contract": "score-evaluation-v1.json", "baseline_asset_weight": 0.75, "new_portfolio_replays_this_campaign": 0, "automatic_score_to_weight_mapping": false}
+  },
+  "holding_endpoints": "Signal month end; next US session adjusted open; exit at horizon-th subsequent holding month end adjusted close. Initial wealth1 included in close-only path. Cash daily factors compound from entry+1 through exit inclusive. Matured labels only. USD nominal total returns, not real or CNY returns.",
+  "risk_recovery": "On each complete holding path identify first close <=80% of adjusted entry open. Recovery is first subsequent close >=entry open; report elapsed US sessions from first20 loss. Without recovery, recovery20_sessions=null and censored20_sessions=exit-crossing sessions. Without20 loss both durations=null, not zero. unrecovered_at_exit is exit close<entry open, independent of20 event. No intraday lows or later-than-horizon recovery assumed.",
+  "support": {"correlation_pairs": 5, "era_mature_pairs": 24, "era_origin_years": 3, "within_year_pairs": 5, "within_year_valid_years": 3, "phase_pairs": 5, "forecast_training_pairs": 60, "forecast_training_origin_years": 5, "forecast_test_pairs": 24, "forecast_test_origin_years": 3, "forecast_rmse_improvement": 0.05},
+  "grades": {
+    "values": ["passed", "failed", "insufficient"],
+    "combine": "failed dominates insufficient dominates passed; retain every component and reason",
+    "direction": "Primary5y pooled Spearman>0 AND within-origin-year centered Spearman>0, with>=3 valid years. Every preregistered era with>=24 pairs and>=3 origin years must have Spearman>0. Unsupported components are insufficient; a supported nonpositive component is failed. No causal interpretation of year-centered statistics.",
+    "stability": "All horizon-modulo-origin-index nonoverlap phases require>=5 nonconstant pairs and positive Spearman; all leave-one-origin-year correlations and fixed timing sensitivity require positive Spearman. Each unsupported phase remains insufficient, never omit it from denominator. Phase counts do not create independent samples.",
+    "chronological_prediction": "Expanding OLS with intercept, trained only on origins before test signal AND labels with exit<=test signal;>=60 pairs from>=5 origin years. Evaluate>=24 matured test origins from>=3 origin years against identical-training-sample mean; RMSE must improve>=5%. Separately require every estimable slope>0 for predeclared positive meaning. Negative-slope RMSE improvement is information, not positive-score qualification.",
+    "data_admission": "Historical PIT, subject/units/aggregation, daily feasibility and original versions separately graded. Unknown historical PIT cannot be promoted by lag sensitivity.",
+    "independent_evidence": "Repeatedly studied history and overlapping subperiods are insufficient. A future independent evidence protocol must be registered before future outcomes; this draft grants none.",
+    "formal_use": "Requires all applicable axes and independent/data evidence passed. Draft acceptance alone never grants deployment or formal promotion."
+  },
+  "display": {"new_zero_to_ten_mapping": "deferred_until_evidence_and_calibration", "force_range_or_endpoints": false, "quality_v2": "Existing score-quality-v2 remains active for its old purpose. Range and endpoint occupancy do not certify or refute long-horizon return meaning. No old evidence is overwritten."},
+  "migration": "QQQ only tests this common draft. Other assets are not evaluated under this draft and inherit no qualification. Adoption of v2 would require separate versioned migration and re-evaluation; existing contracts/routes unchanged.",
+  "threshold_origin": "Research engineering acceptance requirements frozen by user authorization; not asserted to be statistically optimal or industry standards."
+}

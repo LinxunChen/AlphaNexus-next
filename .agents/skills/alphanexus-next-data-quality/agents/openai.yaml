@@ -1,0 +1,4 @@
+interface:
+  display_name: "AlphaNexus-next 每周数据审阅"
+  short_description: "只读复核新版程序深检、来源语义与页面一致性，正常简报，异常按根因说明影响和处理建议"
+  default_prompt: "使用 $alphanexus-next-data-quality 对新版本周程序深检做独立只读审阅。"

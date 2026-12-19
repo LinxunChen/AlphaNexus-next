@@ -1,0 +1,40 @@
+{
+  "asset": "563020",
+  "use": "量化评分",
+  "source": "lixinger",
+  "source_version": "cn/index/fundamental;dyr.mcw;v1",
+  "model": "563020-SG041-CENTER45-OBS-v2",
+  "definition_id": "a139b1cd96aef9681a5739d6ec5cc9ea29dd398e502dccbf7e708fd6dd615b39",
+  "field": "dy",
+  "prior_qualification": "8f02f69fd41f09106a",
+  "receipt": {
+    "path": "local-evidence-sha256:8f111260381656a4afce012714530882aec93d2484946bcdac1f9705c5b89ae7",
+    "sha256": "82d8a2e2c861ff27c18de7ddff348abf6f0f93ccad8abdb12a84be01cd714384"
+  },
+  "policy": {
+    "version": "feature-timing-v1",
+    "effective_from": "2026-12-15T17:00:00+08:00",
+    "market": "CN",
+    "calendar": "XSHG",
+    "role": "required",
+    "source": "lixinger",
+    "source_version": "cn/index/fundamental;dyr.mcw;v1",
+    "publication_basis": "market_close",
+    "period_rule": "当日复权收盘价、连续250日均线和当日股息率，缺项等待，不向前填充。",
+    "timezone": "Asia/Shanghai",
+    "frequency": "session",
+    "period": "same_session",
+    "join_method": "same_session",
+    "available_by": "19:30",
+    "cutoff_local": null,
+    "lag_sessions": 0,
+    "age_unit": "sessions",
+    "max_staleness": 0,
+    "lag_basis": null,
+    "window": 1,
+    "dependencies": [],
+    "revision": "latest_valid",
+    "missing": "wait_then_block",
+    "evidence": "verify_each_delivery"
+  }
+}

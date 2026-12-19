@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "historical_pit": "unverified",
+  "default_max_rounds": 3,
+  "model_adapter": null,
+  "asset": "QQQ",
+  "aliases": [
+    "QQQM"
+  ],
+  "product_asset": "QQQM",
+  "market": "US",
+  "currency": "USD",
+  "cash": "FRED DFF percent, observed +2 US sessions, ACT/365; frozen input contract",
+  "source": "research/qqq-r006-v1",
+  "input_adapter": "nasdaq-frozen",
+  "maximum_factors": 9,
+  "stages": [
+    [
+      "2016-05-02",
+      "2019-12-31"
+    ],
+    [
+      "2020-01-01",
+      "2022-12-31"
+    ],
+    [
+      "2023-01-01",
+      "2026-08-31"
+    ]
+  ],
+  "sample_policy": {
+    "native_subject": "QQQ",
+    "registered_cases": [
+      "QQQ_native"
+    ],
+    "proxy": null,
+    "product_adaptation": "QQQM own prices/warmup; common-period validation per ADR0004, never splice QQQ into QQQM"
+  },
+  "factor_contracts": {
+    "pe_absolute_25_60::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "pe_absolute_25_60::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "v4_0_percentile_5y::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "v4_0_percentile_5y::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "v4_1_absolute_3_12::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "v4_1_absolute_3_12::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "macd_histogram_pct_12_26_9::low": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "macd_histogram_pct_12_26_9::low; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "pchip_drawdown_v1::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "pchip_drawdown_v1::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "v4_6_high_curve::low": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "v4_6_high_curve::low; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "us_inflation_expectation_change_20d::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "us_inflation_expectation_change_20d::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "quantile_tanh_rates_DGS1MO_change20::low": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "quantile_tanh_rates_DGS1MO_change20::low; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "quantile_linear_rates_5y_2y_change20::high": {
+      "subject": "QQQ and named valuation/macro subject",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "quantile_linear_rates_5y_2y_change20::high; exact definition in research/qqq-r006-v1/frozen/input-contract.json and r006_model.py; frozen nine-leaf R006",
+      "availability": "Frozen availability contract; historical valuation PIT unverified",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "standard_id": "score-rank-support-v1",
+  "approved_on": "2026-10-28",
+  "acceptance_revision": "four-checks-v2",
+  "full": {"minimum_n_per_group": 12, "minimum_total": 36, "minimum_entry_years": 3},
+  "deletion": {"primary_minimum_n_per_group": 6, "auxiliary_minimum_n_per_group": 5},
+  "unchanged": ["G and high-group cash excess positive", "both adjacent gaps positive", "full-sample delta at least2pp", "risk limits", "all deletion scenarios retained", "fixed original memberships"],
+  "legacy": "absent explicit deletion-group key preserves original per-group threshold and frozen verdict",
+  "meaning": "deletion support permits directional stress review; no statistical significance or independence certification"
+}

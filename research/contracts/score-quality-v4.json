@@ -1,0 +1,8 @@
+{
+  "standard_id": "asset-score-quality-v4",
+  "meaning_contract": "score-meaning-v2.json",
+  "required": ["complete_native_sessions", "finite_0_10_values", "causal_calibration", "verified_fixed_mapping", "score_objective_passed"],
+  "separate_statuses": ["audit_completed", "objective_status", "engineering_status"],
+  "release": "New opportunity-score releases require recomputable score-meaning-v2 objective_status=passed; an explanation disclaimer is not an exemption",
+  "legacy": "Read old evidence under its original version; never relabel it as v4"
+}

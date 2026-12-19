@@ -1,0 +1,14 @@
+{
+  "standard_id": "score-meaning-v2",
+  "version": "20261026",
+  "objective": "ordinary_return_opportunity",
+  "midpoint": "5 means an ordinary one-year opportunity for this asset relative to the predeclared unselected-origin reference, not an arbitrary formula midpoint or 50 percent win probability",
+  "required_results": ["integrity", "band_support", "neutrality", "band_order", "high_group_risk", "neutral_year_sensitivity", "distribution"],
+  "audit_completion_is_acceptance": false,
+  "insufficient_blocks_release": true,
+  "thresholds": "asset-specific, declared before new results; never select or relax after evaluation",
+  "mapping_scope": "fixed causal final strictly increasing mapping; factor-level transforms, clipping, smoothing or changed ties require full economic reevaluation",
+  "distribution": "broad scale use with an ordinary center; yearly shifts disclosed, never force each year uniform",
+  "independence": "historical development only unless separately established",
+  "legacy": "v1 reviews retain their original verdicts and do not inherit this qualification"
+}

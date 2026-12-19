@@ -1,0 +1,72 @@
+{
+  "quote": {
+    "factor_catalog_values.py:_metric_values": "01667b8080a527c7b14baa7ead1502243177aea1c18d06f5d59a4543fd6e959f",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf"
+  },
+  "technical": {
+    "factor_catalog_values.py:_metric_values": "01667b8080a527c7b14baa7ead1502243177aea1c18d06f5d59a4543fd6e959f",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf",
+    "technical.py:indicators": "bb2905a5d4121c88066e0d2430dbb2075ad7fd40db1d0c0569628b50143a86f3",
+    "technical.py:coverage": "176896e5886a7867e21e8fb38f1774d7caeea1c22cf5e8ba286bcd4ba163759e",
+    "technical.py:previous_drawdown": "4d15eb25a7d33c7b8e3db0a04b75d3f61ce63709ea3dc885bf3eebf2492ab46e",
+    "technical.py:wilder_rsi": "95f3122879096945a2143c27056eeb17cf8063ddae254c145476397f879e6220"
+  },
+  "series": {
+    "factor_catalog_values.py:_metric_values": "01667b8080a527c7b14baa7ead1502243177aea1c18d06f5d59a4543fd6e959f",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf",
+    "dashboard_metrics.py:expected_dates": "dd48dd855cd65509a07547235621b9e95c56d7d76c1284e1778fc680a5c2958f",
+    "dashboard_metrics.py:_expected_dates": "cc7b8881bf1bc17dff4a84167ba604a04791306d2b1bf0f89d117ce874c77c71",
+    "dashboard_metrics.py:calendar_start": "da93810a1c8e6080a5e6c2560fb6f5fd70660eff9bdc2b79acf3fb5b12915741",
+    "dashboard_metrics.py:percentile": "8e418153fc7fe37816d504a48388aab7cd9dcd900c3e196477b1b0180c5b89d0",
+    "dashboard_metrics.py:observation_change": "77918ea383c80cc569e3a469d04587be68e821f4c914da3d49e9d5fc2b451b5f",
+    "dashboard_metrics.py:_dxy_calendar_changes": "be77b956d383756757baca94359cf9a051be1b67edb90933ea3e61b76635ff06",
+    "dashboard_metrics.py:series_freshness": "8a190d50b15f26d78c13b1a45cd1fa32e2205c83d5c9ba928d83172689a0676c",
+    "dashboard_metrics.py:project_metric": "c5f2c73e0273c107c933b9704682bcc0a9d712db4d6edd0da50393a57dd99bc4",
+    "percentile_policy.py:select_percentiles": "9a72fc90b2ca7174ba905e35173ae2b77c5fb1e35d3d73f04747bf7671b6636e",
+    "source_release.py:publication_wait": "f19010fc7bf6f959f96411882498b104f18fe5a5ac035b2bbc323412a11cb080",
+    "source_release.py:release_status": "a441f1e36b67e925df52562c32e27309567affc6895a3c759a8db4519abeec20"
+  },
+  "gold_macro_fred_asof_v1": {
+    "gold_macro_receipt_features.py:gold_macro_receipt_feature": "68eb16ae8c3aec867846ca841d4607477299462e79119c5848063aa373ef5eea",
+    "gold_macro_receipt_features.py:_observation_pair": "4ebcc2381f7a87a6be68a0beec8c67bc16676eb18f4aa2606da87956c0c5b2b1",
+    "gold_macro_receipt_features.py:_fred_rows": "b2abdcdbdbc797b6e75776f336f1714eb73da733718d6dc383927e3ca66faf4b",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf",
+    "market_clock.py:calendar": "08f4c7174bfcaf359dca81d14739c66e2cd93cac34d04f833810d24aa67bf0ba",
+    "cn_exchange_calendar.py:mainland_calendar": "64f1c18a319c27f0142d72756de545272b6f5cf8fe806554f1b1ccfa501028b7",
+    "cn_exchange_calendar.py:MainlandCalendar2027.precomputed_holidays": "0b8349b35e36bff2a99c735e93c3b36e00669733b049062c98f767070bef2051",
+    "treasury_real_yield.py:verify": "4594e403c729fec534c9c2c31765289b26a294fc9562087726ed09c59842c840",
+    "treasury_real_yield.py:_curve": "aa5882c6b5f923da6273038bf3f79921829e8fc4d92e38b7c21978935c90dc67",
+    "treasury_real_yield.py:_stamp": "e630cc318c5f2d7cba5764eef0c79f00513e7caed922a85b0436ea604995163b",
+    "treasury_real_yield.py:_years": "ce24f304bce9542af26fda07264cb0673d421ff80e67135b5c5dcdf77f5ec882",
+    "treasury_real_yield.py:_check_file": "b2f900e021c18bacda3c9ed54f573133dfb0734aad042de9182a3d1cb372c502",
+    "treasury_real_yield.py:_digest": "1a9441bba2fa1b7205535aad3f9afd292bda3919d6ed8690239f5318517bb566",
+    "source_admission.py:_hash": "93c4d475b41e9b32741ad88fd6b082c572af571f42e0363d24205af1a50223fb",
+    "pipeline.py:digest": "4d46bdd895299b9d7a26a22ab0a01b8debcf2aef09fc97551015197df97aaab8"
+  },
+  "brk_pb_pair": {
+    "factor_catalog_values.py:_metric_values": "01667b8080a527c7b14baa7ead1502243177aea1c18d06f5d59a4543fd6e959f",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf",
+    "dashboard_metrics.py:expected_dates": "dd48dd855cd65509a07547235621b9e95c56d7d76c1284e1778fc680a5c2958f",
+    "dashboard_metrics.py:_expected_dates": "cc7b8881bf1bc17dff4a84167ba604a04791306d2b1bf0f89d117ce874c77c71",
+    "dashboard_metrics.py:calendar_start": "da93810a1c8e6080a5e6c2560fb6f5fd70660eff9bdc2b79acf3fb5b12915741",
+    "dashboard_metrics.py:percentile": "8e418153fc7fe37816d504a48388aab7cd9dcd900c3e196477b1b0180c5b89d0",
+    "dashboard_metrics.py:observation_change": "77918ea383c80cc569e3a469d04587be68e821f4c914da3d49e9d5fc2b451b5f",
+    "dashboard_metrics.py:_dxy_calendar_changes": "be77b956d383756757baca94359cf9a051be1b67edb90933ea3e61b76635ff06",
+    "dashboard_metrics.py:series_freshness": "8a190d50b15f26d78c13b1a45cd1fa32e2205c83d5c9ba928d83172689a0676c",
+    "dashboard_metrics.py:project_metric": "c5f2c73e0273c107c933b9704682bcc0a9d712db4d6edd0da50393a57dd99bc4",
+    "percentile_policy.py:select_percentiles": "9a72fc90b2ca7174ba905e35173ae2b77c5fb1e35d3d73f04747bf7671b6636e",
+    "source_release.py:publication_wait": "f19010fc7bf6f959f96411882498b104f18fe5a5ac035b2bbc323412a11cb080",
+    "source_release.py:release_status": "a441f1e36b67e925df52562c32e27309567affc6895a3c759a8db4519abeec20",
+    "factor_catalog_values.py:_brk_pb_observation": "b168bfcc21d75204014f115e43ace0e5e8e0984742d3e2f40673e269f75067e4",
+    "factor_catalog_values.py:_brk_five_year_window": "a6e529481f1c5f71eefb31b65d82eb61c2e28f27b8b2e2cb096d02bafdc80b23",
+    "futu_opend.py:_normalize": "507fdd5cd49ab2efe50ad7ec88c7f23f79ed3a28912e36ad67e7d126e166b7d6"
+  },
+  "brk_pb_ten_year": {
+    "factor_catalog_values.py:_brk_pb_observation": "b168bfcc21d75204014f115e43ace0e5e8e0984742d3e2f40673e269f75067e4",
+    "factor_catalog_values.py:_brk_ten_year_percentile": "49c9667bb60812cc74a7eddf62b38b61c5751ce8e843c2ce27bc6ddd1474985c",
+    "futu_opend.py:_normalize": "507fdd5cd49ab2efe50ad7ec88c7f23f79ed3a28912e36ad67e7d126e166b7d6",
+    "futu_pb.py:parse_pb": "53c64330f3d105aa8eba0732aa19cf18d678b4260020f048da829d09acdb4701",
+    "market_clock.py:sessions": "52826d4cdcb71bf61988d21de9c4a9cba2313ca711c21b39a118cf188c87ecdf",
+    "dashboard_metrics.py:calendar_start": "da93810a1c8e6080a5e6c2560fb6f5fd70660eff9bdc2b79acf3fb5b12915741"
+  }
+}

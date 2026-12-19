@@ -1,0 +1,18 @@
+{
+  "contract_id": "causal-score-calibration-v1",
+  "scope": "research-only, explicitly scheduled one-signal ordinary-return calibration",
+  "target": "annualized_simple_cash_excess_return",
+  "training": "registered monthly origins, exit at or before update close, finite then-available inputs; no future label fitting",
+  "initial": "explicit mature origin registry and native month-end cutoff; fixed initial predicted-return distance derived from slope times input IQR divided by two",
+  "modes": ["fixed", "expanding", "recent"],
+  "schedule": "fixed every_months native month-end anniversaries of initial_cutoff; latest actual version applies from that signal close onward",
+  "failures": "insufficient support, constant input, nonpositive applied slope, missing data or no new mature cases block the path; no undocumented fallback",
+  "score": "5+5*tanh(atanh(0.6)*(prediction-ordinary_reference)/(initial_distance*width_multiplier))",
+  "ordinary_reference": "mean ordinary excess return in the actual fitted sample",
+  "numerical_baseline": "separate expanding all-mature mean; never replace it with a selected recent-window mean",
+  "slope_ablation": "initial positive slope retained with updated input/return means; estimated slope preserved in trace",
+  "proof": ["complete daily prefix", "all training origin lists", "latest matured exit", "every actual parameter version", "daily and monthly version association", "initial fixed-equivalence", "future-label perturbation", "update boundaries"],
+  "objectives": "score-meaning-v2 fixed bands/risks/distribution unchanged; shared calculator",
+  "ranking": "actual product score, no automatic reuse of raw-input or numeric-prediction ranking",
+  "publication": "research audit never grants release eligibility; production generator admission and full release gates remain required"
+}

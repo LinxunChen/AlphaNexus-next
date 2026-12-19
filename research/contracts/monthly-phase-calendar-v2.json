@@ -1,0 +1,14 @@
+{
+  "version": "monthly-phase-calendar-v2-20261028",
+  "scope": "opt_in_complete_native_calendar_phase_evaluation",
+  "kind": "trading_day_ordinal",
+  "entry_modes": ["next_session_open", "next_session_close"],
+  "market": "explicit_US_or_CN",
+  "calendar": "complete_native_sessions_required_no_missing_quotes",
+  "missing_signal_ordinal": "record_calendar_absence_no_replacement_signal",
+  "missing_exit_ordinal": "retain_signal_and_record_calendar_absence_no_return_label",
+  "future_exit": "pending_never_shorten",
+  "old_v1_behavior": "unchanged_reject_absent_ordinal",
+  "economic_thresholds": "unchanged_shared_v6_and_explicit_rank_support_revision",
+  "independent_evidence": "not_granted"
+}

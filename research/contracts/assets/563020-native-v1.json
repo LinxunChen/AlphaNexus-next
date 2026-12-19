@@ -1,0 +1,29 @@
+{
+  "asset": "563020",
+  "experiment_version": "native-current-vintage-v1",
+  "inherits": "research/contracts/assets/563020.json",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "purpose": "conditional research using actual ETF adjusted prices; no formal promotion",
+  "historical_pit": "unverified",
+  "factor_availability": {
+    "valuation_and_bond_lag_cn_sessions": 2,
+    "cash_lag_cn_sessions": 2,
+    "maximum_carry_sessions": 5,
+    "lag_is_historical_visibility_proof": false,
+    "dividend_yield": "tracked index dyr.mcw and supplier five-year percentile; not ETF cash distribution yield",
+    "ma250": "250 actual ETF adjusted closes, including signal close; no proxy warmup"
+  },
+  "cash": "Shibor3M percent, ACT/365 simple daily accrual on calendar gaps; reference proxy",
+  "price": "adjusted open = raw open * adj_close / raw close; dividends already included",
+  "period_rule": "earliest full execution month after all required month-end atoms are available, through last complete source month",
+  "stage_rule": "every calendar-year partition of the execution interval, registered before return calculation",
+  "search": "exact existing 44 configurations; no tuning after results",
+  "cases": [
+    {"case_id": "563020-native-common", "asset": "563020", "index": "H30269", "pool": "all"},
+    {"case_id": "563020-native-valuation", "asset": "563020", "index": "H30269", "pool": "existing candidates without MA250; own longer history"},
+    {"case_id": "515180-supplement", "asset": "515180", "index": "000922", "pool": "all", "role": "separate style portability diagnostic; never spliced into 563020 or credited as its long-term pass"}
+  ],
+  "budget": {"unique_configurations": 44, "maximum_case_evaluations": 96},
+  "required_outputs": ["all candidate results including failures and unknowns", "common qualifying ranking only", "single-factor contrasts", "all shared diagnostics", "full daily NAV", "batch-reference parity", "frozen sources and code bindings"],
+  "stopping_rule": "run fixed pool once per declared case; source gaps stop only the affected case; no expansion after inspecting performance"
+}

@@ -1,0 +1,68 @@
+{
+  "standard_id": "asset-score-evaluation-v1",
+  "inherits": "qqq-score-evaluation-v1 + first-release-v1.2 strict drawdown",
+  "allocation": {
+    "neutral": 5,
+    "minimum": 0.5,
+    "maximum": 1.0,
+    "baseline": 0.75,
+    "signal": "month-end close",
+    "execution": "next native session adjusted open"
+  },
+  "hard_checks": [
+    "return",
+    "full_drawdown",
+    "rolling_stage",
+    "consecutive_years",
+    "friction_0005",
+    "neighbors"
+  ],
+  "max_extra_drawdown": 0.02,
+  "annual_shortfall": 0.02,
+  "neighbor_fraction": 0.8,
+  "neighbor_transfer": 0.05,
+  "costs": [
+    0.0,
+    0.0005,
+    0.001
+  ],
+  "ranking": {
+    "cagr_band": 0.001,
+    "order": [
+      "worst_rolling_excess_desc",
+      "drawdown_asc",
+      "turnover_asc",
+      "active_expression_count_asc",
+      "candidate_id_asc"
+    ]
+  },
+  "smoothness": {
+    "maximum_step": 2.0,
+    "minimum_fraction": 0.9,
+    "artificial_discontinuities_allowed": false
+  },
+  "score_bins": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "forward_months": [
+    12,
+    24,
+    36
+  ],
+  "diagnostics": [
+    "all_reentries",
+    "neutralize_each_leaf",
+    "monthly_3_30",
+    "friction_0.001",
+    "zero_cash_interest",
+    "extra_month_lag",
+    "same_average_weight"
+  ],
+  "independent_evidence": "separately_required",
+  "change_control": "new common version + re-evaluate every active asset; preserve all previous reports and observations"
+}

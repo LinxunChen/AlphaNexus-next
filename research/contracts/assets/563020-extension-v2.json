@@ -1,0 +1,71 @@
+{
+  "asset": "563020",
+  "version": "bounded-proxy-expanded-features-v2",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "proxy": {
+    "asset": "515180",
+    "index": "000922",
+    "maximum_months_including_price_warmup": 18,
+    "first_allowed_price": "2022-06-14",
+    "last_proxy_close": "2023-12-13",
+    "native_first_open": "2023-12-14",
+    "switch": "hold proxy overnight; sell at its actual adjusted open and buy 563020 at its actual adjusted open; chain subsequent native adjusted OHLC by that conversion ratio",
+    "switch_cost_per_leg": 0.0005,
+    "switch_cost_in_input_return": "multiply native chained prices once by (1-cost)/(1+cost); separate from recurring rebalance friction; cash unchanged",
+    "lookback": "technical prices cannot precede cap; each index fundamental history may precede cap for trailing statistics; never splice different index DY histories",
+    "technical_prices": "gross linked adjusted prices, excluding one-off conversion fee; executable account prices include that fee"
+  },
+  "cash": "same Shibor3M ACT/365 reference as native v1; two CN session lag, carry at most five sessions",
+  "factor_lag": "daily fundamentals and rates computed on own full calendars then delayed two CN sessions; technical observations available at signal close; missing stays missing",
+  "percentile": "complete trailing calendar-year window of native index observations, current observation included; average tie rank / count; no future calibration, no shortening of 10y windows",
+  "factor_specs": {
+    "dividend": [
+      "absolute_center_0.05_scale_0.02",
+      "percentile_3y",
+      "percentile_5y",
+      "percentile_10y",
+      "zscore_5y",
+      "change_20d_scale_0.005",
+      "change_60d_scale_0.005",
+      "change_120d_scale_0.005"
+    ],
+    "spread": [
+      "absolute_center_0.02_scale_0.02",
+      "percentile_3y",
+      "percentile_5y",
+      "percentile_10y",
+      "zscore_5y",
+      "change_20d_scale_0.005",
+      "change_60d_scale_0.005"
+    ],
+    "technical": [
+      "ma60_deviation_scale_0.10",
+      "ma250_deviation_scale_0.15",
+      "ma250_deviation_percentile_250d",
+      "drawdown_250d_center_minus_0.10_scale_0.10",
+      "volatility_60d_center_0.20_scale_0.10",
+      "momentum_120d_scale_0.15"
+    ],
+    "macro": [
+      "cn10y_center_0.03_scale_0.02",
+      "cn10y_change_20d_scale_0.005",
+      "cn10y_change_60d_scale_0.005",
+      "cn1y_center_0.02_scale_0.015",
+      "cn10y_minus_1y_center_0.01_scale_0.01",
+      "cn10y_minus_1y_change_60d_scale_0.005"
+    ]
+  },
+  "mapping": "percentile * 10; zscore: 5+5*tanh(z/2); others: 5+5*tanh((value-center)/scale); inverse=10-score; both directions explicitly tested",
+  "candidate_rule": "54 unit-coefficient single expressions (27 base features x two directions); 15 fixed pair/triple comparisons in adapter definition; no return-based additions, pruning, or refitting",
+  "maximum_unique_candidates": 69,
+  "cases": [
+    "capped_proxy_39m: earliest full monthly execution with required monthly features, until last complete source month",
+    "native_returns_33m: start 2024-01; native executable prices with explicitly proxy-assisted technical warmup",
+    "strict_native_21m: same 2025-01 start as native v1 with own MA250; longer technical-expression warmup missing stays unknown"
+  ],
+  "attribution": "separate carried-account proxy/native segment returns and drawdowns, plus fresh native cases; do not compare different periods as same experiment or allow proxy checks to qualify native model",
+  "monthly_macro": "CPI/PPI/PMI captured but excluded until release-date semantics verified; M2/credit deferred; no numeric substitutions",
+  "stopping_rule": "one frozen finite experiment; unavailable candidates logged, no forced interpolation or post-result remapping; all shared diagnostics on computable candidates",
+  "formal_promotion": false,
+  "historical_pit": "unverified"
+}

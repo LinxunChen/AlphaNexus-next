@@ -1,0 +1,10 @@
+{
+  "promotion_standard": "score-promotion-v3.json",
+  "historical_quality_policy": "legacy archived month-end calculations",
+  "meaning_contract": "score-meaning-v7.json",
+  "rank_support_contract": "score-rank-support-v1.json",
+  "acceptance_revision": "basic-quality-v1",
+  "legacy": "old plans and reports use their captured runtime; no automatic requalification",
+  "quality_contract": "score-quality-v8.json",
+  "rank_support_revision": "four-checks-v2"
+}

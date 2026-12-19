@@ -1,0 +1,95 @@
+{
+  "asset": "BRK-B",
+  "use": "AI评分",
+  "source": "futu",
+  "source_version": "quote-valuation-pb-year10-v1",
+  "history_scope": "逐次取截止前最新富途原件。历史测试覆盖2026-11-30至12-04五个美股交易日，准入与当日可用分开判断。",
+  "sessions": {
+    "2026-11-30": {
+      "cutoff": "2026-12-01T09:00:00+08:00",
+      "status": "insufficient",
+      "reason": "尚无目标交易日已发布的富途市净率",
+      "first_target_publication": {
+        "id": 1921,
+        "published_at": "2026-12-01T02:08:12.700418+00:00"
+      }
+    },
+    "2026-12-01": {
+      "cutoff": "2026-12-02T09:00:00+08:00",
+      "status": "passed",
+      "reason": "按截止前来源回执重算",
+      "first_target_publication": {
+        "id": 1971,
+        "published_at": "2026-12-02T00:17:06.212198+00:00"
+      },
+      "publication_id": 1971,
+      "payload_sha256": "0a64489d8e585b948599feee26dfd49f79ed4c4445ec9c48c1dbf735c9155121",
+      "revision": "f09e4e3a9f5d099e4b869ed42ba12e39efdcd9b6234d958c8f1b3de99356090a",
+      "pb": 1.6,
+      "p5": 80.47808764940238,
+      "p10_reported": 88.933121,
+      "rank_window": 1255,
+      "before_first": "waiting",
+      "at_first": "passed"
+    },
+    "2026-12-02": {
+      "cutoff": "2026-12-03T09:00:00+08:00",
+      "status": "passed",
+      "reason": "按截止前来源回执重算",
+      "first_target_publication": {
+        "id": 2030,
+        "published_at": "2026-12-03T00:15:30.814025+00:00"
+      },
+      "publication_id": 2030,
+      "payload_sha256": "cccd01799431b706e03ee5e4fe229adc4bb2d3651ae94b2544beb93e3991b54f",
+      "revision": "f813305968b7770aa63044d7a18a8223f9f0b70ce60b0d4ae984e7fc2dbf2556",
+      "pb": 1.607,
+      "p5": 82.70916334661355,
+      "p10_reported": 90.0875796,
+      "rank_window": 1255,
+      "before_first": "waiting",
+      "at_first": "passed"
+    },
+    "2026-12-03": {
+      "cutoff": "2026-12-04T09:00:00+08:00",
+      "status": "passed",
+      "reason": "按截止前来源回执重算",
+      "first_target_publication": {
+        "id": 2086,
+        "published_at": "2026-12-04T00:15:18.225832+00:00"
+      },
+      "publication_id": 2086,
+      "payload_sha256": "a7d87e4429d89a391d7ab91b716fed073ca0e723196a6ed81590891551682667",
+      "revision": "5640640ed3a814d4f40935f197c48a0a6c85eaa2f17b1526185eb4905c3ba06d",
+      "pb": 1.602,
+      "p5": 81.03585657370517,
+      "p10_reported": 89.1762833,
+      "rank_window": 1255,
+      "before_first": "waiting",
+      "at_first": "passed"
+    },
+    "2026-12-04": {
+      "cutoff": "2026-12-05T09:00:00+08:00",
+      "status": "passed",
+      "reason": "按截止前来源回执重算",
+      "first_target_publication": {
+        "id": 2144,
+        "published_at": "2026-12-05T00:16:36.007947+00:00"
+      },
+      "publication_id": 2144,
+      "payload_sha256": "13f5ec6365d9db368192bcfdc8052d7344f0adbc2e5138eae7d8289b9f9010b3",
+      "revision": "5ae356e93564721cae799929d11bfa742a5a5c2206576679c219ab108543b8c1",
+      "pb": 1.623,
+      "p5": 86.93227091633466,
+      "p10_reported": 92.4821002,
+      "rank_window": 1255,
+      "before_first": "waiting",
+      "at_first": "passed"
+    }
+  },
+  "dimensions": [
+    "富途相同 B 股的当日快照和估值原件原值一致，逐日独立按完整五年美股样本重新计数并复核本地分位。",
+    "2026-12-01 至 12-04 四个交易日原件均在北京时间次日 08:15 至 08:18 前发布。11-30 的原件次日 10:08 才发布，当日两项均停用。",
+    "逐日核对 OpenD 三个原始接口的请求时刻、成功码和指纹。用同一归档修订重算原值和五年分位，保留通过和迟到回执。"
+  ]
+}

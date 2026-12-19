@@ -1,0 +1,15 @@
+{
+  "version": "close-entry-information-v1",
+  "kind": "fixed_holding_information_research",
+  "execution": "next_session_close",
+  "signal": "previous_native_month_end_close",
+  "entry": "first_native_session_close_of_next_month",
+  "exit": "last_native_session_close_after_12_or_36_complete_months",
+  "price_field": "closes",
+  "missing_open_handling": "do_not_create_or_impute_opens",
+  "cash": "same_dates_entry_excluded_exit_included",
+  "risk": "close_to_close_path_after_actual_close_entry",
+  "return_metrics_and_v6_thresholds": "unchanged",
+  "identity": "index_total_return_is_separate_from_ETF_executable_history",
+  "interpretation": "Information research at an explicit close entry, not evidence for a next-open execution strategy. All comparisons within an experiment share this convention."
+}

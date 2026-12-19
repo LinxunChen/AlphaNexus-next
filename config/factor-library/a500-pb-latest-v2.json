@@ -1,0 +1,32 @@
+{
+  "schema": "a500-pb-latest-v2",
+  "series": {
+    "source": "lixinger",
+    "endpoint": "cn/index/fundamental",
+    "subject": "000906",
+    "field": "pb.mcw",
+    "unit": "倍"
+  },
+  "point_span": "0.00002",
+  "window_span": "0.00006",
+  "window": 1260,
+  "lag": 2,
+  "decision": "adopt_latest",
+  "asset": "159361",
+  "consumer": "quant",
+  "model": "A500-PB-CYCLE-OBS-v1",
+  "uses": {
+    "market800_pb": "pending",
+    "pb_cycle": "pending"
+  },
+  "sessions": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "cutoff": "18:00",
+  "timezone": "Asia/Shanghai",
+  "effective_from": "2026-12-12T10:00:00+08:00"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "asset": "000510CNY010",
+  "product_asset": "000510CNY010",
+  "aliases": [],
+  "market": "CN",
+  "currency": "CNY",
+  "cash": "Shibor3M percent; release-aware lag2/carry5; ACT/365 simple daily interest proxy",
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "source": "local-evidence-sha256:dc064942187cf3cde49dd835f08bfab64ff2a15c7e6a6fcfe0c965753543e772",
+  "input_adapter": "portable",
+  "maximum_factors": 3,
+  "sample_policy": {
+    "native_subject": "000510CNY010",
+    "native_start": "2010-01-04",
+    "registered_cases": [
+      "native"
+    ],
+    "proxy": null
+  },
+  "historical_pit": "unverified",
+  "default_max_rounds": 3,
+  "model_adapter": null,
+  "factor_contracts": {
+    "mom": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "5+5*tanh(log(P/P[-60])/.10)",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    },
+    "rev": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "10-mom",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    },
+    "ma_low": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "5-5*tanh((P/mean250-1)/.15)",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    },
+    "ma_high": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "10-ma_low",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    },
+    "dd": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "5+5*tanh((1-P/max250)/.20)",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    },
+    "risk": {
+      "subject": "000510CNY010 own total-return/adjusted close",
+      "unit": "research ordinal 0-10",
+      "definition": "5-5*tanh((sd60(logreturn,ddof1)*sqrt252-.20)/.10)",
+      "availability": "signal close, no future input",
+      "daily_update": "historical source available; live model not admitted"
+    }
+  },
+  "source_dependencies": [
+    "research/a500-index-depth-v2/prepare.py"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "contract_id": "learned-ordinal-research-v7",
+  "inherits": "learned-ordinal-research-v6",
+  "purpose": "information_research",
+  "source_mode": "learned_ordinal_research",
+  "dual_speed_extension": {
+    "risk_basis": ["relative", "absolute"],
+    "encoding": ["tanh", "atan"]
+  },
+  "absolute_risk": "Use the same mature mean plus optional observed partial gap; do not subtract its learned reference drawdown",
+  "utility": "Joint: mature relative return minus penalty times chosen risk charge; no future labels or new fitting targets",
+  "atan": "5+10/pi*atan(utility/width); fixed research encoding, not an ordinary-opportunity neutral scale or formal mapping admission",
+  "scope": "Joint or risk_only composition; anchor retains its original relative/tanh semantics",
+  "legacy": "Omitted options preserve earlier output exactly; earlier input contracts reject the new option keys",
+  "qualification": "Current common standards and existing-algorithm upgrade requirements unchanged",
+  "promotion": false
+}

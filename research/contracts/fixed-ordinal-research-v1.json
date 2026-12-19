@@ -1,0 +1,14 @@
+{
+  "version": "fixed-ordinal-research-v1",
+  "purpose": "information_research",
+  "source_mode": "fixed_formula_research",
+  "meaning": "Test predeclared fixed arithmetic ranking expressions before fitting return coefficients. This is historical reconstruction, not original observations or a numeric return forecast.",
+  "model_kernel": "score_research_models.canonical/path",
+  "required_bindings": ["models", "feature_frames_by_clock", "input_availability_evidence"],
+  "training_requirement": "not_applicable_fixed_formula",
+  "return_prediction_diagnostics": "not_applicable_ordinal_score",
+  "fits": 0,
+  "groups_risk_G_and_stability": "unchanged_shared_v6",
+  "feature_PIT_and_independence": "not_certified_by_formula_reconstruction",
+  "product_mapping_and_release": "separate_meaning_quality_and_release_review_required"
+}

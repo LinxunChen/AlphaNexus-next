@@ -1,0 +1,162 @@
+{
+  "asset": "BRK-B",
+  "use": "AI评分",
+  "field": "brkb_pb.display_p10",
+  "source": "futu",
+  "source_version": "quote-valuation-pb-year10-v1",
+  "dimensions": [
+    "逐日检查目标日、富途原报统计、所有原始价格账面比率与交易日，按（严格较低样本数加一）除以样本数核对百分数。",
+    "核对 11 月 30 日至 12 月 4 日五个交易日，四日当日完整原件在次日北京时间 09:00 前正式发布，一日迟到被剔除。",
+    "保存富途 OpenD 原始响应指纹、签收和发布时间、当日窗口首尾与样本数；同一观察日另日重取的窗口不得覆盖原件。"
+  ],
+  "receipt_counts": {
+    "cloud": 46,
+    "opend": 12
+  },
+  "distinct_observation_days": 29,
+  "note": "归档原报复算覆盖云接口及 OpenD；本次实际准入限 OpenD 及满足日门禁的交易日。",
+  "sessions": {
+    "2026-11-30": {
+      "cutoff": "2026-12-01T09:00:00+08:00",
+      "first_target_release": {
+        "id": 1921,
+        "published_at": "2026-12-01T02:08:12.700418+00:00"
+      },
+      "revision": "459298395f0604c2e3145b7823e51749e0e2999726da6821ba88b0b15faee2ed",
+      "source": "futu",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "published_at": "2026-11-28T20:17:57.984542+00:00",
+      "collected_at": "2026-11-28T20:17:57.984542+00:00",
+      "evidence": {
+        "publication_id": 1871,
+        "binding": "dashboard/brkb_pb",
+        "payload_sha256": "caa960969da2dbfcb41d422cd239f0b857ee66375a4e74d9b7280915a0f8b3f7",
+        "contract_sha256": "a0da1ce30982ddb0ca8704030700325ad40fa5fd36d39f7cc106b138b00196f7",
+        "source_available_at": null,
+        "raw_check": "按来源准入合同复验原件"
+      },
+      "status": "insufficient",
+      "reason": "尚无目标交易日已发布的富途市净率"
+    },
+    "2026-12-01": {
+      "cutoff": "2026-12-02T09:00:00+08:00",
+      "first_target_release": {
+        "id": 1971,
+        "published_at": "2026-12-02T00:17:06.212198+00:00"
+      },
+      "revision": "f09e4e3a9f5d099e4b869ed42ba12e39efdcd9b6234d958c8f1b3de99356090a",
+      "source": "futu",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "published_at": "2026-12-02T00:17:06.212198+00:00",
+      "collected_at": "2026-12-02T00:17:06.212198+00:00",
+      "evidence": {
+        "publication_id": 1971,
+        "binding": "dashboard/brkb_pb",
+        "payload_sha256": "0a64489d8e585b948599feee26dfd49f79ed4c4445ec9c48c1dbf735c9155121",
+        "contract_sha256": "d46d5348d4817381a22c8ba466c8b40eeaaa1621b2b529ba92b3bf3c242fe838",
+        "source_available_at": null,
+        "raw_check": "按来源准入合同复验原件"
+      },
+      "status": "passed",
+      "raw_value": 88.933121,
+      "window": {
+        "method": "provider_precomputed",
+        "years": 10,
+        "start": "2016-12-02",
+        "end": "2026-12-01",
+        "samples": 2512,
+        "status": "available"
+      }
+    },
+    "2026-12-02": {
+      "cutoff": "2026-12-03T09:00:00+08:00",
+      "first_target_release": {
+        "id": 2030,
+        "published_at": "2026-12-03T00:15:30.814025+00:00"
+      },
+      "revision": "f813305968b7770aa63044d7a18a8223f9f0b70ce60b0d4ae984e7fc2dbf2556",
+      "source": "futu",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "published_at": "2026-12-03T00:15:30.814025+00:00",
+      "collected_at": "2026-12-03T00:15:30.814025+00:00",
+      "evidence": {
+        "publication_id": 2030,
+        "binding": "dashboard/brkb_pb",
+        "payload_sha256": "cccd01799431b706e03ee5e4fe229adc4bb2d3651ae94b2544beb93e3991b54f",
+        "contract_sha256": "c13b1300a5ebe9815e3efc40b3d8cae620df82dc876cdc42b4e8f6a418f22f18",
+        "source_available_at": null,
+        "raw_check": "按来源准入合同复验原件"
+      },
+      "status": "passed",
+      "raw_value": 90.0875796,
+      "window": {
+        "method": "provider_precomputed",
+        "years": 10,
+        "start": "2016-12-05",
+        "end": "2026-12-02",
+        "samples": 2512,
+        "status": "available"
+      }
+    },
+    "2026-12-03": {
+      "cutoff": "2026-12-04T09:00:00+08:00",
+      "first_target_release": {
+        "id": 2086,
+        "published_at": "2026-12-04T00:15:18.225832+00:00"
+      },
+      "revision": "5640640ed3a814d4f40935f197c48a0a6c85eaa2f17b1526185eb4905c3ba06d",
+      "source": "futu",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "published_at": "2026-12-04T00:15:18.225832+00:00",
+      "collected_at": "2026-12-04T00:15:18.225832+00:00",
+      "evidence": {
+        "publication_id": 2086,
+        "binding": "dashboard/brkb_pb",
+        "payload_sha256": "a7d87e4429d89a391d7ab91b716fed073ca0e723196a6ed81590891551682667",
+        "contract_sha256": "c13b1300a5ebe9815e3efc40b3d8cae620df82dc876cdc42b4e8f6a418f22f18",
+        "source_available_at": null,
+        "raw_check": "按来源准入合同复验原件"
+      },
+      "status": "passed",
+      "raw_value": 89.1762833,
+      "window": {
+        "method": "provider_precomputed",
+        "years": 10,
+        "start": "2016-12-05",
+        "end": "2026-12-03",
+        "samples": 2513,
+        "status": "available"
+      }
+    },
+    "2026-12-04": {
+      "cutoff": "2026-12-05T09:00:00+08:00",
+      "first_target_release": {
+        "id": 2144,
+        "published_at": "2026-12-05T00:16:36.007947+00:00"
+      },
+      "revision": "5ae356e93564721cae799929d11bfa742a5a5c2206576679c219ab108543b8c1",
+      "source": "futu",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "published_at": "2026-12-05T00:16:36.007947+00:00",
+      "collected_at": "2026-12-05T00:16:36.007947+00:00",
+      "evidence": {
+        "publication_id": 2144,
+        "binding": "dashboard/brkb_pb",
+        "payload_sha256": "13f5ec6365d9db368192bcfdc8052d7344f0adbc2e5138eae7d8289b9f9010b3",
+        "contract_sha256": "c13b1300a5ebe9815e3efc40b3d8cae620df82dc876cdc42b4e8f6a418f22f18",
+        "source_available_at": null,
+        "raw_check": "按来源准入合同复验原件"
+      },
+      "status": "passed",
+      "raw_value": 92.4821002,
+      "window": {
+        "method": "provider_precomputed",
+        "years": 10,
+        "start": "2016-12-05",
+        "end": "2026-12-04",
+        "samples": 2514,
+        "status": "available"
+      }
+    }
+  }
+}

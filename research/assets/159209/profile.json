@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "asset": "159209",
+  "aliases": [],
+  "product_asset": "159209",
+  "market": "CN",
+  "currency": "CNY",
+  "cash": "Shibor3M percent; lag2/carry5 CN sessions; ACT/365; simple daily interest proxy, not directly investable cash total return",
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "source": "data/local-artifacts/score-research/159209/inputs-v1",
+  "input_adapter": "portable",
+  "factor_contracts": {
+    "dividend::high": {
+      "subject": "932315 Lixinger total-market-cap dividend yield; not 159209 distribution yield",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh((dyr.mcw-0.04)/0.01); higher yield means cheaper dividend claim",
+      "availability": "current-vintage index data, lag2 CN sessions, maximum carry5; historical PIT unverified",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    },
+    "earnings::high": {
+      "subject": "932315 Lixinger aggregate earnings yield, not a quality factor",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh(((1/pe_ttm.mcw)-0.07)/0.025); positive PE required",
+      "availability": "current-vintage index data, lag2 CN sessions, maximum carry5; historical PIT unverified",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    },
+    "trend60::high": {
+      "subject": "159209 own adjusted closing price, including own warmup",
+      "unit": "mapped score 0-10",
+      "definition": "5+5*tanh(log(adj_close_t/adj_close_t-60)/0.10); 60 native sessions; fixed response, no fitted thresholds",
+      "availability": "same-session close; monthly decision executes next native-session adjusted open",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    },
+    "dividend::low": {
+      "subject": "932315 Lixinger total-market-cap dividend yield; not 159209 distribution yield",
+      "unit": "mapped score 0-10",
+      "definition": "10 - (5+5*tanh((dyr.mcw-0.04)/0.01); higher yield means cheaper dividend claim); reverse-direction falsification control",
+      "availability": "current-vintage index data, lag2 CN sessions, maximum carry5; historical PIT unverified",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    },
+    "earnings::low": {
+      "subject": "932315 Lixinger aggregate earnings yield, not a quality factor",
+      "unit": "mapped score 0-10",
+      "definition": "10 - (5+5*tanh(((1/pe_ttm.mcw)-0.07)/0.025); positive PE required); reverse-direction falsification control",
+      "availability": "current-vintage index data, lag2 CN sessions, maximum carry5; historical PIT unverified",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    },
+    "trend60::low": {
+      "subject": "159209 own adjusted closing price, including own warmup",
+      "unit": "mapped score 0-10",
+      "definition": "10 - (5+5*tanh(log(adj_close_t/adj_close_t-60)/0.10); 60 native sessions; fixed response, no fitted thresholds); reverse-direction falsification control",
+      "availability": "same-session close; monthly decision executes next native-session adjusted open",
+      "daily_update": "Daily provider capture is available via existing configured providers; repeated live freshness and current admission remain unverified"
+    }
+  },
+  "maximum_factors": 3,
+  "sample_policy": {
+    "native_subject": "159209",
+    "native_start": "2025-03-25",
+    "registered_cases": [
+      "native"
+    ],
+    "proxy": null
+  },
+  "historical_pit": "unverified",
+  "default_max_rounds": 3,
+  "model_adapter": null,
+  "startup_rationale": "At most three independent timing expressions: dividend valuation, earnings valuation, trend. Genuine financial quality is a data-readiness gate, not a fabricated timing score. Short sample warrants a single bounded round, no grid optimization.",
+  "source_dependencies": [
+    "research/assets/159209/prepare_inputs.py"
+  ],
+  "quality_data_readiness": "unverified: official quality metrics require historical constituent/weight data and publication-aware company financials"
+}

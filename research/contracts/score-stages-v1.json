@@ -1,0 +1,13 @@
+{
+  "standard_id": "score-stages-v1",
+  "algorithm_stage": "评分算法研究阶段",
+  "mapping_stage": "评分映射阶段",
+  "algorithm_exit": "Primary-clock month_end basic rank and necessary upgrade comparison passed; all declared diagnostics completed",
+  "mapping_entry": "Passed version-bound algorithm result with identical source path, outcomes and scope",
+  "mapping_exit": "Primary value passed, distribution investigation and exact order/ties/G preservation completed; auxiliary results diagnostic; strategy functional acceptance separate",
+  "publication": "Recheck bound research identity and actual engineering gates; no financial search during release",
+  "limited_research": "Explicit limited-score-research-v1 remains nonqualifying and cannot produce a release package",
+  "historical_evidence": "Existing frozen research and deployed models retain their own versions; no automatic reassessment",
+  "economic_threshold_change": false,
+  "quality_standard": "asset-score-quality-v8"
+}

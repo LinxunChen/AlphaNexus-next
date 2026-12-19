@@ -1,0 +1,237 @@
+{
+  "as_of": "2026-12-07",
+  "catalog_version": "2026-12-06.gold-dollar-ecb",
+  "items": [
+    {
+      "id": "L3-b89dda9aa73458",
+      "asset": "159361",
+      "field": "pb_cycle",
+      "source_version": "A500-PB-CYCLE-OBS-v1",
+      "use": "量化评分",
+      "disposition": "pending",
+      "label": "仍需补证",
+      "reason": "截至 12 月 7 日上午，7、8 日计算各需的 1,260 个交易日原值已齐。此前 10 月 26 日至 12 月 4 日的 30 个交易日，仅 10 月 27 日能用当时原件复算完整窗口。",
+      "condition": "按交易日核对 18:00 前原件、冻结输入和正式量化原分。12 月 5 日周六发布的新模型已有周末首分，12 月 7 日是它的首个正常出分交易日。"
+    },
+    {
+      "id": "L3-7da3b5d837f915",
+      "asset": "159361",
+      "field": "market800_pb",
+      "source_version": "cn/index/fundamental;pb.mcw;v1",
+      "use": "量化评分",
+      "disposition": "pending",
+      "label": "仍需补证",
+      "reason": "12 月 7、8 日应取的两个观察日分别为 12 月 3、4 日，原值 1.44251656、1.42878119 倍，均已在 12 月 5 日收到。此前 10 月 26 日至 12 月 4 日的 30 个交易日，仅 10 月 27 日能同时证明当时收到原值和完整窗口。",
+      "condition": "按交易日核对 18:00 前原件、冻结输入和正式量化原分。12 月 5 日周六发布的新模型已有周末首分，12 月 7 日是它的首个正常出分交易日。"
+    },
+    {
+      "id": "L3-1e022ad1e86ac9",
+      "asset": "518850",
+      "field": "DEXCHUS.value",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED汇率按美联储H.10周度批次发布。已冻结的读数可核，和首版关注的每日汇率发布时点不同。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "保留作周频研究或回看旧回复。若纳入每日评分，另验目标汇率、交易时点与相应窗口。"
+    },
+    {
+      "id": "L3-a62a818e816252",
+      "asset": "518850",
+      "field": "DEXCHUS.change1",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED汇率按美联储H.10周度批次发布。已冻结的读数可核，和首版关注的每日汇率发布时点不同。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "保留作周频研究或回看旧回复。若纳入每日评分，另验目标汇率、交易时点与相应窗口。"
+    },
+    {
+      "id": "L3-3641e260bdf6d7",
+      "asset": "518850",
+      "field": "DEXCHUS.change20",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED汇率按美联储H.10周度批次发布。已冻结的读数可核，和首版关注的每日汇率发布时点不同。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "保留作周频研究或回看旧回复。若纳入每日评分，另验目标汇率、交易时点与相应窗口。"
+    },
+    {
+      "id": "L3-1cdea4fe2c375f",
+      "asset": "518850",
+      "field": "DEXCHUS.change5",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED汇率按美联储H.10周度批次发布。已冻结的读数可核，和首版关注的每日汇率发布时点不同。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "保留作周频研究或回看旧回复。若纳入每日评分，另验目标汇率、交易时点与相应窗口。"
+    },
+    {
+      "id": "L3-71d7b2858fe8fe",
+      "asset": "518850",
+      "field": "DEXCHUS.trend60",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED汇率按美联储H.10周度批次发布。已冻结的读数可核，和首版关注的每日汇率发布时点不同。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "保留作周频研究或回看旧回复。若纳入每日评分，另验目标汇率、交易时点与相应窗口。"
+    },
+    {
+      "id": "L3-8a779a1ce766c9",
+      "asset": "518850",
+      "field": "DX-Y.NYB.trend60",
+      "source_version": "chart-v8;ICE-DXY-close-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "60个位置含非报价日空点，ICE报价日历和假日缺口尚未逐点确认。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "首版不传60点走势。美元指数原值按其独立资格选用。"
+    },
+    {
+      "id": "L3-dd78b9b1611df3",
+      "asset": "518850",
+      "field": "DFII10.value",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "pending",
+      "label": "仍需补证",
+      "reason": "最近五个境内交易日，北京18:00前本机收到的旧FRED均落后于财政部已公开的最新一期。12月4日应取12月3日的2.95%，当时FRED只有12月2日的2.91%。 12 月 7 日上午财政部最新一期为 12 月 4 日的 2.90%，旧 FRED 仍为 12 月 3 日的 2.95%。",
+      "condition": "黄金AI需要实际利率。旧FRED暂不具备评分备用资格；补齐同一观察日、同一数值且在18:00前实收的备用实例后再评审。主备均无合格值时暂停黄金AI评分。 12 月 4 日的财政部原件已在 12 月 5 日收到。下一次核对新一期的截止时间为北京时间 12 月 8 日 18:00。"
+    },
+    {
+      "id": "L3-b763267f17b7d8",
+      "asset": "518850",
+      "field": "DFII10.change1",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-7ebe4eec76142d",
+      "asset": "518850",
+      "field": "DFII10.change20",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-bf9d28ec60258a",
+      "asset": "518850",
+      "field": "DFII10.change5",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-8367e8a1a818e4",
+      "asset": "518850",
+      "field": "DFII10.trend60",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及60个观察位置的报价日历与空点。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-a839ba5e0eca5d",
+      "asset": "BRK-B",
+      "field": "brkb_pb.book:book_value_per_b_share_usd",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "能从富途原件还原旧包读数，仍缺每股净资产的报告期及与股数配对的口径。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "首版退出此字段。财报研究按各报告的原始披露另验，富途数字不能直接继承财报原件的资格。"
+    },
+    {
+      "id": "L3-c06d2b0fe4b4a5",
+      "asset": "BRK-B",
+      "field": "brkb_pb.book:equivalent_b_shares",
+      "source_version": "quote-valuation-pb-year10-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "能从富途原件还原旧包读数，仍缺报告期及A/B股折算口径。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "首版退出此字段。财报研究按各报告的原始披露另验，富途数字不能直接继承财报原件的资格。"
+    },
+    {
+      "id": "L3-a6f47080c52aa5",
+      "asset": "QQQM",
+      "field": "DFII10.value",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "pending",
+      "label": "仍需补证",
+      "reason": "最近五个美股交易日，次日北京时间09:00前的旧FRED均未交付财政部当时最新一期。旧包中的实际利率可复算。 12 月 7 日上午财政部最新一期为 12 月 4 日的 2.90%，旧 FRED 仍为 12 月 3 日的 2.95%。",
+      "condition": "只在有同一期、同口径、截止前收件证据时采用。实际利率在QQQM首版为选配，未达条件直接剔除，其余必需项齐备即可出分。 财政部新一期的首次工作日交付按北京时间 12 月 8 日 09:00 核对。"
+    },
+    {
+      "id": "L3-c742c6425216f1",
+      "asset": "QQQM",
+      "field": "DFII10.change1",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-87d7cc7ba1ccdb",
+      "asset": "QQQM",
+      "field": "DFII10.change20",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-36414462d1fdde",
+      "asset": "QQQM",
+      "field": "DFII10.change5",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及两个端点的观察日期及收益率变化。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-6a3593f2b8b205",
+      "asset": "QQQM",
+      "field": "DFII10.trend60",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "旧FRED窗口可回放。首版只选10年期实际利率原值，本字段还涉及60个观察位置的报价日历与空点。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "若重新选用，须逐端点核对来源、当时可见日期及同版窗口，另验该派生字段。"
+    },
+    {
+      "id": "L3-5e19610cdb7e59",
+      "asset": "QQQM",
+      "field": "BAMLH0A0HYM2.trend60",
+      "source_version": "investment-assistant-fred-capture-v1",
+      "use": "AI评分",
+      "disposition": "retire",
+      "label": "首版AI已排除",
+      "reason": "研究核对的155份跨月原件均缺10月31日应查月末点，尚无权威豁免依据。 12 月 4 日正式AI原包仍含该项，首版清单已排除。",
+      "condition": "首版退出60点走势，利差原值按其独立资格选用。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "asset": "563020",
+  "research_subject": "H30269",
+  "total_return_subject": "H20269",
+  "standard_id": "asset-score-evaluation-v1",
+  "market": "CN",
+  "currency": "CNY",
+  "index_launch": "2013-12-19",
+  "native_start": "2023-12-14",
+  "source_metric": "dyr.mcw",
+  "dividend_unit": "ratio",
+  "bond_subject": "CN10Y",
+  "bond_unit": "ratio",
+  "cash_subject": "cn_shibor_3m",
+  "cash_interpretation": "reference proxy, not a guaranteed investable return",
+  "price_semantics": "own canonical adjusted OHLC; index total return is a separate research subject",
+  "factors": [
+    "dividend_yield",
+    "dividend_spread",
+    "ma250_deviation"
+  ],
+  "valuation_percentile_years": 5,
+  "ma_sessions": 250,
+  "legacy_data_exception": false,
+  "historical_pit": "unverified",
+  "stages": [],
+  "search": {
+    "coefficient_levels": [
+      0.0,
+      0.5,
+      1.0
+    ],
+    "maximum_active_expressions": 3,
+    "maximum_configurations": 124,
+    "directions": {
+      "dividend_yield": [
+        "high"
+      ],
+      "dividend_spread": [
+        "high"
+      ],
+      "ma250_deviation": [
+        "high",
+        "low"
+      ]
+    }
+  },
+  "restart_requirements": [
+    "same-definition historical visibility evidence",
+    "complete canonical executable prices",
+    "CN10Y and cash availability-time evidence",
+    "freeze data-dependent period and stages before search"
+  ],
+  "bond_source": "lixinger macro/national-debt tcm_y10",
+  "factor_maps": {
+    "dividend_yield": "supplier dyr.y5.mcw.cvpos * 10; full five-year coverage required",
+    "dividend_spread": {
+      "center": 0.02,
+      "scale": 0.02,
+      "map": "5 + 5*tanh((DY-CN10Y-center)/scale)"
+    },
+    "ma250_deviation": {
+      "scale": 0.15,
+      "map": "5 + 5*tanh((adj_close/MA250-1)/scale); inverse=10-score"
+    }
+  }
+}

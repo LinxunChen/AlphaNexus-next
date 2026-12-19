@@ -1,0 +1,24 @@
+{
+  "catalog": "b0ed7f2d2b302efb4a40f6d04b4b2e92bdeacbd2d59ca9986707da37b074c0f0",
+  "methods": {
+    "159209": "0081dc462ac339829c435c274d412859cefa2cf5ab3a1ee2a9e0d85592c5d45b",
+    "159361": "81fca3358051abf78db380ad6de71e29f2287d872a2daf7661db94a535a3a054",
+    "518850": "91a05b11f5e8e7aa64c59959acbebe52dd47feee1f027f9fc6f22036bfc0b32c",
+    "563020": "d40bcd98fb33d956f40e1dd3193e3ea239772f2e98b22c4d395e4d94ee3de9db",
+    "BRK-B": "10b9f428edc14c76a1a0f5ae8037259628d1c12fcf9100f266119f2eeab437df",
+    "QQQM": "6b304a920e39c6b2b32b159edcdcf0e8d4cc7f18f49da18f9c83675b169e3c8d"
+  },
+  "resources": {
+    "159209.json": "0081dc462ac339829c435c274d412859cefa2cf5ab3a1ee2a9e0d85592c5d45b",
+    "159361.json": "81fca3358051abf78db380ad6de71e29f2287d872a2daf7661db94a535a3a054",
+    "518850.json": "91a05b11f5e8e7aa64c59959acbebe52dd47feee1f027f9fc6f22036bfc0b32c",
+    "563020.json": "d40bcd98fb33d956f40e1dd3193e3ea239772f2e98b22c4d395e4d94ee3de9db",
+    "BRK-B.json": "10b9f428edc14c76a1a0f5ae8037259628d1c12fcf9100f266119f2eeab437df",
+    "admission.json": "6b304a920e39c6b2b32b159edcdcf0e8d4cc7f18f49da18f9c83675b169e3c8d",
+    "calibration.json": "246f6c1230807d8f7dea88c31b5b3f0dfa7146c5f3aeddc7557b3f82d27b3daf",
+    "financial-history-manifest.json": "cc0da995a0390ce3b391e2d78e543e34d85071806e266dfff63217fb8784d124",
+    "financial-history.json": "61e3ddca25095479e03bf13d1831f25dfb568c90dd7e544607d561bd5d9ce41f",
+    "index-calendar.json": "31b4a0218a2999218ca1ca1ba7dd1f1484e28d52ffded99fc59e99e7bc4730d8"
+  },
+  "schema": 1
+}

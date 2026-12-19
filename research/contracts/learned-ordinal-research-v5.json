@@ -1,0 +1,16 @@
+{
+  "contract_id": "learned-ordinal-research-v5",
+  "inherits": "learned-ordinal-research-v4",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "target": "frozen_ordinal_score",
+  "training_requirement": "explicit_mature_case_estimator",
+  "fitting": "Unchanged complete mature-case linear fit only; unfinished outcomes never become training labels",
+  "partial_information": "Executed original monthly entries not yet exited, source covers query; close-based drawdown through query only",
+  "gap": "mean(max(observed_partial_drawdown - mature_model_drawdown_at_original_state,0)); total partial weight1, no independent-sample interpretation",
+  "stress": "min(1,mature_model_mean_drawdown_at_query+gap); separate from predicted_drawdown mean, not calibrated risk or guaranteed bound",
+  "composition": ["joint", "risk_only", "anchor"],
+  "identity": "training_case_ids remain complete mature cases; partial_case_ids separate, unique, disjoint, and exactly reconstructed",
+  "evaluation": "Unchanged shared v6 opportunity, support, phases, deletion, pairing and strategy rules",
+  "promotion": false
+}

@@ -1,0 +1,11 @@
+{
+  "contract_id": "mixed-fixed-numeric-research-v1",
+  "source_mode": "mixed_formula_research",
+  "purpose": "information_research",
+  "fixed_paths": "Every ordinal candidate binds canonical arithmetic, feature frame and availability evidence; no fabricated return fitting, baseline or J",
+  "numeric_paths": "Other declared candidates retain shared horizon-specific training-maturity and same-target baseline validation",
+  "requirements": ["At least one fixed and one numeric candidate", "per-candidate forecast contracts", "same price, entry, currency and evaluation dates", "separate units and diagnostics"],
+  "evaluation_fits": 0,
+  "promotion": false,
+  "historical_pit": "Not certified by this input contract"
+}

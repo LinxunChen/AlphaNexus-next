@@ -1,0 +1,110 @@
+{
+  "asset": "518850",
+  "field": "DFII10.value",
+  "use": "AI评分",
+  "source": "us-treasury",
+  "source_version": "daily-par-real-yield-10y-v1",
+  "valid_from": "2026-12-11T00:00:00+08:00",
+  "scope": "限相邻普通交易日和普通周末后的新一期财政部读数。境内长休、美国债市休市或提前收盘的相邻班次须另行核验。",
+  "clock": "按黄金实际冻结时点核对，最迟北京时间18:00；美国上一普通工作日正式发布、本地实收及存档均须在截止前。",
+  "baseline_dimensions": [
+    "逐一核对财政部十年期原值、同日期年度 CSV 与目标日。历史重叠的2,506期与 FRED 交叉核对。",
+    "四个普通交易日截止前正式发布并实收，含周一取上周五。分别复核当日黄金快照/收件记录。",
+    "按当时原件、发布时刻、取值版本与计算代码复算；错日、错来源、超时和特殊交易日按日拒用。"
+  ],
+  "sessions": {
+    "2026-12-07": {
+      "publication_id": 2189,
+      "observation": "2026-12-04",
+      "value": 2.9,
+      "official_published": "2026-12-04T20:46:57.759Z",
+      "collected": "2026-12-05T20:00:57.767173+00:00",
+      "persisted": "2026-12-05T20:00:57.767173+00:00",
+      "revision": "cbcd84b557bc3b0bd8f40e6518e24d3cc4285c84a87a20fc8c76039f8a6de182",
+      "current_original": "4ccfe76f092176c14670708c923a0ab568a1b781710b5ee83136862c1a085397",
+      "annual_original": "8238d314bd20d07e698abada3b5071276f72df82c7fbfb416fe5e11c93bef97d",
+      "payload_sha256": "7ee4d86ff7c000a1f34bbdd21ffedc7ae47526624ddca577750a98f4090d8464"
+    },
+    "2026-12-08": {
+      "publication_id": 2225,
+      "observation": "2026-12-07",
+      "value": 2.89,
+      "official_published": "2026-12-07T20:48:07.234Z",
+      "collected": "2026-12-07T21:00:58.692807+00:00",
+      "persisted": "2026-12-07T21:00:58.692807+00:00",
+      "revision": "c0c596ef63b6f5be31869f7170a0c64aaa1587e8102c7dd674c9caad2282f169",
+      "current_original": "4dde88b265003e80209d4ea6dfc3dfa103063a744b684aabf0f457d11d12b138",
+      "annual_original": "29dd222c6b17cac22e89c56cb607b4d5e2e1fbaa2a106471f4cf9fc06d4a714f",
+      "payload_sha256": "895197d87a46cb38f9d2f230700d529bc6f404db574ceeeb46010956ca8363b5"
+    },
+    "2026-12-09": {
+      "publication_id": 2272,
+      "observation": "2026-12-08",
+      "value": 2.88,
+      "official_published": "2026-12-08T20:48:16.814Z",
+      "collected": "2026-12-08T21:02:00.085410+00:00",
+      "persisted": "2026-12-08T21:02:00.085410+00:00",
+      "revision": "3f7b4e832fd8fdf59b9fe942537aa9fe31473ef26b10035f7ad6441320243503",
+      "current_original": "d64f1f5bd82b68dc0203be7527aee2f88df25265055370886bfe614d44c4cbcf",
+      "annual_original": "b3e7f9da04832e7350cc0eed075f906916a95e20cfa91f59ed71a40289bdada4",
+      "payload_sha256": "6a0c9553f0085e4fbee76f619a37625929e99f57bcd087856f3e1fcea4c8e9d1"
+    },
+    "2026-12-10": {
+      "publication_id": 2348,
+      "observation": "2026-12-09",
+      "value": 2.81,
+      "official_published": "2026-12-09T20:51:43.482Z",
+      "collected": "2026-12-10T01:48:51.899542+00:00",
+      "persisted": "2026-12-10T01:48:51.899542+00:00",
+      "revision": "8ce04b07efe4fe2b44c7e0cc898bb37e41443fc10e97d1102f9b144265648dc0",
+      "current_original": "87878dd3394bca0d28787931e668bf856b37eb0e165ba6db0fee7d6693124c81",
+      "annual_original": "b557e4e0e69a3bc80ed1cd1749c6ba85e7d7dc840aa1c0832db36b8a0eba7865",
+      "payload_sha256": "49eb8ce0d05da2312d93ef65b6ccc7fc661678d8131fedfca85d27138f688823"
+    }
+  },
+  "calendar": {
+    "source": "https://www.sifma.org/resources/general/holiday-schedule",
+    "html_sha256": "b82b239bca2ae1a06cf845736af03d785198b1bfd667a70d0180b2ea7f789fbc",
+    "first": "2026-01-01",
+    "last": "2027-12-31",
+    "closed": [
+      "2026-01-01",
+      "2026-01-19",
+      "2026-02-16",
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-09-07",
+      "2026-10-12",
+      "2026-11-11",
+      "2026-11-26",
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-18",
+      "2027-02-15",
+      "2027-03-26",
+      "2027-05-31",
+      "2027-06-18",
+      "2027-07-05",
+      "2027-09-06",
+      "2027-10-11",
+      "2027-11-11",
+      "2027-11-25",
+      "2027-12-24"
+    ],
+    "early": [
+      "2026-04-03",
+      "2026-05-22",
+      "2026-07-02",
+      "2026-11-27",
+      "2026-12-24",
+      "2026-12-31",
+      "2027-03-25",
+      "2027-05-28",
+      "2027-07-02",
+      "2027-11-26",
+      "2027-12-23",
+      "2027-12-31"
+    ]
+  }
+}

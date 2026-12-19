@@ -1,0 +1,73 @@
+{
+  "asset": "BRK-B",
+  "use": "AI评分",
+  "source": "futu",
+  "source_version": "quote-valuation-pb-year10-v1",
+  "fields": [
+    "brkb_pb.value",
+    "brkb_pb.display_p5",
+    "brkb_pb.display_p10"
+  ],
+  "prior_release": "2026-12-08.gold-ice-ai-retired",
+  "effective_from": "2026-12-10T05:00:00+08:00",
+  "status": "controlled_replay",
+  "previous_evidence": [
+    {
+      "path": "brk-pb-pair-evidence-20261206.json",
+      "sha256": "1666e5bb1b7fc3ebd82b791d6dfd8a3d92652c5ff0f8854e656cee5fcaaf7946"
+    },
+    {
+      "path": "brk-ten-year-evidence-20261206.json",
+      "sha256": "a533b3d7deec3acd5f979e157935e0e92b03eb2c865cf5e47691ceb761440f2b"
+    }
+  ],
+  "session": "2026-12-08",
+  "as_of": "2026-12-09T08:34:40.268126+08:00",
+  "futu_publication_id": 2283,
+  "tiingo_publication_id": 2273,
+  "futu_payload_sha256": "36991ffaecfd9ce8fe09a5ea823e42e2d28774d92af7ee646dc8ad2bd2d15c19",
+  "futu_revision": "5e82658d35048d221a459cf965b37b87c9b2fbd8df041c2161928054d3cdafc1",
+  "pb": 1.611,
+  "method": "brk-close-v2",
+  "price": {
+    "source": "tiingo",
+    "revision": "23d62425015990a3c97aad55be9ba5678439b0a4b25f20e5a5797c129a2e1c6a",
+    "session": "2026-12-08",
+    "close": 577.37,
+    "published_at": "2026-12-08T22:31:17.029794+00:00",
+    "received_at": "2026-12-08T22:30:08.383201+00:00",
+    "raw_sha256": "b37c23b33cc41149f19f620ff2b53f1f6cbe367771c53652383e9271c8b48edb",
+    "identity_sha256": "ec37036c2797cfbd8ae6b5bee22307cdae40f9ba86c3a5879a934d98c81e3e86"
+  },
+  "futu_snapshot_ny": "2026-12-08 15:59:59",
+  "futu_valuation_updated_at": "2026-12-09T00:17:37+00:00",
+  "futu_received_at": "2026-12-09T00:17:37.937246+00:00",
+  "futu_valuation_sha256": "934f418bfb440707b3849170168d40fc66803e9653be67680f298d2eb6097dfd",
+  "five_year": {
+    "value": 83.74501992031873,
+    "samples": 1255,
+    "start": "2021-12-08",
+    "end": "2026-12-08"
+  },
+  "ten_year": {
+    "value": 90.6847133,
+    "samples": 2512,
+    "start": "2016-12-09",
+    "end": "2026-12-08"
+  },
+  "checks": {
+    "original": {
+      "value": "pass",
+      "provider_percentile:10": "pass"
+    },
+    "synthetic_quote_577_38": {
+      "value": "action",
+      "provider_percentile:10": "action"
+    },
+    "synthetic_reported_rank_75": {
+      "value": "pass",
+      "provider_percentile:10": "action"
+    }
+  },
+  "boundary": "12 月 8 日为隔离回放。该日原始 AI评分未采用十年分位。"
+}

@@ -1,0 +1,14 @@
+{
+  "standard_id": "research-observation-stage-v1",
+  "stage": "research_observation_unqualified",
+  "approved_on": "2026-10-28",
+  "purpose": "Collect actual forward scores and simulated execution for a frozen research candidate without granting ordinary-score qualification",
+  "score_qualification": "not_granted",
+  "formal_promotion": false,
+  "requires": ["explicit scoped user authorization", "preserved common failed or insufficient prerequisite", "frozen candidate and exact reproduction", "current source and temporal admission", "four strategy controls", "isolated continuation", "eight engineering gates", "independent versioned database", "same stage in API Web Push"],
+  "integrity_standard": "research-observation-integrity-v1",
+  "prohibits": ["claiming quality-v5 passed", "proxy relabelled native", "threshold relaxation", "filling missing scores or prices", "backfilling original observations or actual simulated trades", "automatic promotion or retuning", "test or historical Push"],
+  "formal_release": "Unchanged score-iteration-v1 and score-release-preflight-v1 must independently pass; research observation grants no inherited qualification",
+  "notification": "Existing market digest, cadence quotas and deduplication; initial observation is not an extra message",
+  "exit": "Explicit versioned release or rollback; no automatic policy change"
+}

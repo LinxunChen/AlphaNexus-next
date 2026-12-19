@@ -1,0 +1,46 @@
+{
+  "catalog_version": "2026-12-08.gold-ice-ai-retired",
+  "effective_from": "2026-12-08T14:12:00+08:00",
+  "asset": "518850",
+  "use": "AI评分",
+  "source": "yahoo-chart",
+  "source_version": "chart-v8;ICE-DXY-close-v1",
+  "prior_release": "2026-12-08.gold-ai-ecb",
+  "retired_fields": [
+    {
+      "field": "DX-Y.NYB.value",
+      "qualification_id": "9f9ffd82b807e17a2b",
+      "record_id": "L2-9ffb7ea111d59e",
+      "valid_until": "2026-12-08T14:12:00+08:00"
+    },
+    {
+      "field": "DX-Y.NYB.change1",
+      "qualification_id": "425833cbbaca3f4b46",
+      "record_id": "L2-e2a3a44d6ac0c9",
+      "valid_until": "2026-12-08T14:12:00+08:00"
+    }
+  ],
+  "remaining_use": "在黄金仪表盘与行情解说中展示最近可确认的 ICE 纽约收盘和日期。",
+  "reason": "北京时间 18:00 逐日重放，38 个应查日中有 31 天取得应到的最近纽约收盘。按 L2 原件和窗口核验，点位通过 27 天，单日点差通过 26 天。",
+  "review": {
+    "path": "data/local-artifacts/dollar-substitution-audit/ice-l2-admission-recheck-20261208.json",
+    "sha256": "28dc03b2b3b198943fe66582d300d7d092e1c59aa03d44ae376c06c58bc8747d",
+    "start": "2026-10-15",
+    "end": "2026-12-07",
+    "cutoff": "18:00 Asia/Shanghai",
+    "days": 38,
+    "latest_close": 31,
+    "per_field": {
+      "DX-Y.NYB.value": {
+        "insufficient": 5,
+        "failed": 6,
+        "passed": 27
+      },
+      "DX-Y.NYB.change1": {
+        "insufficient": 6,
+        "failed": 6,
+        "passed": 26
+      }
+    }
+  }
+}

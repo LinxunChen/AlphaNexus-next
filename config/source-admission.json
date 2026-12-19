@@ -1,0 +1,1883 @@
+{
+  "bindings": {
+    "cash/DFF": {
+      "expected": {
+        "object": "DFF",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee",
+        "tracking_sources.py:TrackingInputs.fetch": "f887c0b5c3aba4727361b82573e57fa72798ec3b0986860c3d68b9a084ec5008"
+      },
+      "semantic_id": "DFF;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "dashboard/932315_dy": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "dyr.mcw",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "subject": "932315",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "932315_dy;cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/932315_pb": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "pb.mcw",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "subject": "932315",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "932315_pb;cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/BAMLH0A0HYM2": {
+      "expected": {
+        "calendar": "US_FED",
+        "kind": "series",
+        "market": "US",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "subject": "BAMLH0A0HYM2",
+        "unit": "percent"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "BAMLH0A0HYM2;investment-assistant-fred-capture-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/CFETS_USDCNY_1630": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "cfets",
+        "source_url": "https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/fx/rfx-Dollar-close-rate.json",
+        "source_version": "cfets-usdcny-1630-v1",
+        "subject": "USD/CNY",
+        "unit": "CNY/USD"
+      },
+      "implementation": {
+        "cfets_usdcny.py:_unique": "54aded11f1b14044322fa29fdbfd39954381dff8ca9f9e0fbe6aeaa73ee88083",
+        "cfets_usdcny.py:capture": "3dd36240bf773630e38ee69061da5eca302738ea5b0b044def375b2f7c20ef1b",
+        "cfets_usdcny.py:closing_at": "4b73b5a210451771b98ff886100ae24ca06a07b75691c3257913a9ad3b71e5e6",
+        "cfets_usdcny.py:enabled": "dbd60ecefd0fa690bd9985b8b99e78713a9ac4e19c05f62fb892e6a844eb87e2",
+        "cfets_usdcny.py:original_row": "62893820980e78f29f85fafdda9f7ee052c42fe5020f60bcea6a6664c2dcdddc",
+        "cfets_usdcny.py:refresh_ready": "f5a3a8a3445b7d10c7ea390a24e48244b7d22e0315489dae67a760c7e3f7894a",
+        "cfets_usdcny.py:retain": "c50897c12f05634cc532dbbf90419021ca643f93579a74e08110103ebf347cc0",
+        "cfets_usdcny.py:target_session": "1ff8fc6efcd505f6e4dfff1b013481ad178038b7b77c969864bf37ff82d4d0ee",
+        "cfets_usdcny.py:verify": "2ab0e9817624088e972de63cc198faa9aa2e43c2975212f2a7bbb64bab9169d6",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:_http_bytes": "f934ac34d5b4d5d502a285b67a61bf46569fe3e95f51c477b52e620cfd7f252b"
+      },
+      "semantic_id": "USD/CNY;cfets-usdcny-1630-v1",
+      "status": "shadow"
+    },
+    "dashboard/DEXCHUS": {
+      "expected": {
+        "calendar": "US_FED",
+        "kind": "series",
+        "market": "US",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "subject": "DEXCHUS",
+        "unit": "CNY/USD"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "DEXCHUS;investment-assistant-fred-capture-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/DFII10": {
+      "expected": {
+        "calendar": "US_FED",
+        "kind": "series",
+        "market": "US",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "subject": "DFII10",
+        "unit": "percent"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "DFII10;investment-assistant-fred-capture-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/DX-Y.NYB": {
+      "expected": {
+        "calendar": "ICE_DXY_WEEKDAYS",
+        "kind": "series",
+        "market": "US",
+        "source": "yahoo-chart",
+        "source_version": "chart-v8;ICE-DXY-close-v1",
+        "subject": "DX-Y.NYB",
+        "unit": "points"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._dollar": "a08686fa57b588439d42d137d818e55e1c91e3e33ae1b561697f0ee21d84b6e4",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:_DollarRedirects": "c373f8cbacd334615616119c55c32a59c5d5d67507bf88e9682d4a65f7c4ff7c",
+        "source_calendars.py:completed_rows": "cc7e23b3692a698b11869853d376b41e6f81ccbf015fedc5e40dfbe012f78691",
+        "source_calendars.py:dxy_bar_complete": "9df1dd5cc77e8b7068a3865ca321dc46d77438cccc4073a7f73256f32266910b",
+        "source_calendars.py:dxy_close_at": "91554aa7b1d3b1c9c331db5d583c113bc13e43d5c9b0cf0cfc09ffad03631ae1",
+        "source_calendars.py:dxy_expected_day": "c15491f32d34f194a2a1ad68561c366c3432dc56b1be898ff1f562dcfa91966b",
+        "source_calendars.py:dxy_probe_at": "bc4dfc18981a861bf995b6a50003c1f184dfe8e0bda98e3fd4d9ab72f7bdb4d7",
+        "source_calendars.py:dxy_verified_close": "fb9978949eceaedc9da900faf6d31b0d417940566e4d3129b1e443601c681f38",
+        "source_calendars.py:source_target": "a1b73b6901d0c31642cfe7713ae3cb39c8947748612bc8826a073fb0c3312058",
+        "yahoo_cooldown.py:YahooAttempt": "7148a2a6c723a2afd782b8fa2b5c2ccd3a47ebf3a9d60144642f514cf8804050",
+        "yahoo_cooldown.py:YahooCooldown": "fb2464ee28a15c2494d93c2a7940c07c0c099a3a8cdce65119187b00b4c32158",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:confirm_history": "fabecf2f7a80b6fa9756bf365c8372b25103257bebd525da961629224f971bcf",
+        "yahoo_cooldown.py:is_rate_limit": "15df894431bdbcd150675e93dd8f85a8a4ba83c921b81ebad118bbed9e5ff926",
+        "yahoo_cooldown.py:limit_evidence": "604a99ed55ea84559bffe5f5054ee4fbd455958ab29fd19c4a1daf2852de8d40",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_cooldown.py:state_directory": "b97bfb6334fb9bf1a8e9d08a03f0bb17aa85323f81332b3df03b141f7d50d97b"
+      },
+      "semantic_id": "DX-Y.NYB;chart-v8;ICE-DXY-close-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/T10YIE": {
+      "expected": {
+        "calendar": "US_FED",
+        "kind": "series",
+        "market": "US",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "subject": "T10YIE",
+        "unit": "percent"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "T10YIE;investment-assistant-fred-capture-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/TIINGO_USDCNY_DAILY": {
+      "expected": {
+        "calendar": "TIINGO_FX_DAILY",
+        "kind": "series",
+        "market": "US",
+        "source": "tiingo-fx",
+        "source_url": "https://api.tiingo.com/tiingo/fx/usdcny/prices",
+        "source_version": "tiingo-fx-usdcny-daily-v1",
+        "subject": "USDCNY",
+        "unit": "CNY/USD"
+      },
+      "implementation": {
+        "tiingo_fx.py:_rows": "8bbf5a76234b0958adf25ee4f5c80778ae2cb2ea67dc9592f88f1e5452c54f6d",
+        "tiingo_fx.py:_unique": "c4cd2096367e31309b9ed019a0f03fcc089c7366e2d398a1cfd994093eeb9ed3",
+        "tiingo_fx.py:capture": "0e9c6639cab75e32e3abb37a6888eb98323766818bb8e735ff687d5beb3abd7e",
+        "tiingo_fx.py:first_check": "dd40089795dd5f201ae239733861346dda9209a8bd14244fcea903a15a7fdf93",
+        "tiingo_fx.py:quote_days": "0151b913b35d2904a211cd4add1b34876fe95d859b15072b33c01dbf989cec54",
+        "tiingo_fx.py:read_daily": "ecad4465768128f349cd8d1addf1fc58ef3a5b4d985b2d63139cc467dab88141",
+        "tiingo_fx.py:request_window": "5d2a402ce07b3653628be61c373153c3a250fc452a6c69556718db993297d4ad",
+        "tiingo_fx.py:target_day": "344d20024f950f0716957b337c460b79c9df6711becb5d48f77afe5bf8d8a440",
+        "tiingo_fx.py:verify": "fa0a3fd941751fb8914c3e8cb9a6f9102de6e0fc14e73dd8825c9f3429636171",
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f"
+      },
+      "semantic_id": "USD/CNY;tiingo-fx-usdcny-daily-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/VXNCLS": {
+      "expected": {
+        "calendar": "US",
+        "kind": "series",
+        "market": "US",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "subject": "VXNCLS",
+        "unit": "points"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._vxn": "0d3e3ceed6a19acc99f1964c3b6ff6df44d36e91dd8d654278a826da4480c72d",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_calendars.py:fred_row_dates": "335a2abac55f19c4778ecc460a912a92f4b5dfa7d7ab38149192da78b019b317",
+        "source_calendars.py:vxn_capture_grid": "21a03591541f696ddfe1a7fc7701dd8811f1c57766afde45a3c1c0f249119061",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:canonical_json": "11989a840f557af3d66bb3e5c8b029a4f40e2566d1e26ffb7d655edc4aae1bd5",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "VXNCLS;investment-assistant-fred-capture-v1",
+      "status": "existing_primary"
+    },
+    "dashboard/a500_pb": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "pb.mcw",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "subject": "000510",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "a500_pb;cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/a500_pe": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "pe_ttm.mcw",
+        "source_version": "cn/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "subject": "000510",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "a500_pe;cn/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/brkb_pb": {
+      "expected": {
+        "calendar": "US",
+        "kind": "series",
+        "market": "US",
+        "source": "futu",
+        "source_metric": "PB",
+        "source_version": "quote-valuation-pb-year10-v1",
+        "subject": "BRK-B",
+        "transport": "opend",
+        "unit": "times"
+      },
+      "implementation": {
+        "__main__.py:dashboard_sources": "f9af86c3a7e6910d15f999b1a2fdb330bf1c00b0d7cafeb0db3cd8099bc3e161",
+        "futu_opend.py:FutuOpenDValuation.fetch": "a9c24a2d2c6454f147a0b9d34354a6e84f4b233fb576b32680bf7dc08d785183",
+        "futu_opend.py:_collect": "2dd7e149ae4ee6fbf717f3765bb6ca898453902fe88da795b376062b0ea4bf95",
+        "futu_opend.py:_failure": "8faec87a001adc762717d5bb19a92625c80b55e1a54eb2b771db2d8bed208d97",
+        "futu_opend.py:_normalize": "507fdd5cd49ab2efe50ad7ec88c7f23f79ed3a28912e36ad67e7d126e166b7d6",
+        "futu_opend.py:_reader_main": "053d7ab38bcf80d195b36daa0e8e3b7fbc3943d077a36cb709dc268a07e8e5dc",
+        "futu_opend.py:_reason": "be185eb09fa96d6f2d17eeec64e2fad92df65632dd9838ba45211e59fd77719f",
+        "futu_opend.py:_run_reader": "c87e6594d4070a0f1553b948724044dbe9522ab734b0b18f6ab450af1ff9759d",
+        "futu_pb.py:_data": "6e433b6f15b84b7deee698d9d76ed2ac740f186bee70b1deac97a1b2731c4c37",
+        "futu_pb.py:_positive": "dc01c663248214f08ece21d784d8238897b5b3f79f42b7ba0d9da46f2583298f",
+        "futu_pb.py:_timestamp": "59f01ab3716f0e72be88fe9dfa54b43bcc52523412779f7e7ce83c348d4c3109",
+        "futu_pb.py:parse_pb": "53c64330f3d105aa8eba0732aa19cf18d678b4260020f048da829d09acdb4701"
+      },
+      "semantic_id": "BRK-B;Futu-vendor-PB-YEAR10",
+      "status": "existing_primary"
+    },
+    "dashboard/h30269_dy": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "dyr.mcw",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "subject": "H30269",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "h30269_dy;cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/h30269_pb": {
+      "expected": {
+        "calendar": "CN",
+        "kind": "series",
+        "market": "CN",
+        "source": "lixinger",
+        "source_metric": "pb.mcw",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "subject": "H30269",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8"
+      },
+      "semantic_id": "h30269_pb;cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/ndx_pb": {
+      "expected": {
+        "calendar": "US",
+        "kind": "series",
+        "market": "US",
+        "source": "lixinger",
+        "source_metric": "pb.mcw",
+        "source_version": "us/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "subject": ".NDX",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:_http_bytes": "17b59c291b2510d29a634162a97e6c97ea5c0e4b6821fadfb83d042ca5849b5c",
+        "dashboard_sources.py:_lixinger_access_failure": "2401c99c748dbdf129021bf42edaa47d356ecf3629151a1270410f8fd6630bd2"
+      },
+      "semantic_id": "ndx_pb;us/index/fundamental;pb.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/ndx_pe": {
+      "expected": {
+        "calendar": "US",
+        "kind": "series",
+        "market": "US",
+        "source": "lixinger",
+        "source_metric": "pe_ttm.mcw",
+        "source_version": "us/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "subject": ".NDX",
+        "unit": "times"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._index": "1397c97856717c4eab46d51110c8d8884e9b49397a34034c84f5eca9276e7364",
+        "dashboard_sources.py:DashboardSources._index_percentiles": "4a6d9498e962052e04308cf7f6b1467c675f5cdbf9280f456676937cf1e7533c",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:_http_bytes": "17b59c291b2510d29a634162a97e6c97ea5c0e4b6821fadfb83d042ca5849b5c",
+        "dashboard_sources.py:_lixinger_access_failure": "2401c99c748dbdf129021bf42edaa47d356ecf3629151a1270410f8fd6630bd2"
+      },
+      "semantic_id": "ndx_pe;us/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+      "status": "existing_primary"
+    },
+    "dashboard/price:159209": {
+      "expected": {
+        "calendar": "CN",
+        "currency": "CNY",
+        "kind": "price",
+        "market": "CN",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "subject": "159209",
+        "symbol": "159209",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_display_history.py:_combine": "be39c09ce8829339b1adea61c6f058f10716042ca2aa221315ca4f6689bd02ff",
+        "cn_display_history.py:_values": "022a6c28dbb7991c171be728c87860900977be7d9d0df84d0cd305fb0384709b",
+        "cn_display_history.py:fetch": "dd8faea822dc8af8d976ad7ba1c35a4d98c2bf7ca7bc7986ee33dc29e73c1ad5",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_prices.py:_positive": "0825418709aadef7096995a1404c0c12e0108b1e21ed5c51946f403b6ed7b759",
+        "cn_prices.py:_records": "72bea81d0b419092a3639de5a63be89e811e8c2e76b5e3beae4abe4038722f06",
+        "cn_prices.py:fetch_cn_prices": "e956d8f796576794bd3050fa572d2431d79b3e5d3bb07d9fa38d3a889d600a48",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._prices": "b23896be27732fb392ff7fd70d21eae2fc05dc95c7f6cd96ee63a38e1ec783cf",
+        "dashboard_sources.py:DashboardSources._tushare": "8d45cb0f68d998110d6ec2a07afe2f61c4c3c7a70e4148beae69229348c9e137",
+        "dashboard_sources.py:DashboardSources.for_scheduled_cn_funds": "ddcc9f0e8ee3793de6cd92c4f446064f4a3d7ca184a2e850cd1371d406626a13"
+      },
+      "semantic_id": "price:159209;fund_daily+fund_adj;target-normalized-qfq;v1",
+      "status": "existing_primary"
+    },
+    "dashboard/price:159361": {
+      "expected": {
+        "calendar": "CN",
+        "currency": "CNY",
+        "kind": "price",
+        "market": "CN",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "subject": "159361",
+        "symbol": "159361",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_display_history.py:_combine": "be39c09ce8829339b1adea61c6f058f10716042ca2aa221315ca4f6689bd02ff",
+        "cn_display_history.py:_values": "022a6c28dbb7991c171be728c87860900977be7d9d0df84d0cd305fb0384709b",
+        "cn_display_history.py:fetch": "dd8faea822dc8af8d976ad7ba1c35a4d98c2bf7ca7bc7986ee33dc29e73c1ad5",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_prices.py:_positive": "0825418709aadef7096995a1404c0c12e0108b1e21ed5c51946f403b6ed7b759",
+        "cn_prices.py:_records": "72bea81d0b419092a3639de5a63be89e811e8c2e76b5e3beae4abe4038722f06",
+        "cn_prices.py:fetch_cn_prices": "e956d8f796576794bd3050fa572d2431d79b3e5d3bb07d9fa38d3a889d600a48",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._prices": "b23896be27732fb392ff7fd70d21eae2fc05dc95c7f6cd96ee63a38e1ec783cf",
+        "dashboard_sources.py:DashboardSources._tushare": "8d45cb0f68d998110d6ec2a07afe2f61c4c3c7a70e4148beae69229348c9e137",
+        "dashboard_sources.py:DashboardSources.for_scheduled_cn_funds": "ddcc9f0e8ee3793de6cd92c4f446064f4a3d7ca184a2e850cd1371d406626a13"
+      },
+      "semantic_id": "price:159361;fund_daily+fund_adj;target-normalized-qfq;v1",
+      "status": "existing_primary"
+    },
+    "dashboard/price:518850": {
+      "expected": {
+        "calendar": "CN",
+        "currency": "CNY",
+        "kind": "price",
+        "market": "CN",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "subject": "518850",
+        "symbol": "518850",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_display_history.py:_combine": "be39c09ce8829339b1adea61c6f058f10716042ca2aa221315ca4f6689bd02ff",
+        "cn_display_history.py:_values": "022a6c28dbb7991c171be728c87860900977be7d9d0df84d0cd305fb0384709b",
+        "cn_display_history.py:fetch": "dd8faea822dc8af8d976ad7ba1c35a4d98c2bf7ca7bc7986ee33dc29e73c1ad5",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_prices.py:_positive": "0825418709aadef7096995a1404c0c12e0108b1e21ed5c51946f403b6ed7b759",
+        "cn_prices.py:_records": "72bea81d0b419092a3639de5a63be89e811e8c2e76b5e3beae4abe4038722f06",
+        "cn_prices.py:fetch_cn_prices": "e956d8f796576794bd3050fa572d2431d79b3e5d3bb07d9fa38d3a889d600a48",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._prices": "b23896be27732fb392ff7fd70d21eae2fc05dc95c7f6cd96ee63a38e1ec783cf",
+        "dashboard_sources.py:DashboardSources._tushare": "8d45cb0f68d998110d6ec2a07afe2f61c4c3c7a70e4148beae69229348c9e137",
+        "dashboard_sources.py:DashboardSources.for_scheduled_cn_funds": "ddcc9f0e8ee3793de6cd92c4f446064f4a3d7ca184a2e850cd1371d406626a13"
+      },
+      "semantic_id": "price:518850;fund_daily+fund_adj;target-normalized-qfq;v1",
+      "status": "existing_primary"
+    },
+    "dashboard/price:563020": {
+      "expected": {
+        "calendar": "CN",
+        "currency": "CNY",
+        "kind": "price",
+        "market": "CN",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "subject": "563020",
+        "symbol": "563020",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_display_history.py:_combine": "be39c09ce8829339b1adea61c6f058f10716042ca2aa221315ca4f6689bd02ff",
+        "cn_display_history.py:_values": "022a6c28dbb7991c171be728c87860900977be7d9d0df84d0cd305fb0384709b",
+        "cn_display_history.py:fetch": "dd8faea822dc8af8d976ad7ba1c35a4d98c2bf7ca7bc7986ee33dc29e73c1ad5",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_prices.py:_positive": "0825418709aadef7096995a1404c0c12e0108b1e21ed5c51946f403b6ed7b759",
+        "cn_prices.py:_records": "72bea81d0b419092a3639de5a63be89e811e8c2e76b5e3beae4abe4038722f06",
+        "cn_prices.py:fetch_cn_prices": "e956d8f796576794bd3050fa572d2431d79b3e5d3bb07d9fa38d3a889d600a48",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._prices": "b23896be27732fb392ff7fd70d21eae2fc05dc95c7f6cd96ee63a38e1ec783cf",
+        "dashboard_sources.py:DashboardSources._tushare": "8d45cb0f68d998110d6ec2a07afe2f61c4c3c7a70e4148beae69229348c9e137",
+        "dashboard_sources.py:DashboardSources.for_scheduled_cn_funds": "ddcc9f0e8ee3793de6cd92c4f446064f4a3d7ca184a2e850cd1371d406626a13"
+      },
+      "semantic_id": "price:563020;fund_daily+fund_adj;target-normalized-qfq;v1",
+      "status": "existing_primary"
+    },
+    "dashboard/price:BRK-B": {
+      "expected": {
+        "calendar": "US",
+        "currency": "USD",
+        "kind": "price",
+        "market": "US",
+        "source": "yfinance",
+        "source_version": "yfinance-0.2.66;auto_adjust=false;repair=false",
+        "subject": "BRK-B",
+        "symbol": "BRK-B",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._prices": "b23896be27732fb392ff7fd70d21eae2fc05dc95c7f6cd96ee63a38e1ec783cf",
+        "dashboard_sources.py:DashboardSources._yahoo": "3786ee3a95c6c89c24ce92604027e49ff0b6fee49cd1a57a0df591cee7cf4e5f",
+        "dashboard_sources.py:DashboardSources.confirm_retained_price": "25b77b404a2c9e48f19c09bd6178a50e31ba24d62f5739e846c34abc5b479998",
+        "dashboard_sources.py:DashboardSources.for_retained_price": "62c11b3208cea0aa6e9920280f32f20f3871d01c6645fbf64c6d2e0a9d1cd1ba",
+        "yahoo_cooldown.py:YahooAttempt": "7148a2a6c723a2afd782b8fa2b5c2ccd3a47ebf3a9d60144642f514cf8804050",
+        "yahoo_cooldown.py:YahooCooldown": "fb2464ee28a15c2494d93c2a7940c07c0c099a3a8cdce65119187b00b4c32158",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:confirm_history": "fabecf2f7a80b6fa9756bf365c8372b25103257bebd525da961629224f971bcf",
+        "yahoo_cooldown.py:is_rate_limit": "15df894431bdbcd150675e93dd8f85a8a4ba83c921b81ebad118bbed9e5ff926",
+        "yahoo_cooldown.py:limit_evidence": "604a99ed55ea84559bffe5f5054ee4fbd455958ab29fd19c4a1daf2852de8d40",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_cooldown.py:state_directory": "b97bfb6334fb9bf1a8e9d08a03f0bb17aa85323f81332b3df03b141f7d50d97b",
+        "yahoo_evidence.py:ChartSession": "4ec7f5115d6920f23d01e38cb5901a990f5cdeef0543cc1dcb3b5e104705ecee",
+        "yahoo_history.py:DailyHistory": "ae6379b9064003d347b8ccbde11bcde92e0a0f36c10f9e9b85f1e743a0a027e0",
+        "yahoo_history.py:end_exclusive": "54322b75d7bfcaf60963df17740bf4551a36824f658da07d00bf3f2d1ee44dc5",
+        "yahoo_history.py:replay_daily_chart": "c199be3ed4104f6134740fc3712b723f977d22f80ce07ffd4e9549a7204e15c7",
+        "yahoo_history.py:require_raw_adjustments": "588808aebdb6a5a7f5529de3d57daf3ced675a078886ed6cb45b51083c1e2aca",
+        "yahoo_history.py:validate_us_listing": "4d6b2e5f6da49ce6b99ef8287a27864e2bd9116857bf58d2f90eb6d3126359ac"
+      },
+      "semantic_id": "price:BRK-B;yfinance-0.2.66;auto_adjust=false;repair=false",
+      "status": "existing_primary"
+    },
+    "dashboard/price:BRK-B/tiingo": {
+      "expected": {
+        "calendar": "US",
+        "currency": "USD",
+        "kind": "price",
+        "market": "US",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "subject": "BRK-B",
+        "symbol": "BRK-B",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:TiingoPrices": "a62c01b86b736a0c97d2c1533a1645c476a5ad33cb34eb4322fc986aed824f37",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f",
+        "tiingo_prices.py:identity": "1be0798811645e1746d963b0bebef49876cfd9296b30a35652fa3dc594b3e71c",
+        "tiingo_prices.py:normalize": "d5c5cf71d5521da9efee554267a8eed7d623c98d587cf8be169245282891ba58",
+        "tiingo_prices.py:raw_response": "acf53a9358a12a188964949c6fea9e3f356b07e74fa8aed474b2df8515b2ca0a",
+        "tiingo_prices.py:rejected_receipt": "f4380f2da5c5878dd71510a00aec20685734858589f5ea1514693580b7d47211",
+        "tiingo_prices.py:request": "6b8c86da539543c374ebc810b8a9ab3ae8576a3ea41ce13cf2b67a582f7c0f5b",
+        "tiingo_prices.py:verify": "3777526a45ba531235add3bda51100202620908dcc8ce74889a734107ef38e6f",
+        "tiingo_sources.py:TiingoDashboard._prices": "fba08db006de39be86b0b24584f4c237290305cc33acf130eeae00fb8db1d7d9",
+        "tiingo_sources.py:TiingoDashboard.for_confirmed_close": "404836964d21276872ac3cd3c546cd7e56567f093317011c6f88f114e4e19ab2"
+      },
+      "semantic_id": "dashboard/price:BRK-B;tiingo-native-eod-v1",
+      "status": "existing_primary"
+    },
+    "model-price/159209": {
+      "expected": {
+        "market": "CN",
+        "source": "tushare_cn_fund_market",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;shares;v1",
+        "symbol": "159209"
+      },
+      "implementation": {
+        "cn_fund_history.py:_Replay": "b2076643f2293897c4c8fb22073add4e61049119710364a034be5390939d0828",
+        "cn_fund_history.py:_bars": "a52d01562a3a63e2eb708b846aedf32bb3ad49e51d1804fdee95815dd80f3c6b",
+        "cn_fund_history.py:_daily_revision": "72b67ca6a27df91c3347e4f406ce1297b8b07f732e0f070b648252625300164c",
+        "cn_fund_history.py:_grid": "a378d0423c10d0bfb8a12873dda7e381eb1467c3e7e609b533d862657491d637",
+        "cn_fund_history.py:_open_precision": "c28f4e3e144ee2755dbb8f31d4259107db6326062c298577f750fca38b615b15",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:_retain_wait": "03f32b709668e559764013bee01ff329467917543b65e48e6ffd6424526307cc",
+        "cn_fund_history.py:_revision_receipt": "e4b48fb44a91731afab5eae19b31b745173043a340854a180bae5b42b77e51cd",
+        "cn_fund_history.py:_validate_overlap": "4a85f9fcda174021d135ad155abf78751ce430b0d6ea7294649b2388a49e32bf",
+        "cn_fund_history.py:_volume_only": "a8c6dea43df4bb030a93fc0de08c1ec2aad52a0aae0ee7aefe172c6d71f3df3a",
+        "cn_fund_history.py:fund_request": "6f7d1f0d1063aa31035ecc1040b35a7dccc0ab040dd768a99ddee0ae10c77977",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_fund_history.py:prices": "f8bfe9468fd95d16a18c721714c244082b34f19ad7abc1f7ac41f36641bb7c20",
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "static_data_sources.py:ResearchSources._tushare_once": "3b5d6011931e2f2234cb32c3ac1b97fd17f51674e7777d5507e4535fd7fc55d7",
+        "static_data_sources.py:ResearchSources.prices": "9f0312d6dbbcc075c3a66c3d4941289957befc899b04a133dc38e9d28d27c11f",
+        "static_data_sources.py:TushareRejection": "05948a8e238f8bf12cddd5150054ac36c753eb229cb1d0941d64df54fa2f3bc4",
+        "x0599_sources.py:X0599Inputs.fund_prices": "52d3f909172d036ce17e18fc8a55fbfb1991115d354add8dd027baa9e82f1683",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:_TushareCN._tushare": "100f73ce55399d2b0c94c723fe8c89f98bd0a41a38bc245a1eb4a12e161540ec",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159209;own-target-normalized-qfq-raw-close-v1",
+      "status": "existing_primary"
+    },
+    "model-price/159361": {
+      "expected": {
+        "market": "CN",
+        "source": "tushare_cn_fund_market",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;shares;v1",
+        "symbol": "159361"
+      },
+      "implementation": {
+        "a500_pb_cycle_sources.py:A500PBInputs.__init__": "0e04258182c19c5625009b97e2fbf1350cbc8a1da3ebcfb0ff2f7a8833a927b4",
+        "a500_pb_cycle_sources.py:A500PBInputs.fetch": "0a2cfb0b65b50ed5e46f087036642a50a3a866b44d737957306233017f3ea671",
+        "a500_sources.py:A500Inputs.fetch": "1b6b90c7fb007495b6060d5bc1f69418f202f774ea8e5e4c4665791f38a0ccfb",
+        "cn_fund_history.py:_Replay": "b2076643f2293897c4c8fb22073add4e61049119710364a034be5390939d0828",
+        "cn_fund_history.py:_bars": "a52d01562a3a63e2eb708b846aedf32bb3ad49e51d1804fdee95815dd80f3c6b",
+        "cn_fund_history.py:_daily_revision": "72b67ca6a27df91c3347e4f406ce1297b8b07f732e0f070b648252625300164c",
+        "cn_fund_history.py:_grid": "a378d0423c10d0bfb8a12873dda7e381eb1467c3e7e609b533d862657491d637",
+        "cn_fund_history.py:_open_precision": "c28f4e3e144ee2755dbb8f31d4259107db6326062c298577f750fca38b615b15",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:_retain_wait": "03f32b709668e559764013bee01ff329467917543b65e48e6ffd6424526307cc",
+        "cn_fund_history.py:_revision_receipt": "e4b48fb44a91731afab5eae19b31b745173043a340854a180bae5b42b77e51cd",
+        "cn_fund_history.py:_validate_overlap": "4a85f9fcda174021d135ad155abf78751ce430b0d6ea7294649b2388a49e32bf",
+        "cn_fund_history.py:_volume_only": "a8c6dea43df4bb030a93fc0de08c1ec2aad52a0aae0ee7aefe172c6d71f3df3a",
+        "cn_fund_history.py:fund_request": "6f7d1f0d1063aa31035ecc1040b35a7dccc0ab040dd768a99ddee0ae10c77977",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_fund_history.py:prices": "f8bfe9468fd95d16a18c721714c244082b34f19ad7abc1f7ac41f36641bb7c20",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "static_data_sources.py:ResearchSources._tushare_once": "3b5d6011931e2f2234cb32c3ac1b97fd17f51674e7777d5507e4535fd7fc55d7",
+        "static_data_sources.py:ResearchSources.prices": "9f0312d6dbbcc075c3a66c3d4941289957befc899b04a133dc38e9d28d27c11f",
+        "static_data_sources.py:TushareRejection": "05948a8e238f8bf12cddd5150054ac36c753eb229cb1d0941d64df54fa2f3bc4",
+        "x0599_sources.py:X0599Inputs.fund_prices": "52d3f909172d036ce17e18fc8a55fbfb1991115d354add8dd027baa9e82f1683",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:_TushareCN._tushare": "100f73ce55399d2b0c94c723fe8c89f98bd0a41a38bc245a1eb4a12e161540ec",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159361;own-target-normalized-qfq-raw-close-v1",
+      "status": "existing_primary"
+    },
+    "model-price/518850": {
+      "expected": {
+        "market": "CN",
+        "source": "tushare_cn_fund_market",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;shares;v1",
+        "symbol": "518850"
+      },
+      "implementation": {
+        "cn_fund_history.py:_Replay": "b2076643f2293897c4c8fb22073add4e61049119710364a034be5390939d0828",
+        "cn_fund_history.py:_bars": "a52d01562a3a63e2eb708b846aedf32bb3ad49e51d1804fdee95815dd80f3c6b",
+        "cn_fund_history.py:_daily_revision": "72b67ca6a27df91c3347e4f406ce1297b8b07f732e0f070b648252625300164c",
+        "cn_fund_history.py:_grid": "a378d0423c10d0bfb8a12873dda7e381eb1467c3e7e609b533d862657491d637",
+        "cn_fund_history.py:_open_precision": "c28f4e3e144ee2755dbb8f31d4259107db6326062c298577f750fca38b615b15",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:_retain_wait": "03f32b709668e559764013bee01ff329467917543b65e48e6ffd6424526307cc",
+        "cn_fund_history.py:_revision_receipt": "e4b48fb44a91731afab5eae19b31b745173043a340854a180bae5b42b77e51cd",
+        "cn_fund_history.py:_validate_overlap": "4a85f9fcda174021d135ad155abf78751ce430b0d6ea7294649b2388a49e32bf",
+        "cn_fund_history.py:_volume_only": "a8c6dea43df4bb030a93fc0de08c1ec2aad52a0aae0ee7aefe172c6d71f3df3a",
+        "cn_fund_history.py:fund_request": "6f7d1f0d1063aa31035ecc1040b35a7dccc0ab040dd768a99ddee0ae10c77977",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_fund_history.py:prices": "f8bfe9468fd95d16a18c721714c244082b34f19ad7abc1f7ac41f36641bb7c20",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "static_data_sources.py:ResearchSources._tushare_once": "3b5d6011931e2f2234cb32c3ac1b97fd17f51674e7777d5507e4535fd7fc55d7",
+        "static_data_sources.py:ResearchSources.prices": "9f0312d6dbbcc075c3a66c3d4941289957befc899b04a133dc38e9d28d27c11f",
+        "static_data_sources.py:TushareRejection": "05948a8e238f8bf12cddd5150054ac36c753eb229cb1d0941d64df54fa2f3bc4",
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.fund_prices": "52d3f909172d036ce17e18fc8a55fbfb1991115d354add8dd027baa9e82f1683",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:_TushareCN._tushare": "100f73ce55399d2b0c94c723fe8c89f98bd0a41a38bc245a1eb4a12e161540ec",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "518850;target-normalized-qfq-raw-close-v1",
+      "status": "existing_primary"
+    },
+    "model-price/563020": {
+      "expected": {
+        "market": "CN",
+        "source": "tushare_cn_fund_market",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;shares;v1",
+        "symbol": "563020"
+      },
+      "implementation": {
+        "cn_fund_history.py:_Replay": "b2076643f2293897c4c8fb22073add4e61049119710364a034be5390939d0828",
+        "cn_fund_history.py:_bars": "a52d01562a3a63e2eb708b846aedf32bb3ad49e51d1804fdee95815dd80f3c6b",
+        "cn_fund_history.py:_daily_revision": "72b67ca6a27df91c3347e4f406ce1297b8b07f732e0f070b648252625300164c",
+        "cn_fund_history.py:_grid": "a378d0423c10d0bfb8a12873dda7e381eb1467c3e7e609b533d862657491d637",
+        "cn_fund_history.py:_open_precision": "c28f4e3e144ee2755dbb8f31d4259107db6326062c298577f750fca38b615b15",
+        "cn_fund_history.py:_rate_limit": "b3cb3d62091a756ad8d64d2155deaccc932393525671744bd2af9d8df1e5caa3",
+        "cn_fund_history.py:_retain_wait": "03f32b709668e559764013bee01ff329467917543b65e48e6ffd6424526307cc",
+        "cn_fund_history.py:_revision_receipt": "e4b48fb44a91731afab5eae19b31b745173043a340854a180bae5b42b77e51cd",
+        "cn_fund_history.py:_validate_overlap": "4a85f9fcda174021d135ad155abf78751ce430b0d6ea7294649b2388a49e32bf",
+        "cn_fund_history.py:_volume_only": "a8c6dea43df4bb030a93fc0de08c1ec2aad52a0aae0ee7aefe172c6d71f3df3a",
+        "cn_fund_history.py:fund_request": "6f7d1f0d1063aa31035ecc1040b35a7dccc0ab040dd768a99ddee0ae10c77977",
+        "cn_fund_history.py:guarded_request": "4fc730d6afe625535bfaf6fd6573690055a32557cc9b319a6e754c3b26840df0",
+        "cn_fund_history.py:prices": "f8bfe9468fd95d16a18c721714c244082b34f19ad7abc1f7ac41f36641bb7c20",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "static_data_sources.py:ResearchSources._tushare_once": "3b5d6011931e2f2234cb32c3ac1b97fd17f51674e7777d5507e4535fd7fc55d7",
+        "static_data_sources.py:ResearchSources.prices": "9f0312d6dbbcc075c3a66c3d4941289957befc899b04a133dc38e9d28d27c11f",
+        "static_data_sources.py:TushareRejection": "05948a8e238f8bf12cddd5150054ac36c753eb229cb1d0941d64df54fa2f3bc4",
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.fund_prices": "52d3f909172d036ce17e18fc8a55fbfb1991115d354add8dd027baa9e82f1683",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:_TushareCN._tushare": "100f73ce55399d2b0c94c723fe8c89f98bd0a41a38bc245a1eb4a12e161540ec",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "563020;target-normalized-qfq-raw-close-v1",
+      "status": "existing_primary"
+    },
+    "model-price/BRK-B": {
+      "expected": {
+        "market": "US",
+        "source": "yfinance",
+        "source_version": "brkb-yahoo-original-adjusted-open-close-v1",
+        "symbol": "BRK-B"
+      },
+      "implementation": {
+        "brkb_x_sources.py:BRKBInputs.market_capture": "942fc199aa032fafb683b313b0ba75248bb6ded187f050c847851343b81fbff7",
+        "brkb_x_sources.py:BRKBInputs.tracking": "161102f80887e4a33410943a80969303a0eeaf66f803f7f6502d2a26f89f1a63",
+        "dashboard_sources.py:DashboardSources._yahoo": "3786ee3a95c6c89c24ce92604027e49ff0b6fee49cd1a57a0df591cee7cf4e5f",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_evidence.py:ChartSession": "4ec7f5115d6920f23d01e38cb5901a990f5cdeef0543cc1dcb3b5e104705ecee",
+        "yahoo_history.py:DailyHistory": "ae6379b9064003d347b8ccbde11bcde92e0a0f36c10f9e9b85f1e743a0a027e0",
+        "yahoo_history.py:end_exclusive": "54322b75d7bfcaf60963df17740bf4551a36824f658da07d00bf3f2d1ee44dc5",
+        "yahoo_history.py:replay_daily_chart": "c199be3ed4104f6134740fc3712b723f977d22f80ce07ffd4e9549a7204e15c7",
+        "yahoo_history.py:require_raw_adjustments": "588808aebdb6a5a7f5529de3d57daf3ced675a078886ed6cb45b51083c1e2aca",
+        "yahoo_history.py:validate_us_listing": "4d6b2e5f6da49ce6b99ef8287a27864e2bd9116857bf58d2f90eb6d3126359ac"
+      },
+      "semantic_id": "BRK-B own unadjusted and adjusted Yahoo open-close;current-B-unit;v1",
+      "status": "existing_primary"
+    },
+    "model-price/BRK-B/tiingo": {
+      "expected": {
+        "market": "US",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "symbol": "BRK-B"
+      },
+      "implementation": {
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:TiingoPrices": "a62c01b86b736a0c97d2c1533a1645c476a5ad33cb34eb4322fc986aed824f37",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f",
+        "tiingo_prices.py:identity": "1be0798811645e1746d963b0bebef49876cfd9296b30a35652fa3dc594b3e71c",
+        "tiingo_prices.py:normalize": "d5c5cf71d5521da9efee554267a8eed7d623c98d587cf8be169245282891ba58",
+        "tiingo_prices.py:raw_response": "acf53a9358a12a188964949c6fea9e3f356b07e74fa8aed474b2df8515b2ca0a",
+        "tiingo_prices.py:rejected_receipt": "f4380f2da5c5878dd71510a00aec20685734858589f5ea1514693580b7d47211",
+        "tiingo_prices.py:request": "6b8c86da539543c374ebc810b8a9ab3ae8576a3ea41ce13cf2b67a582f7c0f5b",
+        "tiingo_prices.py:verify": "3777526a45ba531235add3bda51100202620908dcc8ce74889a734107ef38e6f",
+        "tiingo_sources.py:TiingoBerkshire.market_capture": "6de916c14de3e87b495490e1577342415214f7cf5f354060de37de4acf9b6d25",
+        "tiingo_sources.py:TiingoBerkshire.tracking": "e78dc90a09f4c2ea3020c5ea21c19ce7651b0a60a3937828abc8bfe1df9ea1a9"
+      },
+      "semantic_id": "model-price/BRK-B;tiingo-native-eod-v1",
+      "status": "existing_primary"
+    },
+    "model/159209/cash": {
+      "expected": {
+        "object": "cn_shibor_3m",
+        "source": "tushare",
+        "source_version": "shibor.3m;percent;v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "x0599_sources.py:X0599Inputs.cash_capture": "129e662b4c0ed273089a879279c3e38b8afac6524e2a849d77afab39834265bb",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "cn_shibor_3m;shibor.3m;percent;v1",
+      "status": "existing_primary"
+    },
+    "model/159209/cd1y": {
+      "expected": {
+        "object": "CN_CD_AAA_1Y",
+        "source": "lixinger",
+        "source_version": "macro/interest-rates;cdnaaa_y1;v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "dividend_macro_delivery.py:MacroDelivery": "d3423712add920bfddf81a004c898e12c3e0c1aab8565c42bf18807a2d25ff56",
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch_score": "ce94c0fb7ed2e618b34d6aa7326c85db425ae1cbcc89b5eb50a59c5a563cb7d7",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "CN_CD_AAA_1Y;macro/interest-rates;cdnaaa_y1;v1",
+      "status": "existing_primary"
+    },
+    "model/159209/cn1y": {
+      "expected": {
+        "object": "CN1Y",
+        "source": "lixinger",
+        "source_version": "macro/national-debt;tcm_y1;v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "dividend_macro_delivery.py:MacroDelivery": "d3423712add920bfddf81a004c898e12c3e0c1aab8565c42bf18807a2d25ff56",
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch_score": "ce94c0fb7ed2e618b34d6aa7326c85db425ae1cbcc89b5eb50a59c5a563cb7d7",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "CN1Y;macro/national-debt;tcm_y1;v1",
+      "status": "existing_primary"
+    },
+    "model/159209/index_total": {
+      "expected": {
+        "object": "932315CNY010",
+        "source": "csindex+lixinger_same_index",
+        "source_version": "CSI-bootstrap+932315-r_cp+CSI-index-perf;exact-overlap;v2",
+        "unit": "points"
+      },
+      "implementation": {
+        "dashboard_sources.py:DashboardSources._lixinger": "62fc1b8f20482fdac4bf586cd6267da999c5f32c98e004bc34b0f2bee9be0b83",
+        "dashboard_sources.py:_http_bytes": "17b59c291b2510d29a634162a97e6c97ea5c0e4b6821fadfb83d042ca5849b5c",
+        "dashboard_sources.py:_http_json": "2a635c569ad2a29733e1b5c3579fcc3136792f4a8af70c288ef05a90fb875fe6",
+        "dashboard_sources.py:_lixinger_access_failure": "2401c99c748dbdf129021bf42edaa47d356ecf3629151a1270410f8fd6630bd2",
+        "dividend_index.py:DividendIndex": "488ad3d048885df718537f0249ac118621f50dd7c1963bdd0d62bd40dba7ca7e",
+        "dividend_index.py:agreed_revision": "c6f69a7643b7e5271f424858e03f1ff4e0515461c94c1fbefb9fd3abc0bee381",
+        "dividend_index_verdicts.py:disputed_dates": "c75b4d97c48eb2479fbf217a8a9031eba300451a8a6d3b1fa9fe854605664608",
+        "dividend_index_verdicts.py:preserve_independent_block": "d338203fd7233a88e8b6fde9aa8fd3e5a56d0e68e28d36918445710cd546431b",
+        "dividend_index_verdicts.py:reconcile_scores": "82a7eec33fbbac7744fb3bb01b7aa3fd8a92992ae962fa4d451d3848f01a1391",
+        "dividend_index_verdicts.py:unresolved": "1ef5f9daa17008862acccdadd1ca9e8b58e7899a3f48fc39b8695f15c0a3ab32",
+        "dividend_quality_sources.py:DividendQualityInputs.__init__": "528aea2915091ff88bfc343d4302b567de0de1adf61bc8815721994f69c7cb24",
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch_score": "ce94c0fb7ed2e618b34d6aa7326c85db425ae1cbcc89b5eb50a59c5a563cb7d7",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "retained_preflight": {
+        "payload_sha256": "cefd83ab748ca6ed40fedbcf525176dcf6621ebffa13b43a58ea22e8cb62932b",
+        "snapshot_sha256": "b222ee2866da8600b720b50c61a3e5cfb4fbc2f75297260b095a4e3df67760c1",
+        "source_version": "CSI-bootstrap+932315-r_cp;exact-overlap;v1"
+      },
+      "semantic_id": "932315CNY010;CSI-bootstrap+932315-r_cp+CSI-index-perf;exact-overlap;v2",
+      "status": "existing_primary"
+    },
+    "model/159209/ppi": {
+      "expected": {
+        "object": "cn_ppi_yoy",
+        "source": "lixinger+pinned_nbs_calendar",
+        "source_version": "macro/price-index;m.ppi.t;publication-aware-v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "dividend_macro_delivery.py:MacroDelivery": "d3423712add920bfddf81a004c898e12c3e0c1aab8565c42bf18807a2d25ff56",
+        "dividend_quality_sources.py:DividendQualityInputs._fetch": "e5e26a1de71caff14a3d38125cda907a5a4aca31fea0e9065f773a44d3835238",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch": "5e1f6939bd005a98e5cd9c7314d53f8b70dbb70afcd0d5ead7152f76d0f86e9f",
+        "dividend_quality_sources.py:DividendQualityInputs.fetch_score": "ce94c0fb7ed2e618b34d6aa7326c85db425ae1cbcc89b5eb50a59c5a563cb7d7",
+        "dividend_quality_sources.py:ppi_by_receipt": "7b2120b9de2694eec6cdc014f5840e7438ea39ba16d71e5fd99cb4f9976c77af",
+        "dividend_quality_sources.py:ppi_coverage": "9ffdfcd50d39525ee38427b641f04a62322111da221dc591dac056ba11af556b",
+        "first_observed.py:observe_periods": "e4a21bcc78e1732af3da821ec6c37ddc59499dd0102f1eabe67cd40f967363f2",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "cn_ppi_yoy;macro/price-index;m.ppi.t;publication-aware-v1",
+      "status": "existing_primary"
+    },
+    "model/159209/session-tencent": {
+      "expected": {
+        "object": "159209",
+        "source": "tencent/spot",
+        "source_version": "159209-native-session-v1",
+        "unit": "traded_session"
+      },
+      "implementation": {
+        "dividend_session.py:NoTrades": "171eaf8ad602c5b3d4091c263e49fb7c4d2325deb82b7e16a1dd4e8d93e62934",
+        "dividend_session.py:_daily_receipts": "bcf39b703a68ae565bfd5853b07b2ae9a20e15c274d01164c0df392a6686c913",
+        "dividend_session.py:_opening_receipts": "c404fae35a48a7f2cd749f0d618abe5e18c9767e994f1d41596599a0e110f98a",
+        "dividend_session.py:_pack": "06c1bd50b67903c55f999dd0a7e7b5b468f3d5dd1ffcd358980d199cf2f5e74d",
+        "dividend_session.py:_quote_trade": "d3160c6607acaa14c3181d0c33cc5bec076bec8671e250e35ff3dcaf798c55ae",
+        "dividend_session.py:fetch_etf_quote_raw": "1b308c2aa6225785815123fc4f0bc966fdf8eac17e4bd27cd784ef1525ced500",
+        "dividend_session.py:read_session": "71e7813bbb3d466e2bf3e731c739e3560f23c9c9994cca1ebfe1b9d8dd23a910",
+        "dividend_session.py:verify_session": "0b68f577d7452be94571237f71ab190492d8f254994fdedcc47f6bed59763cd3"
+      },
+      "semantic_id": "native-etf-trading-session-159209-tencent-v1",
+      "status": "existing_primary"
+    },
+    "model/159209/session-tushare": {
+      "expected": {
+        "object": "159209",
+        "source": "tushare/fund_daily",
+        "source_version": "159209-native-session-v1",
+        "unit": "traded_session"
+      },
+      "implementation": {
+        "cn_fund_history.py:_bars": "a52d01562a3a63e2eb708b846aedf32bb3ad49e51d1804fdee95815dd80f3c6b",
+        "cn_fund_history.py:_volume_only": "a8c6dea43df4bb030a93fc0de08c1ec2aad52a0aae0ee7aefe172c6d71f3df3a",
+        "dividend_session.py:NoTrades": "171eaf8ad602c5b3d4091c263e49fb7c4d2325deb82b7e16a1dd4e8d93e62934",
+        "dividend_session.py:_daily_receipts": "bcf39b703a68ae565bfd5853b07b2ae9a20e15c274d01164c0df392a6686c913",
+        "dividend_session.py:_opening_receipts": "c404fae35a48a7f2cd749f0d618abe5e18c9767e994f1d41596599a0e110f98a",
+        "dividend_session.py:_pack": "06c1bd50b67903c55f999dd0a7e7b5b468f3d5dd1ffcd358980d199cf2f5e74d",
+        "dividend_session.py:_quote_trade": "d3160c6607acaa14c3181d0c33cc5bec076bec8671e250e35ff3dcaf798c55ae",
+        "dividend_session.py:fetch_etf_quote_raw": "1b308c2aa6225785815123fc4f0bc966fdf8eac17e4bd27cd784ef1525ced500",
+        "dividend_session.py:read_session": "71e7813bbb3d466e2bf3e731c739e3560f23c9c9994cca1ebfe1b9d8dd23a910",
+        "dividend_session.py:verify_session": "0b68f577d7452be94571237f71ab190492d8f254994fdedcc47f6bed59763cd3",
+        "static_data_sources.py:ResearchSources._tushare_once": "3b5d6011931e2f2234cb32c3ac1b97fd17f51674e7777d5507e4535fd7fc55d7"
+      },
+      "semantic_id": "native-etf-trading-session-159209-tushare-v1",
+      "status": "existing_primary"
+    },
+    "model/159361/a500_price": {
+      "expected": {
+        "object": "000510",
+        "source": "csindex+lixinger_same_index",
+        "source_version": "index-perf+normal-candlestick;exact-overlap;v1",
+        "unit": "points"
+      },
+      "implementation": {
+        "a500_index_history.py:IndexConflict": "da5e424a6b9f565d1c8ee8b394fea325a0dbd3531ead338706f06a28f1fd8482",
+        "a500_index_history.py:accepted_pair": "7b9069f7749b940078be7bc795b2086c28ae11fef2ad352cb811be75f79b853c",
+        "a500_index_history.py:official_points": "a8b27ab4025879c8870e043c90ffc72e7ddb1139d121c2ce29e7bc61719d2de7",
+        "a500_index_history.py:pending_conflicts": "0a21846a14697ba54316d17731a44c3408effb275141e4a9825a97da42696c45",
+        "a500_index_history.py:raw_pair": "96e47c55f9c5d5349bdb600f2845797dbfe6907027becf4067b8acf8f4c48629",
+        "a500_index_history.py:supplement_points": "d1edfb270c79de29e9694b66d55a963aba5731d0d48be88150180cc7f11cc278",
+        "a500_index_history.py:verify_disputes": "65d5994742a0f35b781ffc9d3982a875d5618a25a0b8845b5b9af5bd6d9b1739",
+        "a500_index_history.py:verify_fresh_window": "1a1416096e718d552e3d6b8ea49e4fbc7c2dbdb7d3b1a6d16c423a50cddf90de",
+        "a500_sources.py:A500Inputs.__init__": "0884f0b3637b49c7cc7b914ca6df95114710f0f864b988be4b66aff76d175636",
+        "a500_sources.py:A500Inputs.fetch": "1b6b90c7fb007495b6060d5bc1f69418f202f774ea8e5e4c4665791f38a0ccfb",
+        "a500_sources.py:official_index": "d32b15bef7ea827d031838eb6da3f1b7c846f6805ae929ca97693c5df20344d0",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "000510;index-perf+normal-candlestick;exact-overlap;v1",
+      "status": "existing_primary"
+    },
+    "model/159361/a500_total": {
+      "expected": {
+        "object": "000510CNY010",
+        "source": "csindex",
+        "source_version": "index-perf;close;v1",
+        "unit": "points"
+      },
+      "implementation": {
+        "a500_index_history.py:IndexConflict": "da5e424a6b9f565d1c8ee8b394fea325a0dbd3531ead338706f06a28f1fd8482",
+        "a500_index_history.py:accepted_pair": "7b9069f7749b940078be7bc795b2086c28ae11fef2ad352cb811be75f79b853c",
+        "a500_index_history.py:official_points": "a8b27ab4025879c8870e043c90ffc72e7ddb1139d121c2ce29e7bc61719d2de7",
+        "a500_index_history.py:pending_conflicts": "0a21846a14697ba54316d17731a44c3408effb275141e4a9825a97da42696c45",
+        "a500_index_history.py:raw_pair": "96e47c55f9c5d5349bdb600f2845797dbfe6907027becf4067b8acf8f4c48629",
+        "a500_index_history.py:supplement_points": "d1edfb270c79de29e9694b66d55a963aba5731d0d48be88150180cc7f11cc278",
+        "a500_index_history.py:verify_disputes": "65d5994742a0f35b781ffc9d3982a875d5618a25a0b8845b5b9af5bd6d9b1739",
+        "a500_index_history.py:verify_fresh_window": "1a1416096e718d552e3d6b8ea49e4fbc7c2dbdb7d3b1a6d16c423a50cddf90de",
+        "a500_sources.py:A500Inputs.__init__": "0884f0b3637b49c7cc7b914ca6df95114710f0f864b988be4b66aff76d175636",
+        "a500_sources.py:A500Inputs.fetch": "1b6b90c7fb007495b6060d5bc1f69418f202f774ea8e5e4c4665791f38a0ccfb",
+        "a500_sources.py:official_index": "d32b15bef7ea827d031838eb6da3f1b7c846f6805ae929ca97693c5df20344d0",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "000510CNY010;index-perf;close;v1",
+      "status": "existing_primary"
+    },
+    "model/159361/cash": {
+      "expected": {
+        "object": "cn_shibor_3m",
+        "source": "tushare",
+        "source_version": "shibor.3m;percent;v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "a500_pb_cycle_sources.py:A500PBInputs.__init__": "0e04258182c19c5625009b97e2fbf1350cbc8a1da3ebcfb0ff2f7a8833a927b4",
+        "a500_pb_cycle_sources.py:A500PBInputs.fetch": "0a2cfb0b65b50ed5e46f087036642a50a3a866b44d737957306233017f3ea671",
+        "a500_sources.py:A500Inputs.fetch": "1b6b90c7fb007495b6060d5bc1f69418f202f774ea8e5e4c4665791f38a0ccfb",
+        "x0599_sources.py:X0599Inputs.cash_capture": "129e662b4c0ed273089a879279c3e38b8afac6524e2a849d77afab39834265bb",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "cn_shibor_3m;shibor.3m;percent;v1",
+      "status": "existing_primary"
+    },
+    "model/159361/market800_pb": {
+      "expected": {
+        "object": "000906",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v1",
+        "unit": "times"
+      },
+      "implementation": {
+        "a500_pb_cycle_sources.py:A500PBInputs.__init__": "0e04258182c19c5625009b97e2fbf1350cbc8a1da3ebcfb0ff2f7a8833a927b4",
+        "a500_pb_cycle_sources.py:A500PBInputs.fetch": "0a2cfb0b65b50ed5e46f087036642a50a3a866b44d737957306233017f3ea671",
+        "a500_pb_cycle_sources.py:PBSource.read_pb_batch": "d225bcf16b0df31f42be49854d01c75ba32f6e0acd49014803efbdb39b764972",
+        "a500_pb_cycle_sources.py:_confirmed_revision": "8db2718b167cac784e3ba3d5d7f3a2d038d3bde37e21c8779f32b9fbb9c7c664",
+        "a500_pb_cycle_sources.py:append_journal": "b94bc592be7e9b55c76fb663769557eac871a25a855680e80b5c08986aefb8a8",
+        "a500_pb_cycle_sources.py:batch": "f23003f40a9f4d11f287cd12274d8cf57a66446985cf11bc41b6f0f2ac702560",
+        "a500_pb_cycle_sources.py:checked_refusal_bounds": "0eabd1a36e3925e6d0dbd5cd95bc7042f52445b6173796c9f9bec5b5eedb1e9c",
+        "a500_pb_cycle_sources.py:compare_frozen": "e7fea75fab6661c2095c828cb1c1b2e7d6d759a698b076dadb42de0b4ebc8d89",
+        "a500_pb_cycle_sources.py:frozen_pb": "9ac31e3b958c76ce23da5386d788db1be17be05231ba28f2abcd86d591a33840",
+        "a500_pb_cycle_sources.py:frozen_review": "8837b661841fb675d563e7f92a7b896efb3a7ce99f9eccf7e573df4d73bd553d",
+        "a500_pb_cycle_sources.py:impact_band": "f0e23421d53d14dd13d0397411c35f2edf2ed9e6193e9be657eb1f087a85c07a",
+        "a500_pb_cycle_sources.py:latest_policy": "ee5589b951a67295b733e92995cfc4e8a2c886b500b1615458154935692906f3",
+        "a500_pb_cycle_sources.py:market_pb": "50ad078fa4138fc4f6785fca755ef3568405de19fb146cef9ca3359411f3c713",
+        "a500_pb_cycle_sources.py:overlap_differences": "f1572e4db982841928e721a0af8455fe3a4962dcf552bf37d67ec782bd0b057f",
+        "a500_pb_cycle_sources.py:parse_rows": "7e417386d4d104e84e1f5e94678ee625d510091dceae804f8c942e40e671fd96",
+        "a500_pb_cycle_sources.py:receipt_model": "78b89caccac024069e2e216da2aed62a96da53484b825239a2eb0a886334038d",
+        "a500_pb_cycle_sources.py:record": "9d4251775dca5131a24e1d376d78cc895220199c7a7e547f3e76e52c47409c88",
+        "a500_pb_cycle_sources.py:refresh_pb": "58caf32114ba2e87ccbabb2277f6e0b987ce2f4d6242a6567c7e2e10bfc121e0",
+        "a500_pb_cycle_sources.py:refusal_bounds": "4b17f7165922713ccb413ca075cf5a10f4f1218c42b0283a51160d5e1c0b29b3",
+        "dashboard_sources.py:DashboardSources._lixinger": "62fc1b8f20482fdac4bf586cd6267da999c5f32c98e004bc34b0f2bee9be0b83",
+        "observation_models.py:inputs_for": "9ada02c2f756ad9bfd8a9a8bc5de6984d0c88c23e1b967396944d7203d5c2df0",
+        "source_vintages.py:revised_values": "011c3f3c832c9718a407ae7f06c01be384c333a7078334e7c8c03bcedba755c5",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "000906;cn/index/fundamental;pb.mcw;v1",
+      "status": "existing_primary"
+    },
+    "model/159361/market800_pe": {
+      "expected": {
+        "object": "000906",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pe_ttm.mcw;v1",
+        "unit": "times"
+      },
+      "implementation": {
+        "a500_sources.py:A500Inputs.fetch": "1b6b90c7fb007495b6060d5bc1f69418f202f774ea8e5e4c4665791f38a0ccfb",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "000906;cn/index/fundamental;pe_ttm.mcw;v1",
+      "status": "existing_primary"
+    },
+    "model/518850/cash": {
+      "expected": {
+        "object": "cn_shibor_3m",
+        "source": "tushare",
+        "source_version": "shibor.3m;percent;v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "x0599_sources.py:X0599Inputs.cash_capture": "129e662b4c0ed273089a879279c3e38b8afac6524e2a849d77afab39834265bb",
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "cn_shibor_3m;shibor.3m;percent;v1",
+      "status": "existing_primary"
+    },
+    "model/563020/cash": {
+      "expected": {
+        "object": "cn_shibor_3m",
+        "source": "tushare",
+        "source_version": "shibor.3m;percent;v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "x0599_sources.py:X0599Inputs.cash_capture": "129e662b4c0ed273089a879279c3e38b8afac6524e2a849d77afab39834265bb",
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "cn_shibor_3m;shibor.3m;percent;v1",
+      "status": "existing_primary"
+    },
+    "model/563020/cn10y": {
+      "expected": {
+        "object": "CN10Y",
+        "source": "lixinger",
+        "source_version": "cn/debt;national-debt;tcm_y10;v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "CN10Y;cn/debt;national-debt;tcm_y10;v1",
+      "status": "existing_primary"
+    },
+    "model/563020/cn1y": {
+      "expected": {
+        "object": "CN1Y",
+        "source": "lixinger",
+        "source_version": "cn/debt;national-debt;tcm_y1;v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "CN1Y;cn/debt;national-debt;tcm_y1;v1",
+      "status": "existing_primary"
+    },
+    "model/563020/dy": {
+      "expected": {
+        "object": "H30269",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;dyr.mcw;v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "x0599_sources.py:X0599Inputs.fetch": "ed3ec1271047a4933b8b32ef46348faea9fd2c41a63d5a035068b432e738709e",
+        "x0599_sources.py:X0599Inputs.market_capture": "7dc009dfd9ff945ab827deff9484df3631d1233c6047496f2f896437a9f4eb18",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "H30269;cn/index/fundamental;dyr.mcw;v1",
+      "status": "existing_primary"
+    },
+    "model/BRK-B/cash": {
+      "expected": {
+        "object": "DFF",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee",
+        "tracking_sources.py:TrackingInputs.fetch": "f887c0b5c3aba4727361b82573e57fa72798ec3b0986860c3d68b9a084ec5008"
+      },
+      "semantic_id": "DFF;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "model/BRK-B/financials": {
+      "expected": {
+        "object": "BRK-B_original_issuer_operating",
+        "source": "berkshire_issuer+sec_edgar",
+        "source_version": "berkshire-original-quarter-v1",
+        "unit": "USD_million_current_B_shares"
+      },
+      "implementation": {
+        "brkb_x_sources.py:BRKBInputs._archive": "ce207ca5d94b92ac02dde008277b2813a2bab111c3d64db694173d54007eff48",
+        "brkb_x_sources.py:BRKBInputs._financials": "817d573740f40e01bf267961b8b93090e7a9af19c7899c036e2bd5e92757d08f",
+        "brkb_x_sources.py:BRKBInputs._submission_history": "768e866528e09b3a672904b42ee4bd700fb47fd5f4fd659e96bcf8a36024e176",
+        "brkb_x_sources.py:canonical_filing_sha": "3651d6ceede9e1312296168494bd00da2c935f2f4ed54159e7e205cf8dfb897d",
+        "brkb_x_sources.py:parse_release": "e84270ff0ff37ddb955ea456f12400322968caca0d3866ca61fe161e278e7006",
+        "brkb_x_sources.py:release_urls": "81433181a5c684405c1b7eba7b06a34eb43167adccf25875a2921ce61371d4e6",
+        "brkb_x_sources.py:review_amendment": "30694d4954a124d9fa415aded67b7d8a8c81f5306e0c071f51a9a9bd11b7dc0f",
+        "brkb_x_sources.py:sec_insurance_income": "86f38c82227d3f2fa9ff1ef3ecd6b06562a301978ced6e61e73fcd8f52028d85",
+        "dashboard_sources.py:berkshire_filing": "ba79784a4d58abcf271a6b80580ea0336949b7ecdc4f9a5bcdba371b0c11888d"
+      },
+      "semantic_id": "BRK-B issuer original YTD aftertax operating-profit and insurance-investment;period-end-B-equivalent-shares;v1",
+      "status": "existing_primary"
+    },
+    "model/QQQM/DGS1MO": {
+      "expected": {
+        "object": "DGS1MO",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "qqqm_synthesis_sources.py:capture": "178ce35b011063f29a4ed2f711ef5c487fbba61fb0e77497c9d18846db5f2ab5",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "DGS1MO;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "model/QQQM/DGS2": {
+      "expected": {
+        "object": "DGS2",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "qqqm_rd_sources.py:capture": "53df327839aca04d7ba426fdb5204caf6946a90af44f877adcf355b6a2be0c06",
+        "qqqm_synthesis_sources.py:capture": "178ce35b011063f29a4ed2f711ef5c487fbba61fb0e77497c9d18846db5f2ab5",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "DGS2;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "model/QQQM/DGS5": {
+      "expected": {
+        "object": "DGS5",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "qqqm_synthesis_sources.py:capture": "178ce35b011063f29a4ed2f711ef5c487fbba61fb0e77497c9d18846db5f2ab5",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "DGS5;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "model/QQQM/T10YIE": {
+      "expected": {
+        "object": "T10YIE",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "percent"
+      },
+      "implementation": {
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "qqqm_synthesis_sources.py:capture": "178ce35b011063f29a4ed2f711ef5c487fbba61fb0e77497c9d18846db5f2ab5",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee"
+      },
+      "semantic_id": "T10YIE;FRED-untransformed-current-vintage",
+      "status": "existing_primary"
+    },
+    "model/QQQM/pb_ratio": {
+      "expected": {
+        "object": ".NDX",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;mcw-v1",
+        "unit": "倍"
+      },
+      "implementation": {
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "model_sources.py:collect_valuation": "24bf6a91c7ffeef3d06ebb5f6db800e4ecee09b170e0d8a76b951ca6463b5c1c"
+      },
+      "semantic_id": ".NDX;pb_ratio;mcw",
+      "status": "existing_primary"
+    },
+    "model/QQQM/pe_percentile_5y": {
+      "expected": {
+        "object": ".NDX",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;mcw-v1",
+        "unit": "ratio"
+      },
+      "implementation": {
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "model_sources.py:collect_valuation": "24bf6a91c7ffeef3d06ebb5f6db800e4ecee09b170e0d8a76b951ca6463b5c1c"
+      },
+      "semantic_id": ".NDX;pe_percentile_5y;mcw",
+      "status": "existing_primary"
+    },
+    "model/QQQM/pe_ratio": {
+      "expected": {
+        "object": ".NDX",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;mcw-v1",
+        "unit": "倍"
+      },
+      "implementation": {
+        "model_sources.py:NasdaqInputs.fetch": "eeea2582f6e263326843a318159b820e2c2b594f1f84dbdfca7168558391132d",
+        "model_sources.py:collect_valuation": "24bf6a91c7ffeef3d06ebb5f6db800e4ecee09b170e0d8a76b951ca6463b5c1c"
+      },
+      "semantic_id": ".NDX;pe_ratio;mcw",
+      "status": "existing_primary"
+    },
+    "opening/159209/futu": {
+      "expected": {
+        "market": "CN",
+        "source": "futu+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "159209",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "futu_client.py:request_json": "a5b91b5c28da8240908fc9a8618191a6a508cdfd5e4c5697126a57d836bb3564",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159209;SZ-intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/159209/tencent": {
+      "expected": {
+        "market": "CN",
+        "source": "https://qt.gtimg.cn/q=sz159209+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "159209",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_open_quote.py:etf_open_quote": "16dae8e73f6596c571b04505df84e3b010ebbdd7f3aa2cc98bb31f9a747de996",
+        "cn_open_quote.py:gold_open_quote": "3975d0ea7233dd10317e6f8c375e30e70993b6b0c0983362757b4e7e67bd9b23",
+        "cn_open_quote.py:parse_etf_quote": "8f90c8e9ba0dce7b3aceccae6b8a9e1c96fadecc3010fe6995e0333bd9e0b5e6",
+        "cn_open_quote.py:parse_gold_quote": "e6ad62fb4a1f91d6c3f0be885c57495bc5a1da0244925dccd89bc6d4e9e240e7",
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159209;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/159361/futu": {
+      "expected": {
+        "market": "CN",
+        "source": "futu+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "159361",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "futu_client.py:request_json": "a5b91b5c28da8240908fc9a8618191a6a508cdfd5e4c5697126a57d836bb3564",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159361;SZ-intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/159361/tencent": {
+      "expected": {
+        "market": "CN",
+        "source": "https://qt.gtimg.cn/q=sz159361+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "159361",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_open_quote.py:etf_open_quote": "16dae8e73f6596c571b04505df84e3b010ebbdd7f3aa2cc98bb31f9a747de996",
+        "cn_open_quote.py:gold_open_quote": "3975d0ea7233dd10317e6f8c375e30e70993b6b0c0983362757b4e7e67bd9b23",
+        "cn_open_quote.py:parse_etf_quote": "8f90c8e9ba0dce7b3aceccae6b8a9e1c96fadecc3010fe6995e0333bd9e0b5e6",
+        "cn_open_quote.py:parse_gold_quote": "e6ad62fb4a1f91d6c3f0be885c57495bc5a1da0244925dccd89bc6d4e9e240e7",
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "159361;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/518850/futu": {
+      "expected": {
+        "market": "CN",
+        "source": "futu+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "518850",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "518850;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/518850/tencent": {
+      "expected": {
+        "market": "CN",
+        "source": "https://qt.gtimg.cn/q=sh518850+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "518850",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_open_quote.py:etf_open_quote": "16dae8e73f6596c571b04505df84e3b010ebbdd7f3aa2cc98bb31f9a747de996",
+        "cn_open_quote.py:gold_open_quote": "3975d0ea7233dd10317e6f8c375e30e70993b6b0c0983362757b4e7e67bd9b23",
+        "cn_open_quote.py:parse_etf_quote": "8f90c8e9ba0dce7b3aceccae6b8a9e1c96fadecc3010fe6995e0333bd9e0b5e6",
+        "cn_open_quote.py:parse_gold_quote": "e6ad62fb4a1f91d6c3f0be885c57495bc5a1da0244925dccd89bc6d4e9e240e7",
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "518850;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/563020/futu": {
+      "expected": {
+        "market": "CN",
+        "source": "futu+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "563020",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "563020;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "opening/563020/tencent": {
+      "expected": {
+        "market": "CN",
+        "source": "https://qt.gtimg.cn/q=sh563020+Tushare fund_div",
+        "source_version": "raw-open;prior-adjustment-anchor;fund-div-check;v1",
+        "symbol": "563020",
+        "unit": "CNY/share"
+      },
+      "implementation": {
+        "cn_open_quote.py:etf_open_quote": "16dae8e73f6596c571b04505df84e3b010ebbdd7f3aa2cc98bb31f9a747de996",
+        "cn_open_quote.py:gold_open_quote": "3975d0ea7233dd10317e6f8c375e30e70993b6b0c0983362757b4e7e67bd9b23",
+        "cn_open_quote.py:parse_etf_quote": "8f90c8e9ba0dce7b3aceccae6b8a9e1c96fadecc3010fe6995e0333bd9e0b5e6",
+        "cn_open_quote.py:parse_gold_quote": "e6ad62fb4a1f91d6c3f0be885c57495bc5a1da0244925dccd89bc6d4e9e240e7",
+        "futu_client.py:FutuClient.fund_snapshot": "e791ccd0fb3d0cd2c6c0d8fe49417f116870fb7aabd115aba12628ca24151c10",
+        "x0599_sources.py:X0599Inputs.opening": "b3e70b0734069f21d320d39fa0fedd625a30e0f86aab71019d6cddaf501812bd",
+        "x0599_sources.py:X0599Inputs.provider_settings": "e0e39d6a85adea3f88ebd5475dd771d71ad86375bb337a0853cdc689942e884a",
+        "x0599_sources.py:X0599Inputs.tracking": "70c9c3ffa601c14d0f77e0efb2e239fb45204be58663eac2cdf1afc3628d8d13",
+        "x0599_sources.py:admitted_open": "9c31df725b502da51e5d07132716eccc3bae8ca4ae0f515875eb063e32eee3f8",
+        "x0599_sources.py:personal_api_keys": "452b1576767bcc656c1bab3b97793a3269f71fb551ece922aa89277c2ef809ad"
+      },
+      "semantic_id": "563020;intraday-raw-open-with-verified-prior-adjustment-anchor",
+      "status": "existing_primary"
+    },
+    "price/QQQ": {
+      "expected": {
+        "currency": "USD",
+        "market": "US",
+        "source": "yfinance",
+        "source_version": "yfinance-0.2.66;auto_adjust=false;repair=false",
+        "symbol": "QQQ",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "provider.py:YahooPrices._fetch": "af16565005436694c903155fc8e450c154cdbe48ea949d42fe4cfbd42dc36361",
+        "provider.py:YahooPrices.fetch": "580de8918e6fb17eaa7f88ed186efca93fee732f8e7e295fd94bfa177d7e629b",
+        "provider.py:YahooPrices.fetch_shared": "47a5417ce54856f77ae03dca20d27ff461703ceeb6f8d47ed828488eac1d7337",
+        "yahoo_cooldown.py:YahooAttempt": "7148a2a6c723a2afd782b8fa2b5c2ccd3a47ebf3a9d60144642f514cf8804050",
+        "yahoo_cooldown.py:YahooCooldown": "fb2464ee28a15c2494d93c2a7940c07c0c099a3a8cdce65119187b00b4c32158",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:confirm_history": "fabecf2f7a80b6fa9756bf365c8372b25103257bebd525da961629224f971bcf",
+        "yahoo_cooldown.py:is_rate_limit": "15df894431bdbcd150675e93dd8f85a8a4ba83c921b81ebad118bbed9e5ff926",
+        "yahoo_cooldown.py:limit_evidence": "604a99ed55ea84559bffe5f5054ee4fbd455958ab29fd19c4a1daf2852de8d40",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_cooldown.py:state_directory": "b97bfb6334fb9bf1a8e9d08a03f0bb17aa85323f81332b3df03b141f7d50d97b",
+        "yahoo_evidence.py:ChartSession": "4ec7f5115d6920f23d01e38cb5901a990f5cdeef0543cc1dcb3b5e104705ecee",
+        "yahoo_history.py:DailyHistory": "ae6379b9064003d347b8ccbde11bcde92e0a0f36c10f9e9b85f1e743a0a027e0",
+        "yahoo_history.py:end_exclusive": "54322b75d7bfcaf60963df17740bf4551a36824f658da07d00bf3f2d1ee44dc5",
+        "yahoo_history.py:replay_daily_chart": "c199be3ed4104f6134740fc3712b723f977d22f80ce07ffd4e9549a7204e15c7",
+        "yahoo_history.py:require_raw_adjustments": "588808aebdb6a5a7f5529de3d57daf3ced675a078886ed6cb45b51083c1e2aca",
+        "yahoo_history.py:validate_us_listing": "4d6b2e5f6da49ce6b99ef8287a27864e2bd9116857bf58d2f90eb6d3126359ac"
+      },
+      "semantic_id": "QQQ;raw-close-and-Yahoo-adjusted-close-actions-v1",
+      "status": "existing_primary"
+    },
+    "price/QQQ/tiingo": {
+      "expected": {
+        "currency": "USD",
+        "market": "US",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "symbol": "QQQ",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:TiingoPrices": "a62c01b86b736a0c97d2c1533a1645c476a5ad33cb34eb4322fc986aed824f37",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f",
+        "tiingo_prices.py:identity": "1be0798811645e1746d963b0bebef49876cfd9296b30a35652fa3dc594b3e71c",
+        "tiingo_prices.py:normalize": "d5c5cf71d5521da9efee554267a8eed7d623c98d587cf8be169245282891ba58",
+        "tiingo_prices.py:raw_response": "acf53a9358a12a188964949c6fea9e3f356b07e74fa8aed474b2df8515b2ca0a",
+        "tiingo_prices.py:rejected_receipt": "f4380f2da5c5878dd71510a00aec20685734858589f5ea1514693580b7d47211",
+        "tiingo_prices.py:request": "6b8c86da539543c374ebc810b8a9ab3ae8576a3ea41ce13cf2b67a582f7c0f5b",
+        "tiingo_prices.py:verify": "3777526a45ba531235add3bda51100202620908dcc8ce74889a734107ef38e6f"
+      },
+      "semantic_id": "price/QQQ;tiingo-native-eod-v1",
+      "status": "existing_primary"
+    },
+    "price/QQQM": {
+      "expected": {
+        "currency": "USD",
+        "market": "US",
+        "source": "yfinance",
+        "source_version": "yfinance-0.2.66;auto_adjust=false;repair=false",
+        "symbol": "QQQM",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "provider.py:YahooPrices._fetch": "af16565005436694c903155fc8e450c154cdbe48ea949d42fe4cfbd42dc36361",
+        "provider.py:YahooPrices.fetch": "580de8918e6fb17eaa7f88ed186efca93fee732f8e7e295fd94bfa177d7e629b",
+        "provider.py:YahooPrices.fetch_shared": "47a5417ce54856f77ae03dca20d27ff461703ceeb6f8d47ed828488eac1d7337",
+        "provider.py:YahooPrices.fetch_shared_range": "e3922b8d473131ae26d43b56a04f1032617cce0a64824a25d16f94272a1021f5",
+        "yahoo_cooldown.py:YahooAttempt": "7148a2a6c723a2afd782b8fa2b5c2ccd3a47ebf3a9d60144642f514cf8804050",
+        "yahoo_cooldown.py:YahooCooldown": "fb2464ee28a15c2494d93c2a7940c07c0c099a3a8cdce65119187b00b4c32158",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:confirm_history": "fabecf2f7a80b6fa9756bf365c8372b25103257bebd525da961629224f971bcf",
+        "yahoo_cooldown.py:is_rate_limit": "15df894431bdbcd150675e93dd8f85a8a4ba83c921b81ebad118bbed9e5ff926",
+        "yahoo_cooldown.py:limit_evidence": "604a99ed55ea84559bffe5f5054ee4fbd455958ab29fd19c4a1daf2852de8d40",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_cooldown.py:state_directory": "b97bfb6334fb9bf1a8e9d08a03f0bb17aa85323f81332b3df03b141f7d50d97b",
+        "yahoo_evidence.py:ChartSession": "4ec7f5115d6920f23d01e38cb5901a990f5cdeef0543cc1dcb3b5e104705ecee",
+        "yahoo_history.py:DailyHistory": "ae6379b9064003d347b8ccbde11bcde92e0a0f36c10f9e9b85f1e743a0a027e0",
+        "yahoo_history.py:end_exclusive": "54322b75d7bfcaf60963df17740bf4551a36824f658da07d00bf3f2d1ee44dc5",
+        "yahoo_history.py:replay_daily_chart": "c199be3ed4104f6134740fc3712b723f977d22f80ce07ffd4e9549a7204e15c7",
+        "yahoo_history.py:require_raw_adjustments": "588808aebdb6a5a7f5529de3d57daf3ced675a078886ed6cb45b51083c1e2aca",
+        "yahoo_history.py:validate_us_listing": "4d6b2e5f6da49ce6b99ef8287a27864e2bd9116857bf58d2f90eb6d3126359ac"
+      },
+      "semantic_id": "QQQM;raw-close-and-Yahoo-adjusted-close-actions-v1",
+      "status": "existing_primary"
+    },
+    "price/QQQM/tiingo": {
+      "expected": {
+        "currency": "USD",
+        "market": "US",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "symbol": "QQQM",
+        "unit": "USD/share"
+      },
+      "implementation": {
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:TiingoPrices": "a62c01b86b736a0c97d2c1533a1645c476a5ad33cb34eb4322fc986aed824f37",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f",
+        "tiingo_prices.py:identity": "1be0798811645e1746d963b0bebef49876cfd9296b30a35652fa3dc594b3e71c",
+        "tiingo_prices.py:normalize": "d5c5cf71d5521da9efee554267a8eed7d623c98d587cf8be169245282891ba58",
+        "tiingo_prices.py:raw_response": "acf53a9358a12a188964949c6fea9e3f356b07e74fa8aed474b2df8515b2ca0a",
+        "tiingo_prices.py:rejected_receipt": "f4380f2da5c5878dd71510a00aec20685734858589f5ea1514693580b7d47211",
+        "tiingo_prices.py:request": "6b8c86da539543c374ebc810b8a9ab3ae8576a3ea41ce13cf2b67a582f7c0f5b",
+        "tiingo_prices.py:verify": "3777526a45ba531235add3bda51100202620908dcc8ce74889a734107ef38e6f"
+      },
+      "semantic_id": "price/QQQM;tiingo-native-eod-v1",
+      "status": "existing_primary"
+    },
+    "tracking/QQQM": {
+      "expected": {
+        "source": "yfinance",
+        "source_version": "yfinance-adjusted-open-close-v1",
+        "symbol": "QQQM"
+      },
+      "implementation": {
+        "provider.py:YahooPrices._fetch": "af16565005436694c903155fc8e450c154cdbe48ea949d42fe4cfbd42dc36361",
+        "provider.py:YahooPrices.fetch": "580de8918e6fb17eaa7f88ed186efca93fee732f8e7e295fd94bfa177d7e629b",
+        "provider.py:YahooPrices.fetch_shared": "47a5417ce54856f77ae03dca20d27ff461703ceeb6f8d47ed828488eac1d7337",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "tracking_sources.py:TrackingInputs.fetch": "f887c0b5c3aba4727361b82573e57fa72798ec3b0986860c3d68b9a084ec5008",
+        "yahoo_cooldown.py:YahooAttempt": "7148a2a6c723a2afd782b8fa2b5c2ccd3a47ebf3a9d60144642f514cf8804050",
+        "yahoo_cooldown.py:YahooCooldown": "fb2464ee28a15c2494d93c2a7940c07c0c099a3a8cdce65119187b00b4c32158",
+        "yahoo_cooldown.py:confirm_frame": "48298839fbf74d22b77c5afe7ab8d9c5930d035863bf18a323adc6469cfbd63a",
+        "yahoo_cooldown.py:confirm_history": "fabecf2f7a80b6fa9756bf365c8372b25103257bebd525da961629224f971bcf",
+        "yahoo_cooldown.py:is_rate_limit": "15df894431bdbcd150675e93dd8f85a8a4ba83c921b81ebad118bbed9e5ff926",
+        "yahoo_cooldown.py:limit_evidence": "604a99ed55ea84559bffe5f5054ee4fbd455958ab29fd19c4a1daf2852de8d40",
+        "yahoo_cooldown.py:limit_response": "dae7706b382e4a5818dde70a42778d79e75f8e987f91c471106485a39ef2b15d",
+        "yahoo_cooldown.py:retry_after_deadline": "d1d49f8fba651ee1fcddcfa27e6198fc8fb4b0204a3896b4de31361a48244643",
+        "yahoo_cooldown.py:state_directory": "b97bfb6334fb9bf1a8e9d08a03f0bb17aa85323f81332b3df03b141f7d50d97b",
+        "yahoo_evidence.py:ChartSession": "4ec7f5115d6920f23d01e38cb5901a990f5cdeef0543cc1dcb3b5e104705ecee",
+        "yahoo_history.py:DailyHistory": "ae6379b9064003d347b8ccbde11bcde92e0a0f36c10f9e9b85f1e743a0a027e0",
+        "yahoo_history.py:end_exclusive": "54322b75d7bfcaf60963df17740bf4551a36824f658da07d00bf3f2d1ee44dc5",
+        "yahoo_history.py:replay_daily_chart": "c199be3ed4104f6134740fc3712b723f977d22f80ce07ffd4e9549a7204e15c7",
+        "yahoo_history.py:require_raw_adjustments": "588808aebdb6a5a7f5529de3d57daf3ced675a078886ed6cb45b51083c1e2aca",
+        "yahoo_history.py:validate_us_listing": "4d6b2e5f6da49ce6b99ef8287a27864e2bd9116857bf58d2f90eb6d3126359ac"
+      },
+      "semantic_id": "QQQM;raw-and-adjusted-open-close-actions-v1",
+      "status": "existing_primary"
+    },
+    "tracking/QQQM/tiingo": {
+      "expected": {
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "symbol": "QQQM"
+      },
+      "implementation": {
+        "tiingo_prices.py:NoRedirect": "2fad775655d07e57d64da47704deb856e2cb8d8aa1de7e91df10777f2d443b68",
+        "tiingo_prices.py:TiingoPrices": "a62c01b86b736a0c97d2c1533a1645c476a5ad33cb34eb4322fc986aed824f37",
+        "tiingo_prices.py:Token": "db390848ee7d859cc97c0a8b00644f193708fce1eea74c46eceaadfda3c65a2f",
+        "tiingo_prices.py:identity": "1be0798811645e1746d963b0bebef49876cfd9296b30a35652fa3dc594b3e71c",
+        "tiingo_prices.py:normalize": "d5c5cf71d5521da9efee554267a8eed7d623c98d587cf8be169245282891ba58",
+        "tiingo_prices.py:raw_response": "acf53a9358a12a188964949c6fea9e3f356b07e74fa8aed474b2df8515b2ca0a",
+        "tiingo_prices.py:rejected_receipt": "f4380f2da5c5878dd71510a00aec20685734858589f5ea1514693580b7d47211",
+        "tiingo_prices.py:request": "6b8c86da539543c374ebc810b8a9ab3ae8576a3ea41ce13cf2b67a582f7c0f5b",
+        "tiingo_prices.py:verify": "3777526a45ba531235add3bda51100202620908dcc8ce74889a734107ef38e6f",
+        "tiingo_sources.py:TiingoTracking.fetch": "1fbde46128c1cc401117f20f19e97435d29f6325792c5ef67b6c2fe351558b49"
+      },
+      "semantic_id": "tracking/QQQM;tiingo-native-eod-v1",
+      "status": "existing_primary"
+    }
+  },
+  "display_variants": {
+    "dashboard/DFII10/treasury": {
+      "expected": {
+        "calendar": "US_FED",
+        "kind": "series",
+        "market": "US",
+        "source": "us-treasury",
+        "source_url": "https://home.treasury.gov/api/rates/daily_treasury_real_yield_curve/current.json",
+        "source_version": "daily-par-real-yield-10y-v1",
+        "subject": "DFII10",
+        "unit": "percent"
+      },
+      "implementation": {
+        "artifact_store.py:ObjectStore": "300d63f37a7436b5d4bf5b3fd7dcfcd340b2d029214117e4e43ba86507ad6255",
+        "dashboard_sources.py:DashboardSources._fred": "6f2ee46784e7ecd018e564866e948b210a9662d1d8c547820bff1e145e33e0e7",
+        "dashboard_sources.py:DashboardSources._metadata": "de72e94cdbadee9e4d476700e0c2269abdccb717dc5db72f429deddacd07b8f8",
+        "dashboard_sources.py:DashboardSources._real_yield": "5530e056549f60cf1f9a64cd32f0b65d351ecfba8702453a9291ab8f2bd0e4fb",
+        "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+        "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+        "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+        "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+        "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79",
+        "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+        "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+        "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+        "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+        "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+        "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+        "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+        "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+        "macro_source_originals.py:_store": "11a81ccf05e4e6562c61d1de46a263e10269bebd7e56b2d6439283490a93cbc3",
+        "macro_source_originals.py:conflict": "5b6b80f959b4bcaeda8fb1ccc590465131fe5924ff8825fabceb74885d12822b",
+        "macro_source_originals.py:put": "b53b52ed4be8d6f002d8cc6424e6f8beaa79b4eb8d2884b04bb9c49c63ac76e4",
+        "macro_source_originals.py:read_fred": "0b958e2c51b3aa22c81dddf37ce3127d4f49f743d3dc6be2373e28adeedd4ab4",
+        "macro_source_originals.py:save_fred": "d6a22556832480dfb588f80848dcef70205febab927fb97b9f37ff5795352d1d",
+        "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+        "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+        "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+        "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+        "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+        "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee",
+        "treasury_real_yield.py:_check_file": "b2f900e021c18bacda3c9ed54f573133dfb0734aad042de9182a3d1cb372c502",
+        "treasury_real_yield.py:_curve": "aa5882c6b5f923da6273038bf3f79921829e8fc4d92e38b7c21978935c90dc67",
+        "treasury_real_yield.py:_digest": "1a9441bba2fa1b7205535aad3f9afd292bda3919d6ed8690239f5318517bb566",
+        "treasury_real_yield.py:_read_archive": "c5d43450b876032ab737335815d937062f01f52050dd4ab6e38f958ca1d21f6f",
+        "treasury_real_yield.py:_reference": "d4f82be90a48c65143ae59c385374db3d18dbfe589284030f7c3c9d5adf03b6e",
+        "treasury_real_yield.py:_stamp": "e630cc318c5f2d7cba5764eef0c79f00513e7caed922a85b0436ea604995163b",
+        "treasury_real_yield.py:_years": "ce24f304bce9542af26fda07264cb0673d421ff80e67135b5c5dcdf77f5ec882",
+        "treasury_real_yield.py:awaiting_release": "79c7e02191fa45ef9ca4254634d83827dc7f98444f982ef532092701cbeb425a",
+        "treasury_real_yield.py:capture_treasury": "0a0df4199235542f0c1252bcf1bdfa0431a4699720b14cae6ef0fad12e8af7f7",
+        "treasury_real_yield.py:collect": "cd0834718cb12d2e551106706f2c3f2d453ec6fa674251fb646612ff400cd0b1",
+        "treasury_real_yield.py:quote_grid": "77326202980a357918b0bd186e662ef32f1b07889dcf033996c35187854afe0d",
+        "treasury_real_yield.py:read_official": "295de387354d8fa6ca0d3a15dc4ad7075a4ffa99e2218a07728b7bcfbff04da2",
+        "treasury_real_yield.py:real_yield_due": "0d32be93aaaceeb3b8135d159cb8f2e3fda97f1a95104b5bff55ed5277f56f47",
+        "treasury_real_yield.py:real_yield_target": "f7d1e3b54f800a06190bc0e98b01eb300395b74313f1e340f0fd84ec4d731c58",
+        "treasury_real_yield.py:verify": "4594e403c729fec534c9c2c31765289b26a294fc9562087726ed09c59842c840"
+      },
+      "semantic_id": "DFII10;daily-par-real-yield-10y-v1",
+      "status": "existing_primary",
+      "transport_review_sha256": "1aef64216e755311fdfe2a56934d7e20d5425534a9fe0e1299f187ad46c07038"
+    }
+  },
+  "version": "source-admission-v1"
+}

@@ -1,0 +1,12 @@
+{
+  "standard_id": "asset-score-quality-v8",
+  "meaning_contract": "score-meaning-v7.json",
+  "distribution_contract": "score-distribution-v4.json",
+  "meaning_revision": "basic-quality-v1",
+  "dimensions": ["序准", "值准", "分布"],
+  "required": ["native_calendar_integrity", "finite_0_10", "causal_mapping", "strict_order_ties_G", "primary_full_rank_order_risk_support", "primary_single_and_influential_core_advantage", "primary_supported_fixed_band_meaning", "distribution_investigation", "all_declared_diagnostics_completed"],
+  "diagnostic": ["whole_year_deletions", "stress_adjacent_order", "stress_risk", "neutral_year_sensitivity", "auxiliary_phases_and_clocks", "distribution_shape"],
+  "strategy": "functional release acceptance with same-window controls and costs; no performance qualification",
+  "release": "three quality dimensions passed plus completed diagnostics and independent engineering/function gates; explicitly authorized unqualified observation retains failures/insufficient",
+  "legacy": "old reports and releases retain frozen rules"
+}

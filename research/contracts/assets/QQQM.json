@@ -1,0 +1,16 @@
+{
+  "asset": "QQQM",
+  "standard_id": "asset-score-evaluation-v1",
+  "market": "US",
+  "currency": "USD",
+  "model": "R006",
+  "research_parent": "QQQ",
+  "start": "2026-01-01",
+  "end": "2026-09-30",
+  "stages": [["2026-01-02", "2026-09-30"]],
+  "native_price_source": "research/qqqm-r006-adaptation-v1/captures.zip",
+  "cash": "same frozen DFF semantics as QQQ; ACT/365",
+  "legacy_data_exception": true,
+  "historical_pit": "unverified",
+  "limitation": "9 complete native monthly blocks after full original warmup; 24/36 months and independent evidence unavailable"
+}

@@ -1,0 +1,384 @@
+{
+  "version": "factor-ai-inputs-v1",
+  "mode": "shadow",
+  "assets": {
+    "QQQM": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "unit": "USD/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "ndx_pe.value",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "衡量买入时为过去十二个月盈利支付的价格。",
+        "rule": "与分位同指数、同口径、同观察日；沿用最多落后一个美股交易日并标日期。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "ndx_pe.display_p5",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "给原始 PE 一个自身历史参照，支持“比平常贵或便宜”的判断。",
+        "rule": "只取完整五年供应商分位；与PE原值同日，超出允许滞后或窗口不全则留空。",
+        "window": "供应商五年分位；实际样本起点 2021-12-03"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "optional",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "unit": "%",
+        "reason": "补充基金自身价格距离历史前高多远，辅助解释入场位置。",
+        "rule": "用自身复权历史；没有时仍可按合格估值判断。",
+        "window": "可核自身复权历史；自 2020-10-13"
+      },
+      {
+        "field": "DFII10.value",
+        "role": "optional",
+        "source": "us-treasury",
+        "source_version": "daily-par-real-yield-10y-v1",
+        "unit": "%",
+        "reason": "辅助判断无风险实际利率对长久期权益估值的影响。",
+        "rule": "优先同黄金共用主源补证，另按美股截止复核；未获本用途L2前不入包，QQQM可照常判断。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "ndx_pb.value",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "us/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "补充净资产估值，和市盈率衡量不同的基本面。",
+        "rule": "取指数交易日和供应商原观察日，收件时间与冻结时间分开。纳指现行合同最多落后一个美股交易期；老包保留旧规则。",
+        "window": null
+      },
+      {
+        "field": "VXNCLS.value",
+        "role": "optional",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "点",
+        "reason": "补充纳指期权市场的风险定价。",
+        "rule": "按FRED来源日及应发布时点、落库时间冻结；中国和美国评分截止时点不同。",
+        "window": null
+      },
+      {
+        "field": "BAMLH0A0HYM2.value",
+        "role": "optional",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "bp",
+        "reason": "补充企业信用压力。",
+        "rule": "按FRED来源日及应发布时点、落库时间冻结；中国和美国评分截止时点不同。",
+        "window": null
+      },
+      {
+        "field": "T10YIE.value",
+        "role": "optional",
+        "source": "fred",
+        "source_version": "investment-assistant-fred-capture-v1",
+        "unit": "%",
+        "reason": "补充市场对长期通胀的定价。",
+        "rule": "按FRED来源日及应发布时点、落库时间冻结；中国和美国评分截止时点不同。",
+        "window": null
+      }
+    ],
+    "BRK-B": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "unit": "USD/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "brkb_pb.value",
+        "role": "required",
+        "source": "futu",
+        "source_version": "quote-valuation-pb-year10-v1",
+        "unit": "倍",
+        "reason": "提供价格相对于账面净资产的估值尺度。",
+        "rule": "优先补估值观察日、合规延用时限、实际入库时间与单位；8/9个有分包的PB卡标为stale。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "brkb_pb.display_p5",
+        "role": "required",
+        "source": "futu",
+        "source_version": "quote-valuation-pb-year10-v1",
+        "unit": "分位百分数",
+        "reason": "将 PB 放回伯克希尔自身历史；单个倍数无法说明相对平常买点的位置。",
+        "rule": "优先与原值一起补证。用富途PB历史在本地计算五年分位，核同一日、完整窗口与同修订复算。",
+        "window": "同版历史本地经验分位；实际样本起点 2021-12-03"
+      },
+      {
+        "field": "ma250.value",
+        "role": "optional",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "unit": "%",
+        "reason": "只辅助说明自身价格相对长期均线的位置。",
+        "rule": "仅当两项估值必需字段合格才可能使用；单凭均线不出分。",
+        "window": "250个交易日的复权价"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "optional",
+        "source": "tiingo",
+        "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+        "unit": "%",
+        "reason": "比较现价与自身高点，提供与估值或趋势不同的下跌幅度。",
+        "rule": "按本标的交易日收盘，收盘日须与评分日一致，来源收件不晚于冻结。",
+        "window": null
+      }
+    ],
+    "563020": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "CNY/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "h30269_dy.value",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "unit": "%",
+        "reason": "衡量按当前指数价格买入时对应的历史分红水平，不能据此推断未来分红持续性。",
+        "rule": "对应指数的市值加权口径；与股息率位置按同一观察日使用。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "h30269_dy.display_p5",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "判断当前股息率相对该指数自己的历史是否突出；原值负责说明分红水平。",
+        "rule": "使用理杏仁完整五年供应商分位，与当日原值同主体、同日期。",
+        "window": "供应商五年分位；实际样本起点 2021-12-06"
+      },
+      {
+        "field": "h30269_pb.value",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "用为账面净资产支付的价格交叉检查股息率信号。",
+        "rule": "与本标的PB位置成对提供；任一失格时整对省略，保留股息率判断。",
+        "window": "同一来源修订的原值",
+        "group": "h30269_pb"
+      },
+      {
+        "field": "h30269_pb.display_p5",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "说明当前 PB 相对本指数平常估值的位置，避免只凭一个绝对倍数定高低。",
+        "rule": "使用理杏仁完整五年供应商分位，与当日原值同主体、同日期。 与PB原值成对。",
+        "window": "供应商五年分位；实际样本起点 2021-12-06",
+        "group": "h30269_pb"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "optional",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "%",
+        "reason": "比较现价与自身高点，提供与估值或趋势不同的下跌幅度。",
+        "rule": "按本标的交易日收盘，收盘日须与评分日一致，来源收件不晚于冻结。",
+        "window": null
+      }
+    ],
+    "159209": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "CNY/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "932315_dy.value",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "unit": "%",
+        "reason": "衡量按当前指数价格买入时对应的历史分红水平，不能据此推断未来分红持续性。",
+        "rule": "对应指数的市值加权口径；与股息率位置按同一观察日使用。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "932315_dy.display_p5",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;dyr.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "判断当前股息率相对该指数自己的历史是否突出；原值负责说明分红水平。",
+        "rule": "截至12/04仅覆盖2024-07-08起的586个样本；用本地经验分位并传实际起点、样本数。",
+        "window": "同版历史本地经验分位；实际样本起点 2024-07-08"
+      },
+      {
+        "field": "932315_pb.value",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "用为账面净资产支付的价格交叉检查股息率信号。",
+        "rule": "与本标的PB位置成对提供；任一失格时整对省略，保留股息率判断。",
+        "window": "同一来源修订的原值",
+        "group": "932315_pb"
+      },
+      {
+        "field": "932315_pb.display_p5",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "说明当前 PB 相对本指数平常估值的位置，避免只凭一个绝对倍数定高低。",
+        "rule": "截至12/04仅覆盖2024-07-08起的586个样本；用本地经验分位并传实际起点、样本数。 与PB原值成对。",
+        "window": "同版历史本地经验分位；实际样本起点 2024-07-08",
+        "group": "932315_pb"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "optional",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "%",
+        "reason": "比较现价与自身高点，提供与估值或趋势不同的下跌幅度。",
+        "rule": "按本标的交易日收盘，收盘日须与评分日一致，来源收件不晚于冻结。",
+        "window": null
+      }
+    ],
+    "159361": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "CNY/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "a500_pe.value",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "提供跟踪指数自身的盈利估值口径。",
+        "rule": "须与位置同日；主体为中证A500。量化模型用的中证800 PB不进入本字段。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "a500_pe.display_p5",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pe_ttm.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "比较当前盈利估值与本指数可核样本，支持相对判断。",
+        "rule": "本地经验分位；截至12/04为2024-09-23起533个样本，传起点和样本数。",
+        "window": "同版历史本地经验分位；实际样本起点 2024-09-23"
+      },
+      {
+        "field": "a500_pb.value",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "倍",
+        "reason": "补充账面净资产定价，核对单看盈利估值时的判断。",
+        "rule": "与A500 PB现有历史位置成对；一项缺失就省略整对。",
+        "window": "同一来源修订的原值",
+        "group": "a500_pb"
+      },
+      {
+        "field": "a500_pb.display_p5",
+        "role": "optional",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v2-provider-percentiles",
+        "unit": "分位百分数",
+        "reason": "为资产估值的交叉核对提供本指数自己的参照。",
+        "rule": "本地经验分位，2024-09-23起；按实际样本数描述，与对应原值成对。",
+        "window": "同版历史本地经验分位；实际样本起点 2024-09-23",
+        "group": "a500_pb"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "optional",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "%",
+        "reason": "说明 ETF 自身相对可核复权历史前高的位置。",
+        "rule": "自ETF自身历史起算，不能与指数估值历史互换。",
+        "window": "可核自身复权历史；自 2024-11-19"
+      }
+    ],
+    "518850": [
+      {
+        "field": "quote.close",
+        "role": "required",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "CNY/share",
+        "reason": "确认本标的交易日、价格和币种，价格本身不支持相对吸引力判断。",
+        "rule": "交易所已收盘；须为目标交易日的正数收盘价；到截止点不可见则该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "drawdown_history.value",
+        "role": "required",
+        "source": "tushare",
+        "source_version": "fund_daily+fund_adj;target-normalized-qfq;v1",
+        "unit": "%",
+        "reason": "为无盈利、无股息的黄金提供自身历史价格位置。",
+        "rule": "从该ETF可核复权历史前高计算；与实际利率一起作为核心证据。",
+        "window": "可核自身复权历史；自 2020-06-05"
+      },
+      {
+        "field": "DFII10.value",
+        "role": "required",
+        "source": "us-treasury",
+        "source_version": "daily-par-real-yield-10y-v1",
+        "unit": "%",
+        "reason": "衡量持有无息黄金的机会成本，与自身回撤提供两类独立证据。",
+        "rule": "优先补美国财政部新主源在境内评分截止点的正式发布、收件与冻结，含跨市场休市。未达本用途L2时该标的留空。",
+        "window": "同一来源修订的原值"
+      },
+      {
+        "field": "DX-Y.NYB.value",
+        "role": "optional",
+        "source": "yahoo-chart",
+        "source_version": "chart-v8;ICE-DXY-close-v1",
+        "unit": "点",
+        "reason": "补充美元强弱对黄金的影响。",
+        "rule": "按纽约已收盘报价和该源工作日日历，5/20期新口径核对两端；感恩节不计入窗口。",
+        "window": null
+      }
+    ]
+  }
+}

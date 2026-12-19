@@ -1,0 +1,22 @@
+[project]
+name = "alphanexus-next"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["exchange_calendars==4.13.1", "yfinance==0.2.66", "pillow==12.2.0", "futu-api==10.12.7208", "pypdf==6.21.4"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+files = ["src"]
+ignore_missing_imports = true
+check_untyped_defs = true

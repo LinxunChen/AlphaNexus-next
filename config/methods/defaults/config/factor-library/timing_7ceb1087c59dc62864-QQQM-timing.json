@@ -1,0 +1,40 @@
+{
+  "asset": "QQQM",
+  "use": "量化评分",
+  "source": "tiingo",
+  "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+  "model": "QQQM-RD-CAL-v3",
+  "definition_id": "c30b399eace16b8a251ce2306d65b2c7d4413a65cbf4f16bfbaba3df3a5acad3",
+  "field": "adj_close",
+  "prior_qualification": "6d2b97550da2bb324e",
+  "receipt": {
+    "path": "local-evidence-sha256:2e8322bf563213e8bcc9463c8d6d2b66b84caaab908c4fa565614eafce0e24f0",
+    "sha256": "589f8055bf56a4e74c500b36e50e6a1abea5eb8e407bb1f42ff0ea0daffd7c3b"
+  },
+  "policy": {
+    "version": "feature-timing-v1",
+    "effective_from": "2026-12-15T17:00:00+08:00",
+    "market": "US",
+    "calendar": "XNYS",
+    "role": "required",
+    "source": "tiingo",
+    "source_version": "tiingo-eod-v1;split-normalized-ohlc;dividend-and-split-adjusted",
+    "publication_basis": "market_close",
+    "period_rule": "最新已收DGS2，最多延用5个交易日，63日变化两端分别核对。复权价到当天，连续252日。",
+    "timezone": "America/New_York",
+    "frequency": "session",
+    "period": "same_session",
+    "join_method": "same_session",
+    "available_by": "09:30+1",
+    "cutoff_local": null,
+    "lag_sessions": 0,
+    "age_unit": "sessions",
+    "max_staleness": 0,
+    "lag_basis": null,
+    "window": 1,
+    "dependencies": [],
+    "revision": "latest_valid",
+    "missing": "wait_then_block",
+    "evidence": "verify_each_delivery"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "静态资产配置回测研究"
+  short_description: "比较资产权重和再平衡规则，复算历史组合，执行并审计静态配置回测"
+  default_prompt: "使用 $static-allocation-research 核对原研究的基准、资产池和数据截止日，给出本轮静态配置回测方案与计算预算。"
+policy:
+  allow_implicit_invocation: true

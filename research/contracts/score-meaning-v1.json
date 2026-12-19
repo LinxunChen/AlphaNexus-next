@@ -1,0 +1,11 @@
+{
+  "standard_id": "score-meaning-v1",
+  "version": "20261025",
+  "scale": [0, 10],
+  "required_definition": ["asset", "horizon_months", "return_definition", "reference", "mapping", "bands", "support", "claims", "limitations", "evaluation_cutoff"],
+  "reference": "State the economic meaning and same-unit value, calibration cutoff, available mature history and data/source evidence. Initial training mean, unconditional holding mean, historical percentile and win probability are different objects.",
+  "empirical_review": "Freeze score bands and support rules before looking. Report realized return level and advantage, risk and sample coverage; missing/insufficient bands stay visible. Check neutral-band sensitivity to entry/holding years. Reused overlapping history is not independent or an equivalence proof.",
+  "claims": "Only meanings supported by the declared model and reviewed evidence may be published. Relative return opportunity can be admitted with explicit risk/pointwise-calibration limits; audit completion alone is never complete physical validation.",
+  "universal_parameters": false,
+  "uniform_distribution_required": false
+}

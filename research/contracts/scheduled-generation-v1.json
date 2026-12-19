@@ -1,0 +1,11 @@
+{
+  "contract_id": "scheduled-generation-v1",
+  "schema_version": "scheduled-generation-v1",
+  "scope": "Explicit scheduled expanding mature-label refitting; old fixed-generation-v1 stays one-fit",
+  "training": "Each fit uses only original eligible dates, complete inputs and labels exited by its signal close; declared state coverage still required",
+  "schedule": "Anchor to the first qualified original origin, then every_origins positive original monthly positions; never choose dates by outcomes",
+  "skipped_update": "Retain prior model when no new mature eligible labels or coverage insufficient; preserve the original schedule and reason",
+  "inference": "Daily inference uses the latest actual fitted version; no final-model or future-scaling backfill",
+  "required_evidence": ["every calibration and training list", "last_exit", "frozen normalization and intercept", "prediction-to-model association", "actual fit and solver counts", "active-version coverage and extrapolation"],
+  "does_not_certify": ["historical point-in-time availability", "independence", "score meaning", "observation release"]
+}

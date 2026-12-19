@@ -1,0 +1,27 @@
+{
+  "asset": "159361",
+  "use": "量化评分",
+  "field": "pb_cycle",
+  "source": "模型计算",
+  "source_version": "A500-PB-CYCLE-OBS-v2",
+  "model": "A500-PB-CYCLE-OBS-v2",
+  "definition_id": "1b33609ce572494f5889e0d190aee3d208fc841cc7709dd05cf6567823d7619a",
+  "raw_subject": "000906",
+  "unit": "score",
+  "window_sessions": 1260,
+  "lag_sessions": 0,
+  "carry_sessions": 0,
+  "valid_from": "2026-12-15T15:00:00+08:00",
+  "revision_policy": {
+    "path": "a500_same_session_policy-a500-t0.json",
+    "sha256": "6ad320a8e30b13ecefdc91bf49fe3422dc5e065b52da5a222ef53d0725374e13"
+  },
+  "clock": "中证800当日市净率到齐后取截至当天的连续1,260个交易日，北京时间19:30前冻结，不延用。",
+  "boundary": "限159361研究观察的量化评分，每次核验实收原件。历史发布时间推定不授予正式评分资格。",
+  "receipt_policy": "a500-daily-v1",
+  "observation_blocks_scoring": false,
+  "previous": {
+    "path": "a500-daily-pb_cycle-20261212.json",
+    "sha256": "f70cbfda9ec3684a76e24f72881bb8d0dc6eac147dcc0e94f3d08a00f523f7ed"
+  }
+}

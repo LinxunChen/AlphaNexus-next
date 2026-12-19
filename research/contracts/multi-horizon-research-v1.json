@@ -1,0 +1,16 @@
+{
+  "contract_id": "multi-horizon-research-v1",
+  "status": "experimental_supplement_not_replacement_for_v6_or_online_models",
+  "generation_schema": "multi-horizon-generation-v1",
+  "target": "annualized_simple_cash_excess_return_per_horizon",
+  "holding_labels": "long-horizon-evaluation-v4.json",
+  "base_horizon_months": 12,
+  "training": "one fixed fit date; each head uses its own mature subset of declared pool and own support; no future label imputation",
+  "blend": "fixed nonnegative weights summing to one for every origin; mu12 + sum(w_h*(mu_h-mu12))",
+  "missing": "any missing head or observed outcome leaves blend missing; never renormalize by age",
+  "evaluation": "same signal separately on each horizon mature cohort using common G/order/risk/stress kernel; full observed blend only joint mature subset",
+  "numeric_diagnostics": "head prediction vs same-horizon target and same-horizon baseline only; blend is not a one-year numeric forecast",
+  "composite_risk": "not defined; no invented account return or blended maximum drawdown; actual horizon risks separately reported",
+  "selection": "v6 one-year comparison remains explicit; experimental composite evidence does not grant promotion",
+  "deployment": false
+}

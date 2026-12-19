@@ -1,0 +1,36 @@
+{
+  "standard_id": "asset-score-quality-v2-research",
+  "inherits_economic_standard": "asset-score-evaluation-v1",
+  "scope": "All subsequent score research; additive qualification overlay, never replaces economic ranking or live admission",
+  "version_policy": "Re-audit QQQ R006, QQQM R006 and 563020 X0599; old results and live model remain bound to v1",
+  "daily_step": {
+    "maximum_usual_step": 1.0,
+    "minimum_fraction": 0.95,
+    "maximum_observed_step": 2.0
+  },
+  "discrimination": {
+    "exact_endpoint_total_fraction_maximum": 0.05,
+    "near_endpoint_width": 0.5,
+    "near_endpoint_total_fraction_maximum": 0.2,
+    "longest_near_endpoint_run_maximum_sessions": 20,
+    "p95_minus_p05_minimum": 4.0
+  },
+  "windows": "Full registered signal interval and every complete native-calendar year; incomplete years diagnostic only",
+  "missing": "Unknown pairs remain in denominator; no interpolation or zero fill; incomplete input never fully passes",
+  "continuity": "No artificial value jumps in mappings; sequential transforms require causal prefix parity and explicit initial state",
+  "interpretation": "User experience research requirements, not an industry optimum or expected-return guarantee. One point maps to 5 percentage points target exposure; 2 points to 10; 4-point central range preserves 20-point exposure differentiation. Near endpoint means <=0.5 or >=9.5, including exact endpoints. 20 sessions approximates one trading month.",
+  "required_trade_diagnostics": [
+    "actual annualized one-way turnover",
+    "monthly trade count excluding first entry",
+    "monthly target reversals",
+    "target last-five-sessions sensitivity",
+    "monthly_3_30",
+    "extra_month_lag",
+    "costs_0.0005_and_0.001",
+    "same_average_weight",
+    "all_reentries"
+  ],
+  "ranking": "Preserve inherited economic ranking. New score quality is an additional eligibility audit; no Sharpe optimization.",
+  "activation": "Research only. No live formula, daily score, account or old evidence rewrite. A future live replacement requires separate explicit instruction.",
+  "range_scope": "P95-P05 >=4 applies to full registered interval only; annual ranges diagnostic, never force quiet years to have artificial variation"
+}

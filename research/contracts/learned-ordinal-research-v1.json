@@ -1,0 +1,18 @@
+{
+  "contract_id": "learned-ordinal-research-v1",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "target": "frozen_ordinal_score",
+  "training_requirement": "explicit_mature_case_estimator",
+  "kernel": "learned_ordinal_research.generate",
+  "evaluation": "unchanged shared v6 G, order, delta, risk and fixed-membership deletions",
+  "training": "Shared v4 price/cash labels rebuilt from separately identified frozen ResearchInputs; only exit_date <= query close is usable",
+  "required_bindings": ["definition", "query_features", "training_features", "training_inputs", "daily_output", "availability_evidence"],
+  "identity": "Training subject, product subject, market, currency and cash are explicit; proxy training never becomes native-only training",
+  "initial_state": "If fewer than two mature cases exist, an explicitly declared analytic neutral ordinal5; no fitted return interpretation",
+  "estimation": "Fixed Gaussian state weights or uniform weights; local Y and drawdown estimates are auditable; no fitted bandwidth or utility coefficient",
+  "mapping": "Fixed5+5*tanh(utility/width), part of research algorithm; not published value calibration",
+  "fits": "Daily conditional estimates counted separately from parameter optimization; import evaluator itself does not fit",
+  "independence": "Repeated historical development and current-vintage prices are not independent evidence or PIT certification",
+  "promotion": false
+}

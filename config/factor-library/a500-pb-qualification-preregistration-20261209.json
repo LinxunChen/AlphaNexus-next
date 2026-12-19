@@ -1,0 +1,95 @@
+{
+  "schema": "factor-qualification-preregistration-v1",
+  "registered_at": "2026-12-09T15:09:25.769937+00:00",
+  "status": "pending_evidence",
+  "catalog_at_registration": "2026-12-08.gold-ice-ai-retired",
+  "asset": "159361",
+  "use": "量化评分",
+  "validation_start": "2026-12-10",
+  "validation_end": "2026-12-16",
+  "minimum_sessions": 5,
+  "sessions": [
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "all_sessions_required": true,
+  "candidates": {
+    "dfcbcd76fdfebc0bb8": {
+      "registered_subject": "159361",
+      "registered_source": "理杏仁",
+      "registered_version": "cn/index/fundamental;pb.mcw;v1",
+      "cadence": "session",
+      "validation_start": "2026-12-10",
+      "validation_end": "2026-12-16",
+      "minimum_sessions": 5,
+      "rule": {
+        "asset": "159361",
+        "use": "量化评分",
+        "field": "market800_pb",
+        "source": "lixinger",
+        "source_version": "cn/index/fundamental;pb.mcw;v1",
+        "model": "A500-PB-CYCLE-OBS-v1",
+        "definition_id": "fa4f4e240ceff550d185f838e605cb33fece942fdef910eb0677991bac92522b",
+        "raw_subject": "000906",
+        "unit": "times",
+        "window_sessions": 1260,
+        "lag_sessions": 2,
+        "carry_sessions": 0
+      },
+      "status": "preregistered_not_granted"
+    },
+    "4f21f8824f6ac19c7d": {
+      "registered_subject": "159361",
+      "registered_source": "原始数据源待核",
+      "registered_version": "A500-PB-CYCLE-OBS-v1",
+      "cadence": "session",
+      "validation_start": "2026-12-10",
+      "validation_end": "2026-12-16",
+      "minimum_sessions": 5,
+      "rule": {
+        "asset": "159361",
+        "use": "量化评分",
+        "field": "pb_cycle",
+        "source": "模型计算",
+        "source_version": "A500-PB-CYCLE-OBS-v1",
+        "model": "A500-PB-CYCLE-OBS-v1",
+        "definition_id": "fa4f4e240ceff550d185f838e605cb33fece942fdef910eb0677991bac92522b",
+        "raw_subject": "000906",
+        "unit": "score",
+        "window_sessions": 1260,
+        "lag_sessions": 2,
+        "carry_sessions": 0
+      },
+      "status": "preregistered_not_granted"
+    }
+  },
+  "threshold_basis": {
+    "existing_standard": "docs/factor-library.md: L2 accuracy/timeliness/reproducibility; full calendar denominator",
+    "new_operational_floor": "five consecutive CN sessions, frozen before first session; full trading-week length spans daily rolling, a weekend and lag2 adoption",
+    "precedent": "BRK PB receipt audit uses a five-session denominator; this plan requires all five to pass",
+    "limitation": "operational coverage, not a statistical reliability claim; no previously mandated universal day count"
+  },
+  "supporting_history": {
+    "sessions": [
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "use": "historical normal scheduled-original reproduction; excluded from prospective minimum"
+  },
+  "gates": {
+    "accuracy": "Independent like-for-like numeric evidence for the actually used PB values/window; vendor re-read, different CSI share basis and formula reproduction alone are insufficient.",
+    "timeliness": "Every declared session by Asia/Shanghai18:00, lag2,1260 complete values, no carry, originals and actual receipt times; natural runs and manual reads reported separately.",
+    "reproducibility": "Frozen raw bytes, source vintage, model/calendar/definition fingerprints, scalar independent formula, historical original and isolated candidate compared separately.",
+    "revision": "Any overlapping difference greater than original1e-5 remains blocked until cause and same-definition treatment are evidenced; no threshold change or silent overwrite.",
+    "prequalification": "Do not bypass production guard or create production originals to qualify inputs. Natural blocked input packages may be audited as candidates only.",
+    "release": "Only all gates passed after whole declared period; publish two use-specific L2 qualifications with actual effective time, then verify a new production original; no retroactive grant."
+  },
+  "normative_fingerprints": {
+    "docs/factor-library.md": "dff1ec6dbcac5a8608c351743d2f159a1c0cf33364b1b0644a04739f82474831",
+    "config/factor-library/README.md": "006bad0385d0d8164b07a7a5aa5587b34831111cbbf497713055789e8e511685",
+    ".scratch/a500-pb-input-qualification/spec.md": "1e174fe3274ef0e0b4d0680d9875000e392c285e3d866e880785351c0216edc8"
+  }
+}

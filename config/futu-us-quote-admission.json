@@ -1,0 +1,25 @@
+{
+  "version": "futu-us-quote-admission-v1",
+  "assets": {
+    "QQQM": {
+      "history_kline_access": "verified",
+      "dashboard_quote_and_blind_snapshot": {
+        "status": "not_admitted",
+        "reason": "11月23日富途及 Nasdaq 行情页常规时点字段均为267.97美元；同期 Nasdaq 官方收盘历史仅截至11月20日，尚待上市所逐日终值及09:00前实际取得的报价核验。"
+      },
+      "adjusted_technical_history": "not_admitted",
+      "model": "not_admitted",
+      "account": "not_admitted"
+    },
+    "BRK-B": {
+      "history_kline_access": "verified",
+      "dashboard_quote_and_blind_snapshot": {
+        "status": "not_admitted",
+        "reason": "11月23日富途及上市所 NYSE 的历史收盘均为572.36美元。Nasdaq 二手行情页的572.94美元未作对照依据；尚缺09:00前实际采样。"
+      },
+      "adjusted_technical_history": "not_admitted",
+      "model": "not_admitted",
+      "account": "not_admitted"
+    }
+  }
+}

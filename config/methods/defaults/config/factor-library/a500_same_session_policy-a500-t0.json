@@ -1,0 +1,12 @@
+{
+  "schema": "a500-pb-latest-v2",
+  "revision": "latest_valid",
+  "window": 1260,
+  "lag": 0,
+  "model": "A500-PB-CYCLE-OBS-v2",
+  "effective_from": "2026-12-15T15:00:00+08:00",
+  "witnesses": {
+    "path": "local-evidence-sha256:98efaba26b46d943388a86fc6d08f2691683d2bc533627d68b4dc88893bc0bf4",
+    "sha256": "8ae52b07a3c52ff3e722df61cf68c0a44d4146998c50ca683d44f0671347cbc2"
+  }
+}

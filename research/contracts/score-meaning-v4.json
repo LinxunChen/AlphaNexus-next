@@ -1,0 +1,38 @@
+{
+  "standard_id": "score-meaning-v4",
+  "quality_standard": "asset-score-quality-v5",
+  "distribution_contract": "score-distribution-v3.json",
+  "semantic_contract": "ordinary-one-year-cash-excess-meaning",
+  "neutral_bounds": [
+    4,
+    6
+  ],
+  "support": {
+    "minimum_n": 12,
+    "minimum_years": 3,
+    "minimum_remaining_n": 6
+  },
+  "semantic_rules": {
+    "neutral_tolerance": 0.03,
+    "neutral_stress_tolerance": 0.04,
+    "minimum_delta": 0.02
+  },
+  "pure_distribution_mapping": "one frozen strictly increasing final function, exact full-period daily order and tie partitions versus the predeclared G-research reference",
+  "G_invariance_tolerance": 1e-12,
+  "reference": "actual frozen final score/ranking signal used in the original G study; same asset, clock, dates, origins and outcomes; never reconstruct from the candidate",
+  "changed_order": "new model research; no inherited G or risk qualification, full v6 paired upgrade required",
+  "unsupported_dynamic_mapping": "not eligible as a pure distribution change even if finite-path ranks happen to match",
+  "publication": "new releases require fixed mapping, distribution/meaning/order/G all passed; eight substantive release gates remain separate",
+  "revision": "observation-pragmatic-v2",
+  "auxiliary_neutral_tolerance": 0.04,
+  "year_sensitivity": "diagnostic; retain signs, remaining support and every deletion; no automatic veto",
+  "display_parameter_neighborhood": "diagnostic for pure final mappings with unchanged exact G; never silently relabel old campaign",
+  "auxiliary_minimum_remaining_n": 5,
+  "numeric_order": {
+    "maximum_merge_ulps": 4,
+    "exact_ties": "never_split",
+    "inversions": "never_allowed",
+    "merged_group_span": "at most four binary64 ULP of the largest-magnitude source endpoint; no chaining",
+    "economic_memberships": "identical whole cohort and entry/holding-year deletions; exact per-origin outcomes retained"
+  }
+}

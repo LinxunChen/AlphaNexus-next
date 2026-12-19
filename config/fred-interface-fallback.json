@@ -1,0 +1,104 @@
+{
+  "version": "fred-interface-fallback-v1",
+  "transport_version": "fred-observations-api-to-canonical-csv-v1",
+  "comparison_report": "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json",
+  "implementation": {
+    "source_inputs.py:parse_fred_capture": "b6bb88db878977a477cc402e6439d2919e65b88d2f9c05d6425a9b472f87612f",
+    "source_inputs.py:validate_source_capture": "57afd76cd0907551de51749bb154e4321fd6f683e01b5293c3b4efbc7c677bee",
+    "source_inputs.py:_collect_csv": "7950bb5329290b9c14b25593c866d01dadb9801f2c804720f97c0801e615371d",
+    "source_inputs.py:collect_fred_capture": "fcd9268a16361fce1ddbbe3694ed4f9298404a133d004c91d3202059fbdda35a",
+    "fred_api.py:NoRedirect": "b5cdb4a91649e3284c1fb2f3d5493fd18fec68e076354a8b217b38c03196b4cb",
+    "fred_api.py:network_failure": "732d7e9c03852c55d0474106a1e8fa07a877ebe2eafb67c8dd160fda52d1ec04",
+    "fred_api.py:error_identity": "d7df65ed6e70b8f0b316f746b26f5107ed67619b0e319e36e7f60e6353dbdc56",
+    "fred_api.py:_unique": "c9ad33e1107e574afd11324d8eb45e68f05eb6dcc5c36c458aa314901ba25bf7",
+    "fred_api.py:qualification": "027df9d1cd3f86c06069a5577ed469d730b0cddedf8d6bd1d6e6772278fdbca3",
+    "fred_api.py:_api_key": "04f1a862f1946fc25e3161fef7e35267c2ca6ee84b43fff5c3b96af8de8ad9f0",
+    "fred_api.py:parameters": "4e5ee447b545d19aca7b61b4eb2cab843c01455d658b356ed80b277b037cb02d",
+    "fred_api.py:normalize": "09fbc03b8a8d0e68b0c204514299074ecfce10f6336bb47b4352757eb371a3b8",
+    "fred_api.py:api_receipt": "38dc872ddae5f5d86379946f4ed88e71195d92be0a3f660c3f4682b0cd07c5d5",
+    "fred_api.py:collect_api": "98668022774ed241da5e799f395b0ce1998d608e0c088bbe7510aa92eb187656",
+    "fred_api.py:validate_api_capture": "a8fa4d23b2318eb9ae72318a69a619916fdda8c05a8557851cff8e00c959a1fa",
+    "fred_api.py:capture_proof": "34544da8c0e24c4d0ea6673a69365d9fb5d0c152176f0de33ae28f6c99097769",
+    "source_inputs.py:capture_fred_evidenced": "ae6677cf7161fa616e6a75add99ff70bff65ca1e6d15c000cd895c9cfcdbf63b",
+    "source_inputs.py:FredCaptureFailure": "ba7e23bb567c253c7691c404e1b698b3c1ef8b730b3650c3746d973491fd0f89",
+    "fred_api.py:backup_transport": "6c2ec3b5360d7b5eaccff6a1b146de4e6efe566645f49fd4020aa1f416815b79"
+  },
+  "module_sha256": {
+    "fred_api.py": "020ab4bf307fc8a21c8026e8a1819aae8ceb2907c8a783868554d8c68d636fcc",
+    "source_inputs.py": "645d275d1cabe8dd5843fbd1c8045343b88808896ecd433ec100df0b1915742d"
+  },
+  "series": {
+    "DGS1MO": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS1MO.csv": "bf52900c9895c143a49b8a49badd34c2d3230e1a881cc4d1a435b4b4ef1f4a96",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS1MO-api-0.json": "9b57f08edb826ca8f3006e61417d525608017eb94d3e75d20509c3130852caa5",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "DGS2": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS2.csv": "6b1fc06ecf1ab6a5499cf5e96c701338fa9b68283c2678399c3548f43c1dadcf",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS2-api-0.json": "8b64264f8826e7d3239d4fd86a97a0177d12f302c7f961e2579f4dd10c8997f6",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "DGS5": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS5.csv": "bf44f670594e766f8ebc830329bd2ec48d4c1f0c19f0d0f0338ddf0ff2de0b9f",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DGS5-api-0.json": "8f456a4014441ab4287b42bae416d4758331e7233def8971a8c07c940beade3e",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "T10YIE": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/T10YIE.csv": "e30482269bc17e5ede3cb96e13d5327a046587f2ef7c0379cc5aa0b352e57f8c",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/T10YIE-api-0.json": "d4ea093c3d551e99538792c041c85d08c6e3361e7e4cc3df9a091678a6e57782",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "DFII10": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DFII10.csv": "1c768040c217140094683e1c87474b2df9badf09f4f917731f8e036f759b2583",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DFII10-api-0.json": "661929424a633ebe5354b3c0fa411bd2b350a2bf8ff28121546c0c6c7ca8c7ad",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "BAMLH0A0HYM2": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/BAMLH0A0HYM2.csv": "74434a3ad61fee753ea6ecd8cf3de54785ce24a62c9fac4abf0e9562ab963dfd",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/BAMLH0A0HYM2-api-0.json": "91121b7ac47d8cbef422ddd6c67a167f89b610b637c897ca4ce2936e474c0a31",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "VXNCLS": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/VXNCLS.csv": "668fbc97e71437918280b68c455bd4586d6ed8e795f8a891c4f9dfea3396f0e6",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/VXNCLS-api-0.json": "12638bbdb22473ae440be5318f8b0de3d7b7686a218eb693e8c25d5eea17301a",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "DEXCHUS": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DEXCHUS.csv": "2df1d989a0f95c19035b5fcf89d7e9cd5b65f9fe6902f55b270291c529f4e458",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DEXCHUS-api-0.json": "780b112aa9614b18406da29236d57b73805ee60570846f782f017fe2c00d2e98",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    },
+    "DFF": {
+      "status": "enabled",
+      "evidence": {
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DFF.csv": "d47de4e7a36cdf6da74039f48bf44b3dd17a97472dc40cda41f33f459e8ac818",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/DFF-api-0.json": "476653de4292cdd9790516940847cb5e52b035d6b12e71274ef2b25796fe16dc",
+        "data/local-artifacts/source-admission-rollout-20261021/v2/fred-interfaces/results.json": "a330b657805aa287e7cf8acec96b14da926d3076aafdde4a164094441064abc5"
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "rules": [
+    {
+      "key": "d2f87d823cdf429d8e",
+      "unit": "%",
+      "asset": "159209",
+      "field": "cd1y",
+      "source": "lixinger",
+      "source_version": "macro/interest-rates;cdnaaa_y1;v1",
+      "availability_policy": {
+        "version": "feature-timing-v1",
+        "effective_from": "2026-12-16T08:15:00+08:00",
+        "market": "CN",
+        "calendar": "XSHG",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "macro/interest-rates;cdnaaa_y1;v1",
+        "publication_basis": "market_close",
+        "period_rule": "当日全收益指数及完整峰值。PPI按已知发布日期，两项利率按最新共同可用日期，最多延用45和7个交易日，利率不再固定滞后。",
+        "timezone": "Asia/Shanghai",
+        "frequency": "session",
+        "period": "same_session",
+        "join_method": "asof",
+        "available_by": "19:30",
+        "cutoff_local": null,
+        "lag_sessions": 0,
+        "age_unit": "sessions",
+        "max_staleness": 7,
+        "lag_basis": null,
+        "window": 1,
+        "dependencies": [],
+        "revision": "latest_valid",
+        "missing": "wait_then_block",
+        "evidence": "verify_each_delivery"
+      }
+    },
+    {
+      "key": "2a4915707eddc2b1a3",
+      "unit": "%",
+      "asset": "159209",
+      "field": "cn1y",
+      "source": "lixinger",
+      "source_version": "macro/national-debt;tcm_y1;v1",
+      "availability_policy": {
+        "version": "feature-timing-v1",
+        "effective_from": "2026-12-16T08:15:00+08:00",
+        "market": "CN",
+        "calendar": "XSHG",
+        "role": "required",
+        "source": "lixinger",
+        "source_version": "macro/national-debt;tcm_y1;v1",
+        "publication_basis": "market_close",
+        "period_rule": "当日全收益指数及完整峰值。PPI按已知发布日期，两项利率按最新共同可用日期，最多延用45和7个交易日，利率不再固定滞后。",
+        "timezone": "Asia/Shanghai",
+        "frequency": "session",
+        "period": "same_session",
+        "join_method": "asof",
+        "available_by": "19:30",
+        "cutoff_local": null,
+        "lag_sessions": 0,
+        "age_unit": "sessions",
+        "max_staleness": 7,
+        "lag_basis": null,
+        "window": 1,
+        "dependencies": [],
+        "revision": "latest_valid",
+        "missing": "wait_then_block",
+        "evidence": "verify_each_delivery"
+      }
+    },
+    {
+      "key": "9cc66e9b339a6f46d7",
+      "unit": "%",
+      "asset": "159209",
+      "field": "ppi",
+      "source": "lixinger+pinned_nbs_calendar",
+      "source_version": "macro/price-index;m.ppi.t;publication-aware-v1",
+      "availability_policy": {
+        "version": "feature-timing-v1",
+        "effective_from": "2026-12-16T08:15:00+08:00",
+        "market": "CN",
+        "calendar": "NBS",
+        "role": "required",
+        "source": "lixinger+pinned_nbs_calendar",
+        "source_version": "macro/price-index;m.ppi.t;publication-aware-v1",
+        "publication_basis": "supplied_period",
+        "period_rule": "当日全收益指数及完整峰值。PPI按已知发布日期，两项利率按最新共同可用日期，最多延用45和7个交易日，利率不再固定滞后。",
+        "timezone": "Asia/Shanghai",
+        "frequency": "month",
+        "period": "published",
+        "join_method": "asof",
+        "available_by": "19:30",
+        "cutoff_local": null,
+        "lag_sessions": 0,
+        "age_unit": "sessions",
+        "max_staleness": 45,
+        "lag_basis": null,
+        "window": 1,
+        "dependencies": [],
+        "revision": "latest_valid",
+        "missing": "wait_then_block",
+        "evidence": "verify_each_delivery"
+      }
+    }
+  ],
+  "received": {
+    "2026-11-26": {
+      "periods": {
+        "ppi": "2026-11-11",
+        "cd1y": "2026-11-24",
+        "cn1y": "2026-11-24"
+      },
+      "at": "2026-11-26T09:21:02.198045+00:00",
+      "sha256": "52f7e23fdd04099099d8897d5b0087c06c76a8b05c290c6d262d890e12c211ac",
+      "clocks": {
+        "ppi": "2026-11-26T09:19:43.707847+00:00",
+        "cd1y": "2026-11-26T09:19:43.707847+00:00",
+        "cn1y": "2026-11-26T09:19:43.707847+00:00"
+      }
+    },
+    "2026-12-09": {
+      "periods": {
+        "ppi": "2026-11-11",
+        "cd1y": "2026-12-08",
+        "cn1y": "2026-12-08"
+      },
+      "at": "2026-12-09T09:55:08.732033+00:00",
+      "sha256": "181d35e17b928ff7e081e648f22b5e3575f6fb7c635c10e80be4ee998db0f0aa",
+      "clocks": {
+        "ppi": "2026-12-09T09:01:28.512793+00:00",
+        "cd1y": "2026-12-09T09:33:34.322981+00:00",
+        "cn1y": "2026-12-09T09:33:34.436186+00:00"
+      }
+    }
+  }
+}

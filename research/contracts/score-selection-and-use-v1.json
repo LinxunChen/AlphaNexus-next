@@ -1,0 +1,23 @@
+{
+  "version": "score-selection-and-use-v1-20261023",
+  "status": "active_for_new_research",
+  "label_contract": "long-horizon-evaluation-v4.json",
+  "primary_horizon_months": 36,
+  "auxiliary_horizons_months": [12, 60],
+  "selection_order": ["prospective_return_information", "net_allocation_value", "prefer_simple_when_indistinguishable"],
+  "score_objective": "Identify prospective, economically material long-horizon return differences; rank correlation alone is not a selection rule.",
+  "allocation_objective": "mean paired 36-month account CAGR minus fixed benchmark account CAGR",
+  "require_common_dates": true,
+  "require_mature_training_labels": true,
+  "require_fixed_order_preserving_display_map": true,
+  "require_same_policy_across_scores": true,
+  "require_score_policy_interaction_attribution": true,
+  "require_mapping_bridge_if_display_changed": true,
+  "low_score_automatically_underweights": false,
+  "risk_reduction_requires_separate_evidence": true,
+  "concentration_is_diagnostic_not_universal_veto": true,
+  "risk_and_materiality_limits": "Must be numerical and frozen in the asset experiment before evaluation; not copied across assets.",
+  "independent_validation": "Repeated historical tests and overlapping cohorts are not independent future evidence.",
+  "legacy_experiments": "Retain original verdict; pending reassessment under this version unless explicitly reevaluated.",
+  "automatic_live_change": false
+}

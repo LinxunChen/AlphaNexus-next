@@ -1,0 +1,18 @@
+{
+  "standard_id": "asset-score-quality-v5",
+  "meaning_contract": "score-meaning-v4.json",
+  "distribution_contract": "score-distribution-v3.json",
+  "required": [
+    "complete_native_sessions",
+    "finite_0_10_values",
+    "three_complete_calendar_years",
+    "causal_fixed_final_mapping",
+    "strict_daily_order_and_ties",
+    "same_origin_G_invariance",
+    "ordinary_score_meaning",
+    "uniform_distribution_acceptance"
+  ],
+  "release": "score-observation-release-v4 recomputes meaning-audit-v4; legacy schemas only with historical audit",
+  "boundaries": "not standalone economic/source/PIT/engineering or independent investment certification",
+  "meaning_revision": "observation-pragmatic-v1"
+}

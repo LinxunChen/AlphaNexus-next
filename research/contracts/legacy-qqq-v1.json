@@ -1,0 +1,21 @@
+{
+  "contract_id": "qqq-frozen-reproduction-v1",
+  "source_standard_id": "qqq-score-evaluation-v1",
+  "frozen_input_manifest": "research/qqq-r006-v1/manifest.json",
+  "market": "US",
+  "stages": [
+    [
+      "2016-05-02",
+      "2019-12-31"
+    ],
+    [
+      "2020-01-01",
+      "2022-12-31"
+    ],
+    [
+      "2023-01-01",
+      "2026-08-31"
+    ]
+  ],
+  "purpose": "immutable historical sample parameters; independent from current asset profile"
+}

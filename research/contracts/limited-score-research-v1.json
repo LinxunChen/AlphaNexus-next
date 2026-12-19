@@ -1,0 +1,12 @@
+{
+  "standard_id": "limited-score-research-v1",
+  "approved_on": "2026-10-28",
+  "scope": "explicit finite offline comparison; no score or release qualification",
+  "selection": "evaluate_all_research_only",
+  "deferred_blockers": ["mature_band_support_insufficient", "original_rank_insufficient"],
+  "retained_requirements": ["source and subject identity", "complete native calendar and finite inputs", "supported rank failures block final-map search", "exact order and original ties", "frozen finite candidates and cumulative ledger"],
+  "acceptance_rules": "unchanged current four checks; every failure and insufficiency retained",
+  "qualification": "never granted; selected remains null and release packaging is rejected",
+  "strategy": "recompute each evaluated path with declared native open inputs; no fabricated index opens",
+  "parameter_source": "fixed ex ante mapping parameters may explicitly declare no label calibration; missing calibration is never silently bypassed"
+}

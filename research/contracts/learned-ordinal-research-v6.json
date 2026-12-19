@@ -1,0 +1,15 @@
+{
+  "contract_id": "learned-ordinal-research-v6",
+  "inherits": "learned-ordinal-research-v5",
+  "source_mode": "learned_ordinal_research",
+  "purpose": "information_research",
+  "training_requirement": "explicit_mature_case_estimator",
+  "origin_eligibility": "Optional nonempty cohort object with inclusive ISO signal_date_gte and/or signal_date_lte, frozen before scores",
+  "membership": "Apply the same original-signal filter to complete training labels and executed partial-risk paths",
+  "maturity": "Origin eligibility never overrides exit_date<=query; unfinished paths use only prices through query",
+  "price_end": "frozen_before remains a separate source-end constraint; an origin cutoff does not truncate permitted later holding outcomes",
+  "identity": "Subject, original origin, actual next-session entry, exit, feature state and case IDs preserved; no stitched prices or extra native validation cases",
+  "legacy": "Earlier input contracts reject origin_eligibility; omitted bounds preserve original behavior",
+  "evaluation": "Current common economic and basic-quality contracts are separate from this input-format version",
+  "promotion": false
+}

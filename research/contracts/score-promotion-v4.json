@@ -1,0 +1,41 @@
+{
+  "standard_id": "score-promotion-v4",
+  "effective_on": "2026-12-06",
+  "support": {
+    "min_days": 12,
+    "min_months": 6,
+    "remaining_months": 3
+  },
+  "economics": {
+    "spread": 0.02,
+    "middle_error": 0.03,
+    "improvement": 0.005
+  },
+  "distribution": {
+    "low": 4,
+    "high": 6,
+    "width": 2,
+    "investigate_above": 0.35,
+    "sparse_months": 1
+  },
+  "strategy": {
+    "fee": 0.0005,
+    "min_independent_months": 12,
+    "annual_sessions": 252,
+    "objective": "higher_after_fee_sharpe",
+    "drawdown_ceiling": "same_window_fixed75",
+    "replacement_benchmark": "same_window_prior_strategy"
+  },
+  "release": {
+    "report_required": true,
+    "user_approval_of_report_required": true,
+    "engineering_acceptance": "docs/score-observation-release.md"
+  },
+  "risk": {
+    "benchmark": "all_common_native_entries",
+    "tail_fraction": 0.05,
+    "tail_measure": "mean_worst_ceil_count_holding_drawdowns",
+    "drawdown_tradeoff": "higher_mean_excess_and_higher_mean_entry_sharpe",
+    "terminal_loss_comparison": "no_increase_vs_prior"
+  }
+}

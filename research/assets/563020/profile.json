@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "costs": [
+    0,
+    0.0005,
+    0.001
+  ],
+  "historical_pit": "unverified",
+  "default_max_rounds": 3,
+  "model_adapter": null,
+  "asset": "563020",
+  "aliases": [],
+  "product_asset": "563020",
+  "market": "CN",
+  "currency": "CNY",
+  "cash": "Shibor3M percent, lag2/carry5 CN sessions, ACT/365; frozen cash_daily_factor",
+  "source": "data/local-artifacts/score-research/563020/independent-information-v17-inputs",
+  "input_adapter": "dividend-frozen",
+  "maximum_factors": 3,
+  "factor_contracts": {
+    "dy_absolute::high": {
+      "subject": "H30269 dyr.mcw index yield, not ETF cash yield",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "5+5*tanh((yield_ratio-0.05)/0.02)",
+      "availability": "Own prices without lag; yield/macro lag2 CN sessions, carry<=5",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_absolute::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_absolute::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_3y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_3y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_3y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_3y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_5y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_5y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_5y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_5y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_zscore_5y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_zscore_5y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_zscore_5y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_zscore_5y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_10y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_10y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_percentile_10y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_percentile_10y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_120d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_120d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_change_120d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_change_120d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_absolute::high": {
+      "subject": "H30269 yield less CN10Y yield ratio",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "Frozen absolute equity-bond yield spread mapping",
+      "availability": "Own prices without lag; yield/macro lag2 CN sessions, carry<=5",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_absolute::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_absolute::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_3y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_3y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_3y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_3y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_5y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_5y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_5y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_5y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_zscore_5y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_zscore_5y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_zscore_5y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_zscore_5y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_10y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_10y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_percentile_10y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_percentile_10y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_change_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_change_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_change_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_change_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_change_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_change_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "spread_change_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "spread_change_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma60_deviation::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma60_deviation::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma60_deviation::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma60_deviation::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma250_deviation::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma250_deviation::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma250_deviation::low": {
+      "subject": "563020 adjusted close",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "5-5*tanh((P/SMA250-1)/0.15), 250 own sessions including today",
+      "availability": "Own prices without lag; yield/macro lag2 CN sessions, carry<=5",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma250_deviation_percentile_250d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma250_deviation_percentile_250d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma250_deviation_percentile_250d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma250_deviation_percentile_250d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "drawdown_250d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "drawdown_250d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "drawdown_250d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "drawdown_250d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "volatility_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "volatility_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "volatility_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "volatility_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_120d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_120d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_120d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_120d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_level::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_level::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_level::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_level::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_change_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_change_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_change_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_change_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_change_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_change_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn10y_change_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn10y_change_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn1y_level::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn1y_level::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "cn1y_level::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "cn1y_level::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "term_spread_10y_1y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "term_spread_10y_1y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "term_spread_10y_1y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "term_spread_10y_1y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "term_spread_change_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "term_spread_change_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "term_spread_change_60d::low": {
+      "subject": "CN10Y-CN1Y term spread",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "Frozen inverse 60-session term-spread change mapping",
+      "availability": "Own prices without lag; yield/macro lag2 CN sessions, carry<=5",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_cn10y_ratio::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_cn10y_ratio::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_cn10y_ratio::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_cn10y_ratio::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_minus_cn1y::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_minus_cn1y::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_minus_cn1y::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_minus_cn1y::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "rsi14_sma::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "rsi14_sma::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "rsi14_sma::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "rsi14_sma::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "rsi42_sma::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "rsi42_sma::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "rsi42_sma::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "rsi42_sma::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "momentum_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "momentum_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma20_deviation::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma20_deviation::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma20_deviation::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma20_deviation::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "drawdown_63d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "drawdown_63d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "drawdown_63d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "drawdown_63d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma60_slope_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma60_slope_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ma60_slope_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ma60_slope_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "downside_volatility_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "downside_volatility_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "downside_volatility_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "downside_volatility_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "volatility_ratio_20_120::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "volatility_ratio_20_120::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "volatility_ratio_20_120::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "volatility_ratio_20_120::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "price_zscore_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "price_zscore_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "price_zscore_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "price_zscore_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "implied_dividend_growth_120d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "implied_dividend_growth_120d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "implied_dividend_growth_120d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "implied_dividend_growth_120d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_instability_120d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_instability_120d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "dy_instability_120d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "dy_instability_120d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "path_efficiency_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "path_efficiency_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "path_efficiency_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "path_efficiency_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "downside_energy_balance_60d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "downside_energy_balance_60d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "downside_energy_balance_60d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "downside_energy_balance_60d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ulcer_120d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ulcer_120d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "ulcer_120d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "ulcer_120d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "close_location_volume_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "close_location_volume_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "close_location_volume_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "close_location_volume_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "range_volatility_20d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "range_volatility_20d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "range_volatility_20d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "range_volatility_20d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "fund_share_growth_5d::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "fund_share_growth_5d::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "fund_share_growth_5d::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "fund_share_growth_5d::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "fund_premium_5obs::high": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "fund_premium_5obs::high; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    },
+    "fund_premium_5obs::low": {
+      "subject": "563020 native price or H30269 yield/CN macro according to expression",
+      "unit": "mapped score 0–10; raw units in source contract",
+      "definition": "fund_premium_5obs::low; bounded factor adapter and frozen v17 daily atoms; see research/contracts/assets/563020-independent-information-v17.json",
+      "availability": "Valuation/macro lag2 CN sessions, carry<=5; price native daily; exact mapping frozen",
+      "daily_update": "Source-specific daily capture; current admission and freshness must be verified before future observation use"
+    }
+  },
+  "sample_policy": {
+    "native_subject": "563020",
+    "native_start": "2023-12-14",
+    "registered_cases": [
+      "capped_proxy_39m",
+      "native_returns_33m",
+      "strict_native_21m"
+    ],
+    "proxy": {
+      "subjects": [
+        "515180"
+      ],
+      "economic_reference": "CSI Dividend/000922 exposure via 515180 price history, retaining source identity",
+      "authorization": "User confirmed maximum18months including price warmup; pre-listing segment only",
+      "start_including_warmup": "2022-06-14",
+      "end": "2023-12-13",
+      "maximum_months_including_warmup": 18
+    },
+    "strict_native": "No proxy even for technical warmup; frozen21complete months"
+  }
+}

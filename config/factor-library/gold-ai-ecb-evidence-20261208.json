@@ -1,0 +1,67 @@
+{
+  "asset": "518850",
+  "field": "ECB_FIXED6_CHANGE",
+  "use": "AI评分",
+  "source": "european-central-bank-exr",
+  "source_version": "ecb-six-eur-cn60-v1",
+  "valid_from": "2026-12-08T13:25:00+08:00",
+  "quant_qualification_key": "e5b0c4eb5d4e0ebea7",
+  "baseline_dimensions": [
+    "欧洲央行与意大利央行分发的113个日期、六币种共678个原值完全一致。逐日核对近期34个境内评分日两端的官方定盘原文。",
+    "12月7日、8日两笔九份原件均在各自15:00前收到并通过复算。12月7日按真实AI冻结时刻重放，与量化同值且回执相同。更早的公开重建不作为本地准点实收。",
+    "锁定境内60交易日、TARGET发布日、六种交叉汇率及固定权重。端点原文、收件及公式指纹可追溯，独立乘积与对数算法误差低于1e-12。"
+  ],
+  "sessions": [
+    {
+      "session": "2026-12-07",
+      "tested_at": "2026-12-07T17:03:28+08:00",
+      "receipt_id": "5c9f90c0fbab7531353bfdc354f928dd3c9a245cafe1f7ea71100c42b28962d6",
+      "received_at": "2026-12-06T15:50:01.107962+00:00",
+      "frozen_cutoff": "2026-12-07T15:00:00+08:00",
+      "value": 0.059644673883610166,
+      "start": "2026-09-03",
+      "end": "2026-12-04",
+      "originals": [
+        "171838853de5975c1b837195b908b75569617f3a34e4af266ec0b9201b3fae47",
+        "8baaf89b57191e88648cd391408c7d295909ad41187db248041007cb8b79dba2",
+        "dd192cf4932845209553aa185694b0740a95d10b26a2ed63f1033aaa5f39b1ee",
+        "bea3b5abf55de50d0ebd783ee381654142e3408729dc2df96d3d72037423567d",
+        "f9313cd221e2174e71a1000cdbdcc1a758540abeaa9f4b127b191a0a910af38b",
+        "59818e3fdf21ca541c1814c35ff90c705e90b3daa0dbd01b7d28599d0a1d0655",
+        "b34ca94223b1056068f693484f26e4e2439c457f571c2bc0964c24a012030fe6",
+        "80b24725473e02c8e4dc6cdb81a8966083f042c1ac17b0d9971f0e752e9c79e6",
+        "4c73637d87b67ef4b2ef71cf4edb57215e2b5d358dd050ee870cc5eedded9c3a"
+      ]
+    },
+    {
+      "session": "2026-12-08",
+      "tested_at": "2026-12-08T13:24:00+08:00",
+      "receipt_id": "55e91a728a253d749045fd66360f8390fce81bf05242fc1ebdc5851048bdc228",
+      "received_at": "2026-12-08T00:01:46.872138+00:00",
+      "frozen_cutoff": "2026-12-08T13:24:00+08:00",
+      "value": 0.05510865699326406,
+      "start": "2026-09-04",
+      "end": "2026-12-07",
+      "originals": [
+        "016cddf062b486f0bf2824666ed859bed710adf2d0a3c942e2bd93f9b0ff836d",
+        "434d140fba621e2abe377eb2980508cf751f2869df0dcc5cd32f0fd80639f660",
+        "901239a7df897bb229bbeb550926741b5d1c6fe77210dbf92655d46d38bc2ddc",
+        "b4e4573e24cf1dabdd00dc487351c195225dc2c68315f6594d707e59f072b40f",
+        "79484fc40d5474238b3923ef312db4b93248a3a5ddf621aea240b89b002cec23",
+        "4bf07c4211535e8e41caafff8dd81b327fbbf39ea5e0656776cbabeaa27f2844",
+        "f53e3027604e1623f773f4a2ce9ba79e57d8ee4f0fa7b2fd4c408bf5c69a1531",
+        "f48e69538441686ef123aaa65661c1714bba0a93ee860318259cf807bd09a9a6",
+        "31ef008c333454b26cf42ca071574e328e822680041785046e3220119359bfaf"
+      ]
+    }
+  ],
+  "paired_replay": {
+    "path": "data/local-artifacts/dollar-substitution-audit/gold-ai-common-input-check-20261208.json",
+    "sha256": "d80e6b4ad94f048486c9884ea0c8c97d2d94dc7d7e0ad81abe589b3551f49ad0"
+  },
+  "prior_admission": {
+    "path": "data/local-artifacts/gold-dollar-l2-delivery/ecb-runtime/verification.json",
+    "sha256": "95fe9fa4df8f2e4cfda29c45dee91fcaad6f9ee495e7bb40890f3b479f9795f5"
+  },
+  "boundary": "仅在本用途生效后选用。同日缺原件、超时或复算失败则剔除美元字段，并记录原因。"
+}

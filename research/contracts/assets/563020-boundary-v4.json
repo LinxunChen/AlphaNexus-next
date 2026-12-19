@@ -1,0 +1,27 @@
+{
+  "asset": "563020",
+  "version": "bounded-effect-and-boundary-v4",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/extension-v2-verified",
+  "previous_experiment": "data/local-artifacts/score-research/563020/combination-v3",
+  "proxy_maximum_months_including_warmup": 18,
+  "coarse_families": [
+    {"dy_percentile_10y::high": [0.0,0.25,0.5,0.75], "ma250_deviation::low": [1.0,1.5,2.0,3.0,4.0,5.0], "spread_percentile_10y::high": [0.0,0.5,1.0,1.5,2.0], "cn10y_change_20d::high": [0.0,0.5]},
+    {"dy_absolute::high": [0.0,0.25,0.5,0.75], "momentum_120d::low": [1.0,1.5,2.0,3.0,4.0,5.0], "spread_percentile_10y::high": [0.0,0.5,1.0,1.5,2.0], "cn10y_change_20d::high": [0.0,0.5,1.0]},
+    {"dy_percentile_10y::high": [0.0,0.25,0.5,0.75], "momentum_120d::low": [1.0,1.5,2.0,3.0,4.0,5.0], "spread_percentile_10y::high": [0.0,0.5,1.0,1.5,2.0], "cn10y_change_20d::high": [0.0,0.5,1.0]},
+    {"drawdown_250d::low": [0.5,1.0,1.5,2.0,3.0,4.0,5.0], "spread_absolute::high": [0.0,0.5,1.0,1.5,2.0]}
+  ],
+  "previous_reference_ids": ["O1049", "O0987", "O0986", "O0075"],
+  "expected_initial_unique_candidates": 908,
+  "fine": {"seed_rule": "top 2 overall plus first 2 focused core and first 2 <=2-expression models from full common economic ranking; deduplicate", "maximum_seeds": 6, "coefficient_offsets": [-0.25,0.0,0.25], "coefficient_bounds": [0.0,5.25], "maximum_new_candidates": 486},
+  "second_technical": {"seed_rule": "top 3 overall after fine stage", "alternatives": ["ma250_deviation::low","drawdown_250d::low","momentum_120d::low"], "coefficients": [0.25,0.5], "replacement_rule": "if already four expressions, replace the smallest-coefficient dividend or macro expression (lexical tie); otherwise add; never add an existing technical expression", "maximum_new_candidates": 12},
+  "maximum_unique_candidates": 1406,
+  "maximum_active_expressions": 4,
+  "evaluation": "same shared 6 hard checks, ranking, legal 54-expression neighborhood and all 3 frozen cases; no new economic gates",
+  "full_review": "top 3 overall plus first 2 focused core and first 2 <=2-expression models in full common economic ranking; deduplicate; always include four previous references",
+  "saturation": "report monthly 0/10 counts and score range; no hidden new filter",
+  "stopping_rule": "one frozen coarse/fine/second-technical experiment; stop at budget even if a new boundary is hit; no claim of global convergence; preserve failed and unknown checks",
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "independent_evidence": "unverified"
+}

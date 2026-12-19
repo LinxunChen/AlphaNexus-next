@@ -1,0 +1,20 @@
+{
+  "version": "score-review-standard-v1-20261024",
+  "evaluation_contract": "long-horizon-evaluation-v4.json",
+  "research_method": "long-horizon-research-method-v2.md",
+  "primary_horizon_months": 36,
+  "auxiliary_horizons_months": [12, 60],
+  "primary_question": "Do predeclared high-score opportunities have materially better long-horizon cash-excess returns than not using scores and a simple reference?",
+  "J": {
+    "definition": "1 - SSE_absolute_return_prediction / SSE_same_date_baseline_prediction",
+    "baseline": "available_expanding_mature_training_mean",
+    "role": "auxiliary_only",
+    "missing": null,
+    "not_allowed": ["strategy_gain", "win_rate", "return_gap_prediction_skill", "difference_coordinate_as_absolute_forecast"]
+  },
+  "required_separate_outputs": ["historical_information", "predeclared_high_score_rule", "return_magnitude", "win_rates", "holding_losses", "coverage", "strategy_effect", "independent_evidence"],
+  "historical_probability_is_future_probability": false,
+  "new_fit_required_to_fill_J": false,
+  "change_legacy_verdicts": false,
+  "automatic_live_change": false
+}

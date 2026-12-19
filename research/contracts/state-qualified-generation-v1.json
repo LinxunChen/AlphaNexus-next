@@ -1,0 +1,8 @@
+{
+  "contract_id": "state-qualified-generation-v1",
+  "scope": "Explicit opt-in for first eligible fixed fitting with predeclared input-state coverage",
+  "default": "Existing plans keep diagnostic-only states and next-session-open labels",
+  "required": ["training.require_state_coverage=true", "nonempty declared states", "mature labels and complete candidate inputs", "all state minimum counts reached before fit", "exact first eligible date and full training list frozen"],
+  "forbidden": ["outcome-based state filters", "refitting after a failed evaluation", "using later labels or state observations", "retroactive earlier predictions"],
+  "interpretation": "Coverage is a declared prerequisite, not evidence of adequate independent regimes or future validity"
+}

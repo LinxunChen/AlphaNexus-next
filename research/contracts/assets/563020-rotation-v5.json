@@ -1,0 +1,658 @@
+{
+  "asset": "563020",
+  "version": "factor-substitution-and-combination-v5",
+  "standard": "research/contracts/score-evaluation-v1.json",
+  "frozen_source": "data/local-artifacts/score-research/563020/extension-v2-verified",
+  "proxy_maximum_months_including_warmup": 18,
+  "factor_universe": "unchanged 54 expressions from frozen v2, no new remapping, no new history",
+  "coarse_families": [
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "spread_absolute::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "dy_absolute::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "dy_percentile_3y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "dy_percentile_5y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "dy_percentile_10y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "spread_percentile_3y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "spread_percentile_5y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      "spread_percentile_10y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.25,
+        2.5,
+        3.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "ma250_deviation::low": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "spread_absolute::high": [
+        0.0,
+        1.0,
+        2.0,
+        2.25
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "ma60_deviation::low": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "spread_absolute::high": [
+        0.0,
+        1.0,
+        2.0,
+        2.25
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "momentum_120d::low": [
+        0.25,
+        0.5,
+        1.0
+      ],
+      "spread_absolute::high": [
+        0.0,
+        1.0,
+        2.0,
+        2.25
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "dy_percentile_10y::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "dy_percentile_5y::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "spread_percentile_10y::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "dy_change_20d::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "dy_change_20d::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "spread_change_20d::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "spread_change_20d::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "cn10y_change_20d::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "cn10y_change_20d::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "cn10y_level::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "cn10y_level::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "term_spread_10y_1y::high": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "term_spread_10y_1y::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "volatility_60d::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "ma250_deviation::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "momentum_120d::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        3.0
+      ],
+      "spread_absolute::high": [
+        2.25
+      ],
+      "ma60_deviation::low": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "ma250_deviation::low": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "ma60_deviation::low": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "momentum_120d::low": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "volatility_60d::low": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "dy_percentile_10y::high": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "ma250_deviation::low": [
+        1.5,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "spread_percentile_10y::high": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+      ]
+    },
+    {
+      "ma60_deviation::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "spread_absolute::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "ma60_deviation::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "dy_percentile_10y::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "ma60_deviation::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "spread_percentile_10y::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "momentum_120d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "spread_absolute::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "momentum_120d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "dy_percentile_10y::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "momentum_120d::low": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "spread_percentile_10y::high": [
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "drawdown_250d::low": [
+        2.5,
+        2.75,
+        3.0,
+        3.25,
+        3.5
+      ],
+      "spread_absolute::high": [
+        1.75,
+        2.0,
+        2.25,
+        2.5
+      ]
+    }
+  ],
+  "references": [
+    {
+      "directory": "data/local-artifacts/score-research/563020/boundary-v4-diagnostic-audit",
+      "id": "B1209"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/boundary-v4-diagnostic-audit",
+      "id": "B0085"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/boundary-v4",
+      "id": "B1199"
+    },
+    {
+      "directory": "data/local-artifacts/score-research/563020/boundary-v4",
+      "id": "B0977"
+    }
+  ],
+  "comparison_reference": "B1209",
+  "maximum_unique_candidates": 900,
+  "maximum_active_expressions": 4,
+  "full_review": "first 2 overall; first 2 exact three-expression focused core; first 2 <=2 expressions; first all-three-CAGR improvement over B1209 with all-three delay double improvement; first all-three shallower drawdown with main/strict CAGR within 0.5pp of B1209 and all-three delay double improvement; all from ORIGINAL full common economic ranking, deduplicate; four old references always included",
+  "delay_audit": "all candidates all cases, neutral first month then previous month signal; same shared batch kernel; selected candidates scalar checked in review, all rows scalar verified in readback",
+  "comparison_categories": "diagnostic research views only, not new hard gates or economic reranking",
+  "maximum_search_reviews": 8,
+  "maximum_total_reviews_including_references": 12,
+  "hypotheses": [
+    "replace absolute spread with dividend/spread ranks in fixed technical structure",
+    "combine drawdown and moving-average/momentum technical signals without new expressions",
+    "single technical controls and marginal rate/volatility/dividend additions",
+    "limited local coefficients around B1209, no adaptive second search"
+  ],
+  "stopping_rule": "one fixed nonadaptive pool <=900; retain failures and unknown; no extra formulas after outputs; no claim of global optimum or independent validation",
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "independent_evidence": "unverified",
+  "expected_unique_candidates": 725
+}

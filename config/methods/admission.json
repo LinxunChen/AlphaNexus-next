@@ -1,0 +1,32 @@
+{
+  "formal_promotion": false,
+  "historical_pit": "unverified",
+  "implementation": {
+    "config/qqqm-rd-cal-v3-received.json": "96ceb717a8fb4a597bb6b14557eea2f7effeedaa1de86a2f0adb22507293b847",
+    "src/investment_assistant/calendar_notices.py": "e6ad849d15ea6149b00fd77a17566ac1ed22b9fcc3ffcdbafa3bbbd79daf9f6a",
+    "src/investment_assistant/cn_exchange_calendar.py": "a2694ae857a9ffec4fa1151050f177881ca568257b354e055c9d4e5c6b63d9b8",
+    "src/investment_assistant/feature_timing.py": "8894ba989af784e6e8fcad2045149cf7cac0bd9b7392ce4d2e2d75fedb06511c",
+    "src/investment_assistant/fixed_score_warp.py": "1fff782ded75996b8016a52d7fbdc57edfa003acee8530c08745c66b588ac892",
+    "src/investment_assistant/market_clock.py": "26b7695ffeff3c548846a2660e7b10e65118ac5aac8fd794ebdd8bfcf8afbd13",
+    "src/investment_assistant/market_publications.py": "5a092dac0b5e14511213a5fce03f32a6cef608155298fe91b09f9dd8e589427c",
+    "src/investment_assistant/personal_install.py": "e50e7cb7aa841c7af9d6ecf68bb7b2c007d3cbf56cfea16c9370eaa4bb37b263",
+    "src/investment_assistant/qqqm_calibrated_model.py": "4e57110f55ee398eb295f869073d1535e3db2a094e9286fe6cdd4479b6da000d",
+    "src/investment_assistant/qqqm_latest_model.py": "50e24b89a9912d98d6d2ec5c8b78afb2cc4ce6047033f29444c81805c180fefc",
+    "src/investment_assistant/qqqm_models.py": "f5db089198bbca6f95a6f28c9d8ee5047cb3e8fd915e6c014cafbbe1c51aabc4",
+    "src/investment_assistant/qqqm_rd_model.py": "856923ef9c24d8d531fca17b04f0895ccb3ee514116aa271fbe53dafd18d5b4d",
+    "src/investment_assistant/qqqm_rd_sources.py": "9d82d2a5cc1bbe923eb290bc20811fee537beea74a512a7ad40dd24a97d96835",
+    "src/investment_assistant/timing_candidates.py": "6c31787dc14a2a62e0304f60311d4314ff041a79f547403279384a7a441d61c8"
+  },
+  "independent_evidence": "unverified",
+  "installation_revision": {
+    "prior_implementation": {},
+    "prior_method_sha256": "5e23af6c4f9444323dc53ce7b915a79f4cd28994e2eeb89a610143d00d30eb8f",
+    "version": "2026-12-19.unified"
+  },
+  "model_definition_id": "c30b399eace16b8a251ce2306d65b2c7d4413a65cbf4f16bfbaba3df3a5acad3",
+  "model_version": "QQQM-RD-CAL-v3",
+  "research_checks_passed": true,
+  "scope": "method_only",
+  "source_evidence_sha256": "b6e109ab3c5b57b1e260d02a3050ea225ec65a7ba9891ba92f4e226b093096ac",
+  "symbol": "QQQM"
+}
